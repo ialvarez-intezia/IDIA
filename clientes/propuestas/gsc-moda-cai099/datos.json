@@ -13,59 +13,60 @@
   "pago"
  ],
  "meta_servicio": "habilidades",
- "meta_tipo": "Habilidades · 1 Cerebro Digital para la dueña (inventario, compras y finanzas, con sus criterios de atención) · 4 entregables de 2 h = 8 h con ella · Claude · seguimiento 30-60-90 · sin facilidad de pago · formato compacto v3",
+ "meta_tipo": "Habilidades · 1 Cerebro Digital para la dueña (atención, envíos, inventario, compras, finanzas, redes y ventas) · 8 entregables en 2 etapas = 10 h con ella · Claude · seguimiento 30-60-90 · sin facilidad de pago · formato compacto v3",
  "vocabulario": {
   "solucion": [
    "entregable",
    "entregables"
   ],
   "area": [
-   "Cerebro Digital",
-   "Cerebros Digitales"
+   "bloque",
+   "bloques"
   ]
  },
- "eje": "Construcción guiada de un Cerebro Digital (asistente personal) en Claude para la dueña de GSC Moda: sus criterios de atención, el control de inventario, las compras a proveedores con histórico y el paperwork contable y el control financiero, con seguimiento a 30, 60 y 90 días",
- "origen": "Ficha de Levantamiento de GSC Moda (Verónica Rubio, 11/11/2026; Carmen Carrero, dueña y CEO, quien decide) y transcripción de la reunión del 11/11/2026 (parcial: llega hasta el minuto 49), más instrucciones de Ivana del 16/11/2026: Cerebro Digital aparte de la CAI-098, de 8 h, herramienta Claude, impacto con enfoque operación, nombrando los 4 procesos de la ficha",
- "fuente_insumo": "Ficha de Levantamiento (11/11/2026) y transcripción de la reunión de Verónica Rubio con GSC Moda (11/11/2026)",
+ "eje": "Construcción guiada de un Cerebro Digital (asistente personal) en Claude para la dueña de GSC Moda, en dos etapas: lo urgente (atención a clientes y envíos) y lo importante (inventario y compras, contabilidad y facturación, redes y contenido, ventas y nuevas vías de venta), con seguimiento a 30, 60 y 90 días",
+ "origen": "Ficha de Levantamiento de GSC Moda (Verónica Rubio, 11/11/2026; Carmen Carrero, dueña y CEO, quien decide) y transcripción de la reunión del 11/11/2026 (parcial: llega hasta el minuto 49), más instrucciones de Ivana del 16/11/2026: Cerebro Digital aparte de la CAI-098, de 8 h, herramienta Claude, impacto con enfoque operación, nombrando los 4 procesos de la ficha. Versión inicial de 8 h. Ajuste del 02/12/2026: matriz de cuatro cuadrantes de la dueña (23 tareas) y pedido de Verónica Rubio de incluirlas todas, con lo urgente en la etapa 1 (se evaluaría realizar este mismo año) y lo importante en la etapa 2 (a completar en enero), cuidando que la cotización no varíe significativamente",
+ "fuente_insumo": "Ficha de Levantamiento (11/11/2026) y transcripción de la reunión de Verónica Rubio con GSC Moda (11/11/2026); matriz de cuatro cuadrantes de la dueña (archivo «cuatro cuadrantes GSC Moda.xlsx») y pedido de Verónica Rubio del 02/12/2026",
  "siglas_ok": [
   "IA"
  ],
  "portada": {
   "titulo_lineas": [
    "Un Cerebro Digital con tu criterio",
-   "en inventario, compras y finanzas"
+   "en la operación diaria"
   ],
   "titulo_destacado": "de {cliente_corto}",
-  "lead": "Este proyecto acompaña a la dueña de {cliente_corto} a construir su **Cerebro Digital**: un asistente en **Claude** que guarda su criterio y lo aplica al inventario, a las compras y a las finanzas.",
+  "lead": "Este proyecto acompaña a la dueña de {cliente_corto} a construir su **Cerebro Digital**: un asistente en **Claude** que guarda su criterio y lo aplica a la atención, los envíos, el inventario, las compras y las finanzas.",
   "hechos": [
    {
     "num": "Memoria",
     "texto": "es la base de cada compra: sin histórico de inventario ni proyección de la demanda.",
     "resuelto_por": [
-     "CD-3"
+     "IN-2"
     ]
    },
    {
     "num": "Cero",
     "texto": "control de lo que llega: no se verifica la cantidad recibida ni se anotan las mermas.",
     "resuelto_por": [
-     "CD-2"
+     "IN-1"
     ]
    },
    {
-    "num": "Una",
-    "texto": "sola persona concentra la procura, el mercadeo, las finanzas y la decisión.",
+    "num": "23",
+    "texto": "tareas en su matriz de prioridades: de responder y enviar a comprar y cerrar cuentas.",
     "resuelto_por": [
-     "CD-1",
-     "CD-3",
-     "CD-4"
+     "RE-2",
+     "EN-1",
+     "IN-2",
+     "CO-1"
     ]
    },
    {
     "num": "Excel",
     "texto": "es donde vive hoy el control financiero, aparte de la contabilidad del contador externo.",
     "resuelto_por": [
-     "CD-4"
+     "CO-1"
     ]
    }
   ]
@@ -80,79 +81,156 @@
  ],
  "areas": [
   {
-   "id": "CD",
-   "nombre": "Cerebro Digital de la dueña",
+   "id": "RE",
+   "nombre": "Atención del día",
    "carril": "claude",
    "frente": "A",
-   "para_que": "Decidir inventario, compras y finanzas con datos ordenados y el criterio de la dueña",
-   "composicion": "8 horas con la dueña, guiadas por Intezia.",
+   "para_que": "Responder a clientes con su criterio, sin empezar de cero cada vez",
    "soluciones": [
     {
-     "id": "CD-1",
-     "entregable": "Claude explicado y criterios de atención escritos",
-     "h": 2,
+     "id": "RE-1",
+     "entregable": "Claude explicado y criterios de respuesta",
+     "h": 1,
      "fase": "F1",
      "incluye": [
       "Qué es Claude y cómo se usa, en palabras simples",
       "Cómo se responde a clientes y qué nunca se dice",
       "Las tareas del cerebro, con ejemplos de su día"
      ],
-     "detalle": "Referencia interna (2 h, con la dueña). Qué es Claude y cómo se usa, sin términos técnicos: conversar, Projects y Skills y para qué sirve cada pieza. Proceso 1 de la ficha, atención y respuesta a clientes: se escriben los criterios con los que la dueña supervisa y corrige las respuestas, para que el cerebro los conozca. Se delimitan las tareas que se trabajarán y se define el propósito del cerebro. Entrega el propósito, los criterios y los primeros pedidos."
+     "detalle": "Referencia interna (1 h, con la dueña). Qué es Claude y cómo se usa, sin términos técnicos: conversar, Projects y Skills. Se escriben los criterios con los que la dueña responde y supervisa (proceso 1 de la ficha: atención y respuesta a clientes) y se delimitan las tareas del cerebro. Se solapa con la CAI-098, que lo trabaja con el equipo: aquí solo el criterio de la dueña. Entrega el propósito, los criterios y los primeros pedidos."
     },
     {
-     "id": "CD-2",
-     "entregable": "Inventario con entradas y salidas verificadas",
+     "id": "RE-2",
+     "entregable": "Respuestas a MercadoLibre, Kommo y correo",
+     "h": 2,
+     "fase": "F1",
+     "incluye": [
+      "Preguntas y calificaciones de MercadoLibre",
+      "Kommo: pedidos, contactos nuevos, reclamos y presupuestos",
+      "El correo de la tienda: MercadoLibre y otros asuntos"
+     ],
+     "detalle": "Referencia interna (2 h, con la dueña). Cuadrante «Hacer» de la matriz: Mercasist (responder preguntas de MLibre), Responder Kommo (pedidos de MLibre y MEnvío, nuevos contactos, reclamos o solicitudes, presupuestos), Calificar ventas MLibre y Responder el correo de la tienda (MLibre, calificaciones, preguntas, otros). Con los criterios de RE-1, el cerebro redacta el borrador de cada respuesta cuando se le pega el mensaje; la dueña revisa y envía. Sin conexión automática a MercadoLibre, Kommo ni Mercasist. Se prueba con mensajes reales. Entrega una Skill de respuestas en uso."
+    }
+   ]
+  },
+  {
+   "id": "EN",
+   "nombre": "Envíos y seguimiento",
+   "carril": "claude",
+   "frente": "A",
+   "para_que": "Preparar los envíos y revisar lo pendiente del día sin depender de la memoria",
+   "soluciones": [
+    {
+     "id": "EN-1",
+     "entregable": "Envíos preparados y checklist del día",
+     "h": 1,
+     "fase": "F1",
+     "incluye": [
+      "Cada envío: Mercado Envíos, Mercasist y pago validado en banco",
+      "La lista del día: envíos, Kommo, preguntas, correos y redes",
+      "Reputación de MercadoLibre y envíos con Zoom y Yummy",
+      "Cobros en varias monedas, ordenados"
+     ],
+     "detalle": "Referencia interna (1 h, con la dueña). Cuadrante «Hacer»: Preparar MEnvíos (MEnvío, Mercasist, MLibre, bancos para validar pagos). Cuadrante «Delegar»: Revisar reputación ML, Seguimiento Checklist (MEnvíos, Kommo, revisar preguntas, correos pendientes, revisión de redes IG), Gestión Multimoneda y Análisis de envíos con Zoom y Yummy. Es el entregable más denso de la etapa 1 (5 puntos de la matriz en 1 h): se resuelve con una lista de verificación por envío y una revisión del día, no con análisis de fondo. Entrega el checklist en uso."
+    }
+   ]
+  },
+  {
+   "id": "IN",
+   "nombre": "Inventario y compras",
+   "carril": "claude",
+   "frente": "A",
+   "para_que": "Saber qué llega, qué falta y cuánto comprar en China, Estados Unidos y Colombia",
+   "soluciones": [
+    {
+     "id": "IN-1",
+     "entregable": "Inventario recibido y publicado",
+     "h": 1,
+     "fase": "F2",
+     "incluye": [
+      "Cada llegada validada y publicada; pausados y re-stock a la vista"
+     ],
+     "detalle": "Referencia interna (1 h, con la dueña). Cuadrante «Programar»: Recepción de Inventario (validar cantidades, publicar nuevos productos, activar productos re-stock) y Revisar productos pausados y sin stock en MLibre. Proceso 2 de la ficha, control de inventario: hoy se opera por flujo de venta, sin verificar lo recibido. Los creativos para redes de cada llegada van en RC-1. Se prueba con una llegada real. Entrega el control de recepción en uso."
+    },
+    {
+     "id": "IN-2",
+     "entregable": "Compras a proveedores con histórico",
+     "h": 1,
+     "fase": "F2",
+     "incluye": [
+      "Pedido sugerido para China, Estados Unidos y Colombia"
+     ],
+     "detalle": "Referencia interna (1 h, con la dueña). Cuadrante «Programar»: Compras de Inventario (China, USA, Colombia). Proceso 3 de la ficha, procura: hoy la decisión se toma de memoria. Con el histórico que deja IN-1, Claude propone el pedido por origen y ordena lo que avisan los vendedores; mejora a medida que crece el histórico. Entrega una Skill de pedido sugerido en uso."
+    }
+   ]
+  },
+  {
+   "id": "CO",
+   "nombre": "Contabilidad y facturación",
+   "carril": "claude",
+   "frente": "A",
+   "para_que": "Tener las cuentas, las retenciones y la facturación al día para el contador",
+   "soluciones": [
+    {
+     "id": "CO-1",
+     "entregable": "Cuentas, retenciones y facturación",
      "h": 2,
      "fase": "F2",
      "incluye": [
-      "Cada llegada, con su cantidad contada y registrada",
-      "Lo que se vende, descontado de lo que hay",
-      "Productos que no rotan y mermas a la vista"
+      "Conciliación bancaria contra facturación y libro de ventas",
+      "Documentos, estados de cuenta, nómina y pagos ordenados",
+      "Retenciones, facturación y control financiero en su Excel"
      ],
-     "detalle": "Referencia interna (2 h, con la dueña). Proceso 2 de la ficha, control de inventario: hoy se opera por flujo de venta, sin verificar lo recibido. Se define con Claude cómo registrar cada llegada con su cantidad verificada, cómo descontar lo que se vende y cómo ver los productos que no rotan y las mermas (por ejemplo, un lote dañado). Se prueba con una llegada de mercancía real. Entrega el control de inventario en uso."
+     "detalle": "Referencia interna (2 h, con la dueña). Cuadrante «Programar»: Adelantar conciliación bancaria vs facturación, Preparar contabilidad (libro de ventas, organizar documentación, preparar información bancaria, envío de estados de cuenta a contabilidad, preparar nómina y pagos), Aplicar retenciones a clientes y Facturación. Proceso 4 de la ficha: la parte fiscal la lleva el contador externo y la financiera, la dueña en una hoja de Excel. El cerebro prepara y ordena; no paga ni presenta nada. Trabaja con lo que la dueña decide compartir. Entrega una Skill en uso y sus criterios de uso seguro."
+    }
+   ]
+  },
+  {
+   "id": "RV",
+   "nombre": "Redes y ventas",
+   "carril": "claude",
+   "frente": "A",
+   "para_que": "Planificar las redes y ver ventas, márgenes y nuevas vías de venta",
+   "soluciones": [
+    {
+     "id": "RC-1",
+     "entregable": "Redes: plan, creativos y respuestas",
+     "h": 1,
+     "fase": "F2",
+     "incluye": [
+      "Programación, presupuesto de redes y atención validada"
+     ],
+     "detalle": "Referencia interna (1 h, con la dueña). Cuadrante «Programar»: Redes Sociales (plan macro y micro, programación, creativos, seguimiento a presupuesto de redes, responder redes, validar la atención al cliente), Responder Redes Sociales y el paso «generar creativos para redes» de la recepción de inventario. El cerebro propone y redacta; la dueña publica. Sin conexión automática a las redes. Entrega una Skill de contenido en uso."
     },
     {
-     "id": "CD-3",
-     "entregable": "Compras a proveedores con histórico",
-     "h": 2,
-     "fase": "F3",
+     "id": "VN-1",
+     "entregable": "Ventas, márgenes y nuevas vías",
+     "h": 1,
+     "fase": "F2",
      "incluye": [
-      "Un pedido sugerido por proveedor, con lo vendido",
-      "La temporada que viene, a la vista al comprar",
-      "Lo que avisan los vendedores, en una sola lista"
+      "Ventas, márgenes y productos en una sola vista",
+      "Reputación mensual y nuevas vías: MiPag, Humaniz, Yummy, Cashea"
      ],
-     "detalle": "Referencia interna (2 h, con la dueña). Proceso 3 de la ficha, procura y compras a proveedores (China, Colombia y EE. UU.): hoy la decisión se toma de memoria. Con el histórico de ventas y de inventario que va quedando, Claude propone el pedido por proveedor y ordena lo que los vendedores avisan que falta. La propuesta de compra mejora a medida que crece el histórico. Entrega una Skill de pedido sugerido en uso."
-    },
-    {
-     "id": "CD-4",
-     "entregable": "Paperwork contable y control financiero",
-     "h": 2,
-     "fase": "F3",
-     "incluye": [
-      "Los documentos del mes, ordenados para el contador",
-      "El control financiero que hoy vive en Excel",
-      "Un resumen para decidir, cada vez que se pide"
-     ],
-     "detalle": "Referencia interna (2 h, con la dueña). Proceso 4 de la ficha, preparación del paperwork contable y control financiero: la parte fiscal la lleva el contador externo y la financiera, la dueña en una hoja de Excel. Con Claude se ordena el paperwork mensual que va al contador y se arma el control financiero con un resumen para decidir. Trabaja con lo que la dueña decide compartir. Entrega una Skill en uso y sus criterios de uso seguro."
+     "detalle": "Referencia interna (1 h, con la dueña). Cuadrante «Programar»: Acciones NO presentes (ventas, inventario, márgenes, análisis de productos), Medición mensual de reputación de MLibre (debe ser sobre 85 %), Kommo (seguimiento a ventas potenciales), Incorporar MiPag a GSC Moda de MLibre e Incorporar nuevas vías de venta (Humaniz, Yummy Marketplace, Cashea). Es el entregable más denso de la etapa 2 (5 puntos de la matriz en 1 h): entrega la primera versión del análisis con los datos que la dueña comparta y la lista de pasos de cada vía. Sin conexión automática."
     }
    ]
   }
  ],
  "alcance": {
   "compacto": false,
-  "titulo": "Un Cerebro Digital para la dueña.",
-  "subtitulo": "{cliente_corto} construye su **asistente personal en Claude**: inventario, compras y finanzas, en un solo lugar.",
+  "titulo": "Lo urgente primero, lo importante después.",
+  "subtitulo": "{cliente_corto} construye su **asistente personal en Claude** en dos etapas, con las tareas de su propia matriz.",
   "fuera_alcance": [
-   "Agentes de IA: no se desarrollan en esta etapa; el cerebro responde cuando se le pide.",
-   "Conexión automática con Como, Mercasys o el banco: requiere integraciones aparte y se evalúa más adelante.",
-   "Tareas que corren solas, sin pedirlas: son la etapa que sigue.",
+   "Agentes de IA y tareas que corren solas: el cerebro responde cuando se le pide.",
+   "Conexión automática con MercadoLibre, Kommo, Mercasist, Como o el banco: requiere integraciones aparte.",
+   "Publicar, pagar o enviar por la dueña: el cerebro prepara y ella revisa y decide.",
    "Las licencias de Claude, que van aparte (detalle en la inversión)."
   ],
   "etiqueta_destacados": "Otras tareas que se pueden explorar al empezar",
   "destacados": [
    {
-    "titulo": "Contenido y pauta",
-    "texto": "Creativos para Instagram y Google."
+    "titulo": "Creativos para Google",
+    "texto": "Los de Instagram ya van en el alcance."
    },
    {
     "titulo": "Despachos nacionales",
@@ -163,15 +241,15 @@
     "texto": "A evaluar, sin compromiso previo."
    },
    {
-    "titulo": "Conexión con Mercasys",
+    "titulo": "Conexión con Mercasist",
     "texto": "A evaluar, sin compromiso previo."
    }
   ]
  },
  "metodo": {
   "titulo": "Así trabajamos el proyecto.",
-  "subtitulo": "Guiados por Intezia, sobre su inventario, sus compras y sus cuentas reales, hasta que usa su cerebro por sí sola.",
-  "quien_construye": "La dueña de {cliente_corto} construye su cerebro; **Intezia guía** cada paso, con su inventario, sus compras y sus cuentas reales.",
+  "subtitulo": "Guiados por Intezia, sobre sus mensajes, envíos, inventario y cuentas reales, hasta que usa su cerebro por sí sola.",
+  "quien_construye": "La dueña de {cliente_corto} construye su cerebro; **Intezia guía** cada paso, con sus mensajes, sus envíos, su inventario y sus cuentas reales.",
   "pasos": [
    {
     "titulo": "Delimitamos",
@@ -179,7 +257,7 @@
    },
    {
     "titulo": "Construimos",
-    "texto": "En vivo, sobre una llegada, una compra y un cierre reales."
+    "texto": "En vivo, sobre un mensaje, un envío, una compra y un cierre reales."
    },
    {
     "titulo": "Adoptamos",
@@ -190,7 +268,7 @@
     "texto": "El tiempo recuperado y los errores, a 30, 60 y 90 días."
    }
   ],
-  "por_que_orden": "Primero se entiende Claude y se escriben los criterios; después se ordena el inventario, que es la base del histórico; al final se construyen las compras y las finanzas sobre ese orden.",
+  "por_que_orden": "Primero se resuelve lo urgente, que le quita carga hoy: responder y enviar con su criterio; después lo importante, que se apoya en ese orden: inventario, compras, cuentas, redes y ventas.",
   "practica": [
    {
     "titulo": "Un cerebro, un criterio",
@@ -202,27 +280,22 @@
    },
    {
     "titulo": "Lo que hace y lo que no",
-    "texto": "El cerebro responde cuando se le pide; no corre solo ni se conecta a Como, Mercasys o al banco."
+    "texto": "Redacta y revisa cuando se le pide; no publica, no paga ni se conecta solo a sus plataformas."
    }
   ],
-  "datos": "El inventario, las compras y las finanzas son información confidencial: solo se carga en el cerebro lo que {cliente_corto} decide compartir, y no se suben claves ni datos bancarios. Los criterios de uso seguro se acuerdan al empezar."
+  "datos": "Las ventas, el inventario, las compras y las finanzas son información confidencial: solo se carga en el cerebro lo que {cliente_corto} decide compartir, y no se suben claves ni datos bancarios. Los criterios de uso seguro se acuerdan al empezar."
  },
  "fases": [
   {
    "id": "F1",
-   "titulo": "Base",
-   "descripcion": "Claude y criterios"
+   "titulo": "Etapa 1",
+   "descripcion": "Lo urgente: atención y envíos",
+   "destacada": true
   },
   {
    "id": "F2",
-   "titulo": "Stock",
-   "descripcion": "inventario ordenado"
-  },
-  {
-   "id": "F3",
-   "titulo": "Uso",
-   "descripcion": "compras y finanzas",
-   "destacada": true
+   "titulo": "Etapa 2",
+   "descripcion": "Lo importante: inventario, cuentas, redes y ventas"
   }
  ],
  "frentes": [
@@ -231,32 +304,27 @@
    "carril": "claude",
    "nombre": "El Cerebro Digital de la dueña",
    "celdas": {
-    "F1": "Claude explicado y los criterios de atención escritos.",
-    "F2": "Inventario con entradas y salidas verificadas.",
-    "F3": "Compras con histórico y paperwork contable y control financiero."
+    "F1": "Respuestas a clientes, envíos y checklist del día, con su criterio.",
+    "F2": "Inventario y compras, contabilidad, redes y nuevas vías de venta."
    }
   }
  ],
  "ruta": {
-  "titulo": "Un cerebro en uso, en tres fases.",
+  "titulo": "Un cerebro en uso, en dos etapas.",
   "subtitulo": "El calendario se acuerda en la reunión de arranque. El **seguimiento** a 30, 60 y 90 días corre desde el cierre del proyecto.",
-  "nota": "Son **8 horas** con la dueña de {cliente_corto}: 2 de base, 2 de inventario, 2 de compras y 2 de finanzas. La reunión de arranque (30 min) va aparte.",
+  "nota": "Son **{h_total} horas** con la dueña de {cliente_corto}: {h_f1} en la etapa 1 y {h_f2} en la etapa 2. La reunión de arranque (30 min) va aparte.",
   "hitos": [
    {
     "titulo": "Arranque · aparte",
-    "texto": "30 min para acordar el calendario y elegir una llegada, una compra y un cierre reales."
+    "texto": "30 min para acordar el calendario y elegir los casos reales con los que se construye."
    },
    {
-    "titulo": "Base",
-    "texto": "Claude explicado y los criterios de atención escritos."
+    "titulo": "Lo urgente",
+    "texto": "Respuestas a MercadoLibre, Kommo y correo, y envíos con su checklist del día."
    },
    {
-    "titulo": "Inventario",
-    "texto": "Entradas y salidas verificadas; mermas y productos sin rotación a la vista."
-   },
-   {
-    "titulo": "Compras y finanzas",
-    "texto": "Pedido sugerido por proveedor, y paperwork contable y control financiero."
+    "titulo": "Lo importante",
+    "texto": "Inventario, compras, contabilidad, redes y nuevas vías de venta."
    },
    {
     "titulo": "30 · 60 · 90 días",
@@ -264,14 +332,14 @@
    }
   ],
   "siguiente_etapa": {
-   "titulo": "Etapa siguiente",
-   "texto": "Conexiones con Como y Mercasys y tareas que corren solas, a evaluar con los resultados."
+   "titulo": "Más adelante",
+   "texto": "Conexiones con MercadoLibre, Kommo, Mercasist y Como, y tareas que corren solas, a evaluar con los resultados."
   }
  },
  "logistica": {
   "modalidad": "Presencial o virtual, a acordar en la reunión de arranque.",
   "participantes": "La dueña de {cliente_corto}, que decide y concentra hoy estos procesos.",
-  "arranque": "El proyecto arranca en enero; una reunión de arranque de 30 min, aparte, acuerda el calendario."
+  "arranque": "Etapa 1 primero, con opción de empezar este año; etapa 2 en enero. Arranque de 30 min, aparte."
  },
  "seguimiento": {
   "rango": "30, 60 y 90 días",
@@ -293,26 +361,24 @@
  },
  "entregables": {
   "titulo": "Lo que recibe {cliente_corto}.",
-  "subtitulo": "Lo que se llevan: **un cerebro en uso** para el inventario, las compras y las finanzas, más el seguimiento a {rango_seguimiento}.",
+  "subtitulo": "Lo que se llevan: **un cerebro en uso** para atender, enviar, comprar y cerrar cuentas, más el seguimiento a {rango_seguimiento}.",
   "etiqueta_transversales": "Para todo el proyecto",
   "transversales": [
-   "Línea base del tiempo que toman hoy compras y finanzas.",
+   "Línea base del tiempo que toman hoy sus tareas del día.",
    "Criterios de uso seguro de la información.",
    "Seguimiento a 30, 60 y 90 días con medición."
   ],
   "etiqueta_valor": "Valor inmediato",
   "valor_inmediato": [
    "Con la base: Claude explicado y los criterios escritos.",
-   "Con el inventario: lo que llega, verificado y registrado.",
-   "Al cerrar: compras y finanzas con el cerebro."
-  ],
-  "columnas_por_carril": [
-   1
+   "Con la etapa 1: respuestas y envíos con su criterio.",
+   "Con la etapa 2: inventario, compras y cuentas al día."
   ],
   "impacto": {
    "enfoque": "operacion",
-   "texto": "Las decisiones de **compra, inventario y finanzas** dejan de vivir solo en la memoria de la dueña: el cerebro las trabaja con su criterio y con datos ordenados, para decidir con más control."
-  }
+   "texto": "Las **tareas del día**, de responder a cerrar cuentas, dejan de vivir solo en la memoria de la dueña: el cerebro las trabaja con su criterio y con datos ordenados, para decidir con más control."
+  },
+  "compacto": true
  },
  "retorno": {
   "modo": "metodo",
@@ -323,7 +389,7 @@
   "pasos": [
    {
     "titulo": "Punto de partida",
-    "texto": "Cuánto toman hoy las compras, el inventario y el cierre financiero. Es la **línea base**."
+    "texto": "Cuánto toman hoy responder, enviar, comprar y cerrar cuentas. Es la **línea base**."
    },
    {
     "titulo": "Tiempo con el cerebro",
@@ -336,6 +402,10 @@
    {
     "titulo": "Faltantes y excesos",
     "texto": "Cuántos quiebres de stock y sobrecompras hay hoy y cuántos después."
+   },
+   {
+    "titulo": "Reputación",
+    "texto": "Cómo evoluciona la reputación en MercadoLibre frente a la meta que la dueña se fijó."
    },
    {
     "titulo": "Gasto de operar",
@@ -375,7 +445,7 @@
   "gancho": "A los 90 días del cierre, {cliente_corto} contará con el tiempo recuperado y los faltantes evitados, medidos contra su línea base."
  },
  "inversion": {
-  "duracion": "**{h_total} horas con la dueña** de {cliente_corto}, en cuatro entregables, y seguimiento a {rango_seguimiento}.",
+  "duracion": "**{h_total} horas con la dueña** de {cliente_corto}, en dos etapas, y seguimiento a {rango_seguimiento}.",
   "licencias": {
    "titulo": "Licenciamiento · aparte de esta inversión",
    "tarjetas": [
@@ -389,7 +459,7 @@
   },
   "programa": [
    "Construcción de 1 Cerebro Digital con Claude para {cliente_corto} ({codigo}).",
-   "Cuatro entregables de 2 horas guiados por Intezia: base, inventario, compras y finanzas.",
+   "Dos etapas guiadas por Intezia: lo urgente (atención y envíos) y lo importante (inventario, compras, cuentas, redes y ventas).",
    "{h_total} horas con la dueña, más 30 min de reunión de arranque aparte. Licencias aparte."
   ],
   "notas": [
@@ -409,35 +479,42 @@
   "pasos": [
    {
     "titulo": "Cuenta y arranque",
-    "texto": "Se deja lista la cuenta de Claude Team (mínimo 2 puestos) y se confirma el arranque en enero."
+    "texto": "Se deja lista la cuenta de Claude Team (mínimo 2 puestos) y se confirma el arranque de la etapa 1."
    },
    {
     "titulo": "Casos reales",
-    "texto": "La dueña elige una llegada de mercancía, una compra y un cierre reales, sin claves ni datos bancarios."
+    "texto": "La dueña elige un mensaje de cliente, un envío y un cierre reales, sin claves ni datos bancarios."
    },
    {
     "titulo": "Reunión de arranque",
-    "texto": "Media hora para acordar el calendario de las 8 horas y elegir los casos reales."
+    "texto": "Media hora para acordar el calendario de las {h_total} horas y de las dos etapas."
    }
   ]
  },
  "supuestos": [
+  "**Ajuste pedido por Verónica Rubio (02/12/2026):** el alcance incluye todos los puntos de la matriz de cuatro cuadrantes de la dueña (23 tareas: 5 en «Hacer», 14 en «Programar», 4 en «Delegar»; «Eliminar» llegó vacío). Lo urgente es la etapa 1 (se evaluaría realizar este mismo año) y lo importante, la etapa 2 (a completar en enero). «Delegar» (urgente pero no importante) se puso en la etapa 1 por urgente: por confirmar con Verónica.",
+  "**Horas: 10 h (antes 8 h, +25 %)**, ajustadas para que la cotización no varíe significativamente. Etapa 1: 4 h (base 1, respuestas 2, envíos 1). Etapa 2: 6 h (inventario 1, compras 1, contabilidad 2, redes 1, ventas y nuevas vías 1). El reparto es mío, por confirmar con Ivana. Los 23 puntos se agrupan por afinidad en 8 entregables que comparten un mismo método (criterios escritos, prueba con casos reales y uso), por eso 10 h alcanzan; los más densos son EN-1 y VN-1 (5 puntos de la matriz en 1 h cada uno).",
+  "Hoja de inversión única, sin partes: el pedido es una sola cotización que la dueña apruebe de una vez. Si Ventas quiere un valor por etapa, `inversion.partes` lo permite (4 h y 6 h).",
   "**Ajuste de Ivana (16/11/2026):** la reunión de arranque pasa de 1 h a 30 min (también en la CAI-098, que además sube a 26 h).",
-  "Pedido de Ivana (16/11/2026): Cerebro Digital para la dueña de GSC Moda, aparte de la CAI-098, con Verónica Rubio como asesora. Respuestas de Ivana: Educación y sin alianza; impacto con enfoque operación; herramienta Claude; hoja sin partes; 8 h; nombrar en el cerebro los 4 procesos de la ficha; mencionar lo que se propuso (procura con histórico, inventario, contenido de Instagram y Google, finanzas en Excel) y el arranque en enero, y solo eso.",
-  "Los 4 procesos de la ficha están nombrados como entregables: 1 atención y respuesta a clientes (criterios escritos, en CD-1, con la base de Claude), 2 control de inventario (CD-2), 3 procura y compras a proveedores (CD-3) y 4 paperwork contable y control financiero (CD-4). 8 h = 4 entregables de 2 h; el reparto es mío, por confirmar con Ivana. El proceso 1 se solapa con la CAI-098 (AT-1 a AT-4), que lo trabaja con el equipo: aquí solo se escribe el criterio con el que la dueña supervisa.",
-  "Contenido de Instagram y Google, despachos nacionales y la conexión con Como y Mercasys van en «Otras tareas que se pueden explorar al empezar», sin horas ni compromiso. Mercadeo y contenido no es uno de los 4 procesos de la ficha.",
-  "Sin agente de IA (se le aclaró a la cliente en la reunión y lo recibió bien) y sin las palabras «agente» ni «bot» más que en el límite de alcance. Sin referencias a precios internos del Cerebro Digital («a partir de 2.300»): son para la asesora, no para el deck.",
-  "Contexto interno que no va en el deck: Carmen es contadora pública y consultora; rechaza los bots genéricos; sabe qué debería hacer y no lo hace por carga operativa («el único argumento que le mueve la aguja es ejecución acompañada»); su ancho de banda es el riesgo principal, porque cada entregable depende de su presencia. Se le mostró el Cerebro Digital en vivo (cotización y video) y reaccionó con «suena todo soñado». Su proveedor externo de IT (El Linker) podría ser el gancho de expansión: no se menciona.",
-  "Arranque: solo se dice «arranca en enero» (instrucción de Ivana). El 10 de enero, el posible adelanto en diciembre y la disponibilidad después de las 6 p.m. o en sábados quedan en el brief. Sin semanas, sesiones ni fechas (§4.23).",
-  "Claude no está soportado oficialmente en Venezuela: el deck no promete acceso ni VPN. Licencias: valor de lista de Claude Team verificado el 28/10/2026 (CAI-070), no reverificado el 16/11/2026. Mínimo 2 puestos: para un cerebro personal, el segundo puesto puede ser de alguien de confianza; confirmar con Ivana.",
-  "Sin facilidad de pago (omitida), como en las últimas propuestas; hoja de inversión única con campos vacíos para ventas, sin partes. Seguimiento 30-60-90 estándar."
+  "Versión inicial (16/11/2026): Cerebro Digital para la dueña de GSC Moda, aparte de la CAI-098, con Verónica Rubio como asesora; Educación y sin alianza; impacto con enfoque operación; herramienta Claude; hoja sin partes; 8 h en 4 entregables de 2 h (base, inventario, compras y finanzas) por los 4 procesos de la ficha. Los 4 procesos siguen dentro de los entregables RE-1, IN-1, IN-2 y CO-1.",
+  "El proceso 1 de la ficha (atención) se solapa con la CAI-098 (AT-1 a AT-4), que lo trabaja con el equipo: aquí solo se escribe el criterio con el que la dueña responde y supervisa, y se arma su Skill de respuestas.",
+  "Instagram y las redes ya están en el alcance (RC-1) porque están en la matriz. Creativos para Google, despachos nacionales y las conexiones con Como y Mercasist siguen en «Otras tareas que se pueden explorar al empezar», sin horas ni compromiso. En la matriz el nombre es «Mercasist»; en la ficha y la transcripción figuraba «Mercasys».",
+  "Sin agente de IA (se le aclaró a la cliente en la reunión y lo recibió bien) y sin las palabras «agente» ni «bot» más que en el límite de alcance. Responder en MercadoLibre, Kommo, el correo y las redes es redactar el borrador cuando la dueña lo pide: no hay conexión automática. Preparar nómina y pagos es ordenar y revisar: el cerebro no paga. Sin referencias a precios internos del Cerebro Digital («a partir de 2.300»): son para la asesora, no para el deck.",
+  "Contexto interno que no va en el deck: Carmen es contadora pública y consultora; rechaza los bots genéricos; sabe qué debería hacer y no lo hace por carga operativa («el único argumento que le mueve la aguja es ejecución acompañada»); su ancho de banda es el riesgo principal, porque cada entregable depende de su presencia (más ahora, con 10 h y 8 entregables). Se le mostró el Cerebro Digital en vivo (cotización y video) y reaccionó con «suena todo soñado». Su proveedor externo de IT (El Linker) podría ser el gancho de expansión: no se menciona.",
+  "Arranque: la etapa 1 «con opción de empezar este año» (Verónica dijo «evaluaríamos») y la etapa 2 «en enero». Es una marca de etapa, no un calendario: sin semanas, sesiones ni fechas (§4.23). El 10 de enero y la disponibilidad después de las 6 p.m. o en sábados quedan en el brief.",
+  "Claude no está soportado oficialmente en Venezuela: el deck no promete acceso ni VPN. Licencias: valor de lista de Claude Team verificado el 28/10/2026 (CAI-070), no reverificado. Mínimo 2 puestos: para un cerebro personal, el segundo puesto puede ser de alguien de confianza; confirmar con Ivana.",
+  "Sin facilidad de pago (omitida), como en las últimas propuestas. Seguimiento 30-60-90 estándar desde el cierre del proyecto."
  ],
  "pendientes": [
-  "Confirmar con Ivana el reparto de 2 h por entregable y cómo se solapa el proceso 1 (atención) con la CAI-098.",
+  "Confirmar con Ivana las 10 h y su reparto (etapa 1: 4 h; etapa 2: 6 h). Si el valor tiene que quedar en 8 h, hay que sacar un entregable de la etapa 2 (lo natural es VN-1 o RC-1) o pasar EN-1 a la etapa 2; con 12 h el reparto sería más holgado (EN-1 y VN-1 a 2 h).",
+  "Confirmar con Verónica que «Delegar» (urgente pero no importante) va en la etapa 1 con «Hacer». «Eliminar» llegó vacío.",
+  "Confirmar con Verónica si la etapa 1 puede empezar este año: el deck dice «con opción de empezar este año», no lo promete.",
+  "Confirmar que «Mercasist» (matriz) es el mismo sistema que «Mercasys» (ficha), y que el 85 % de reputación es la meta de MercadoLibre.",
   "Reverificar el valor de lista de Claude Team (USD 25 o USD 20 anual, mínimo 2 puestos; verificado el 28/10/2026) y quién ocupa el segundo puesto.",
   "Confirmar la modalidad (presencial o virtual); Carmen no definió horario ni duración, y su disponibilidad real empieza en enero.",
   "Transcripción incompleta: llega al minuto 49. Revisar la parte final por si trae algo que cambie el alcance.",
-  "Decidir si se agrega la hoja de facilidad de pago; valor, descuento y total: campos vacíos para ventas.",
+  "Valor, descuento y total: campos vacíos para ventas (un solo total por las 10 h). Decidir si se agrega la hoja de facilidad de pago.",
   "Verónica quedó en enviar por WhatsApp ejemplos de videos hechos con IA; la propuesta llega por correo antes de agendar la reunión de presentación."
- ]
+ ],
+ "por_fases": true
 }
