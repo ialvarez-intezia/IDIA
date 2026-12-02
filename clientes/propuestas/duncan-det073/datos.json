@@ -1,0 +1,498 @@
+{
+ "version": 3,
+ "cliente": {
+  "nombre": "Duncan",
+  "slug": "duncan-det073",
+  "codigo": "DET-073",
+  "nombre_pie": "Duncan"
+ },
+ "division": "educacion",
+ "alianza": false,
+ "sin_horas_trabajo": true,
+ "servicio_rotulo": "Servicio de Detección y Habilidades",
+ "meta_servicio": "deteccion",
+ "por_fases": true,
+ "omitir": [
+  "pago"
+ ],
+ "meta_tipo": "Detección y Habilidades · Detección de 8 h y Cerebro Digital de 12 h en dos etapas (estructura de costos de fabricación), 20 h · calendario referencial · formato compacto v3",
+ "eje": "Mapear la estructura de costos de fabricación, del insumo al producto terminado, y sistematizarla en un Cerebro Digital que el equipo del departamento opera y sigue construyendo",
+ "origen": "Pedido de Verónica Rubio a Keiber Quintana, en dos transcripciones del 02/12/2026: sistematizar la estructura de costos de una empresa manufacturera (baterías y soluciones de energía), con una Detección y un Cerebro Digital. Sin Ficha de Levantamiento ni transcripción de una reunión con el cliente",
+ "fuente_insumo": "Dos transcripciones (02/12/2026) del pedido de Verónica Rubio a Keiber Quintana. Sin Ficha de Levantamiento ni transcripción de reunión con el cliente",
+ "siglas_ok": [
+  "IA"
+ ],
+ "frases_ok": [
+  "costos",
+  "costo"
+ ],
+ "vocabulario": {
+  "solucion": [
+   "entregable",
+   "entregables"
+  ],
+  "area": [
+   "bloque",
+   "bloques"
+  ]
+ },
+ "portada": {
+  "titulo_lineas": [
+   "Estructura de costos de fabricación",
+   "sistematizada en un Cerebro Digital"
+  ],
+  "titulo_destacado": "de {cliente_corto}",
+  "lead": "Una **Detección** para mapear la estructura de costos, del insumo al producto terminado, y un **Cerebro Digital** que la deja sistematizada para que el equipo del departamento la opere y la siga construyendo.",
+  "hechos": [
+   {
+    "num": "Completa",
+    "texto": "la estructura recorre toda la fabricación, desde el insumo hasta el producto terminado.",
+    "resuelto_por": [
+     "LEV-1",
+     "PRO-1"
+    ]
+   },
+   {
+    "num": "China",
+    "texto": "parte de los componentes se importa y lleva su propio costo hasta llegar a planta.",
+    "resuelto_por": [
+     "INS-2"
+    ]
+   },
+   {
+    "num": "Criterio",
+    "texto": "las reglas para calcularla viven en la experiencia de quien la lleva y falta dejarlas escritas.",
+    "resuelto_por": [
+     "LEV-1",
+     "PTE-2"
+    ]
+   }
+  ]
+ },
+ "carriles": [
+  {
+   "id": "cerebro",
+   "nombre": "Cerebro Digital",
+   "nombre_corto": "Cerebro",
+   "color": "amarillo"
+  }
+ ],
+ "areas": [
+  {
+   "id": "LEV",
+   "nombre": "Estructura de costos, de punta a punta",
+   "carril": "cerebro",
+   "frente": "A",
+   "proceso_base": true,
+   "para_que": "Mapear cómo se calcula cada costo y con qué reglas, del insumo al producto terminado",
+   "soluciones": [
+    {
+     "id": "LEV-1",
+     "entregable": "Mapa de la estructura de costos",
+     "h": 8,
+     "fase": "F1",
+     "detalle": "Referencia interna (8 h: 4 jornadas de 2 h, del 7 al 10 de diciembre, fechas dadas por Verónica Rubio). Con quien lleva hoy la estructura de costos, las 2 personas del departamento y la dirección del área. Se levanta, con ejemplos reales, cómo se calcula el costo de cada insumo y componente (nacional e importado de China), cómo se suma en cada etapa del proceso y cómo se llega al costo del producto terminado, y qué datos, archivos y reglas se usan y dónde viven. Entrega el mapa escrito de la estructura de costos, que es la base del Cerebro Digital. La Detección no pre-recomienda herramienta (§4.22).",
+     "incluye": [
+      "Insumos y componentes, nacionales y de China",
+      "El costo que se suma en cada etapa del proceso",
+      "Reglas, datos y archivos que se usan hoy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "INS",
+   "nombre": "Insumos y componentes",
+   "carril": "cerebro",
+   "frente": "A",
+   "para_que": "El costo de cada insumo, nacional o importado, calculado con una misma regla",
+   "soluciones": [
+    {
+     "id": "INS-1",
+     "entregable": "Costo de insumos y componentes nacionales",
+     "h": 2,
+     "fase": "F2",
+     "detalle": "Referencia interna (2 h, con las 2 personas del departamento). Se escribe en el Cerebro Digital la regla con la que se calcula el costo de cada insumo y componente nacional, con los datos que Duncan decida compartir. Se prueba con casos reales. Entrega la regla en uso y su explicación.",
+     "incluye": [
+      "Cómo se calcula el costo de cada insumo",
+      "Las reglas, escritas en el cerebro",
+      "Prueba con casos reales"
+     ]
+    },
+    {
+     "id": "INS-2",
+     "entregable": "Costo de las importaciones de China",
+     "h": 2,
+     "fase": "F2",
+     "detalle": "Referencia interna (2 h, con las 2 personas del departamento). Se escribe en el Cerebro Digital cómo se pasa del pedido de un componente importado a su costo final en planta, con los gastos de importación que Duncan use hoy, bajo el mismo método que los insumos nacionales. Se prueba con importaciones reales. Entrega la regla en uso. Qué gastos de importación se suman y en qué moneda se llevan: por confirmar en la Detección.",
+     "incluye": [
+      "Del pedido al costo final de cada componente",
+      "Los gastos de importación, con el mismo método"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PRO",
+   "nombre": "Proceso de fabricación",
+   "carril": "cerebro",
+   "frente": "A",
+   "para_que": "El costo que se suma en cada etapa, hasta llegar al producto terminado",
+   "soluciones": [
+    {
+     "id": "PRO-1",
+     "entregable": "Costo acumulado por etapa del proceso",
+     "h": 4,
+     "fase": "F2",
+     "detalle": "Referencia interna (4 h, con las 2 personas del departamento y la dirección del área en la revisión). Es el entregable más denso de la etapa 1: el Cerebro Digital sigue el proceso de fabricación completo y suma el costo en cada etapa, con los insumos de INS-1 e INS-2. Se construye sobre el mapa de la Detección y se prueba con productos reales. Entrega la regla de acumulación en uso y la explicación de cada etapa. Cuántas etapas y cuántos productos entran: por confirmar en la Detección.",
+     "incluye": [
+      "El costo que se suma en cada etapa",
+      "De la materia prima al producto terminado",
+      "Prueba con productos reales"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PTE",
+   "nombre": "Producto terminado y traspaso",
+   "carril": "cerebro",
+   "frente": "A",
+   "para_que": "Consultar el costo de cada producto y dejar al equipo operando el cerebro",
+   "soluciones": [
+    {
+     "id": "PTE-1",
+     "entregable": "Costo del producto terminado",
+     "h": 2,
+     "fase": "F3",
+     "detalle": "Referencia interna (2 h, con las 2 personas del departamento). Con lo construido en la etapa 1, el Cerebro Digital responde cuánto cuesta un producto terminado y explica cómo se calculó. Completa lo que no haya cerrado en la etapa 1 (productos o componentes que falten). Entrega la consulta en uso.",
+     "incluye": [
+      "Consultar el costo de cada producto",
+      "El cerebro explica cómo se calculó"
+     ]
+    },
+    {
+     "id": "PTE-2",
+     "entregable": "Guía de uso y traspaso al equipo",
+     "h": 2,
+     "fase": "F3",
+     "detalle": "Referencia interna (2 h, con las 2 personas del departamento y la dirección del área). Guía escrita para consultar y actualizar el Cerebro Digital, práctica con quienes lo operarán y criterios para agregar productos y componentes nuevos sin empezar de cero. Es lo que permite que el equipo continúe solo. Entrega la guía y el cerebro en manos del equipo.",
+     "incluye": [
+      "Guía para consultar y actualizar el cerebro",
+      "Práctica con las personas del departamento",
+      "Criterios para agregar productos nuevos"
+     ]
+    }
+   ]
+  }
+ ],
+ "alcance": {
+  "titulo": "Primero se mapea, luego se construye.",
+  "subtitulo": "Una **Detección** de la estructura de costos y un **Cerebro Digital** que el equipo opera y sigue construyendo.",
+  "etiqueta_fuera": "Fuera de este alcance",
+  "fuera_alcance": [
+   "Reemplazar los sistemas con los que hoy se llevan los costos: el cerebro trabaja con lo que ya existe.",
+   "Decidir costos o aprobar compras: el cerebro calcula y explica, y decide el departamento.",
+   "Agentes de IA y flujos automáticos: el cerebro responde cuando se le consulta.",
+   "Las licencias de la herramienta de IA, que van aparte y se definen en la Detección."
+  ]
+ },
+ "metodo": {
+  "titulo": "Así trabajamos el proyecto.",
+  "subtitulo": "Se levanta con quien conoce la estructura de costos y se construye con las personas que la operan, sobre datos reales.",
+  "quien_construye": "**Intezia guía** y las personas del departamento construyen el cerebro sobre los costos reales de {cliente_corto}, para que quede instalado en el equipo.",
+  "por_que_orden": "Primero se mapea, porque el cerebro solo puede guardar lo que ya está claro; después se construye por partes, de los insumos al producto terminado.",
+  "practica": [
+   {
+    "titulo": "Un mapa antes del cerebro",
+    "texto": "La Detección deja escrito cómo se calcula cada costo, para construir sobre algo verificado."
+   },
+   {
+    "titulo": "Construido por el equipo",
+    "texto": "Las personas del departamento construyen con Intezia, con la dirección del área en cada revisión."
+   },
+   {
+    "titulo": "Lo que hace y lo que no",
+    "texto": "Calcula y explica cuando se le consulta; no cambia ni aprueba costos por su cuenta."
+   }
+  ],
+  "datos": "Los costos, las compras y los proveedores son información confidencial: solo se carga en el cerebro lo que {cliente_corto} decide compartir, y no se suben claves ni datos bancarios.",
+  "pasos": [
+   {
+    "titulo": "Levantamos",
+    "texto": "La estructura de costos, de punta a punta."
+   },
+   {
+    "titulo": "Construimos",
+    "texto": "El cerebro, por partes, con el equipo."
+   },
+   {
+    "titulo": "Adoptamos",
+    "texto": "El equipo calcula y consulta con el cerebro."
+   },
+   {
+    "titulo": "Medimos",
+    "texto": "El avance, a 30, 60 y 90 días."
+   }
+  ]
+ },
+ "logistica": {
+  "modalidad": "Presencial o virtual, a acordar en la reunión de arranque.",
+  "participantes": "Quien lleva los costos, las 2 personas que los operarán en el departamento y la dirección del área.",
+  "arranque": "Primero la Detección; el Cerebro Digital sigue de inmediato, en dos etapas.",
+  "ritmo": "Según la agenda del departamento, sin frenar su operación diaria."
+ },
+ "fases": [
+  {
+   "id": "F1",
+   "titulo": "Detección",
+   "descripcion": "mapear la estructura de costos"
+  },
+  {
+   "id": "F2",
+   "titulo": "Cerebro, etapa 1",
+   "descripcion": "insumos, importaciones y proceso",
+   "destacada": true
+  },
+  {
+   "id": "F3",
+   "titulo": "Cerebro, etapa 2",
+   "descripcion": "producto terminado y traspaso"
+  }
+ ],
+ "frentes": [
+  {
+   "id": "A",
+   "carril": "cerebro",
+   "nombre": "La estructura de costos",
+   "celdas": {
+    "F1": "Del insumo al producto terminado, con las reglas de cada cálculo.",
+    "F2": "Costo de insumos, de importaciones y acumulado por etapa del proceso.",
+    "F3": "Costo del producto terminado y traspaso al equipo."
+   }
+  }
+ ],
+ "ruta": {
+  "titulo": "De mapear los costos a un cerebro en uso.",
+  "subtitulo": "Las fechas son una guía y se confirman en la reunión de arranque. El **seguimiento** a 30, 60 y 90 días corre desde el cierre del proyecto.",
+  "nota": "Un solo proyecto de {h_total} horas: {h_f1} de Detección, {h_f2} de la etapa 1 y {h_f3} de la etapa 2 del Cerebro Digital.",
+  "hitos": [
+   {
+    "titulo": "Detección",
+    "texto": "Estructura de costos mapeada, del insumo al producto terminado."
+   },
+   {
+    "titulo": "Etapa 1",
+    "texto": "Insumos, importaciones y proceso, en el Cerebro Digital."
+   },
+   {
+    "titulo": "Etapa 2",
+    "texto": "Costo del producto terminado y traspaso al equipo."
+   },
+   {
+    "titulo": "30 · 60 · 90 días",
+    "texto": "Seguimiento: uso, ajustes y tiempo recuperado."
+   }
+  ]
+ },
+ "calendario": {
+  "titulo": "Calendario referencial de arranque.",
+  "subtitulo": "La Detección va del 7 al 10 de diciembre; el Cerebro Digital arranca en diciembre y se completa en enero.",
+  "etiqueta": "Referencial · arranque el 7 de diciembre",
+  "intro": "Las fechas son una guía, no un compromiso: se confirman y ajustan en la reunión de arranque. Si el cerebro queda completo este año, la etapa 2 se adelanta.",
+  "filas": [
+   {
+    "fecha": "7 dic",
+    "etapa": "Detección · día 1",
+    "texto": "Insumos y componentes nacionales: cómo se calcula su costo."
+   },
+   {
+    "fecha": "8 dic",
+    "etapa": "Detección · día 2",
+    "texto": "Importaciones de China: del pedido al costo final de cada componente."
+   },
+   {
+    "fecha": "9 dic",
+    "etapa": "Detección · día 3",
+    "texto": "Proceso de fabricación: el costo que se suma en cada etapa."
+   },
+   {
+    "fecha": "10 dic",
+    "etapa": "Detección · día 4",
+    "texto": "Producto terminado: cierre del mapa y acuerdos para construir el cerebro."
+   },
+   {
+    "fecha": "Desde el 11 dic",
+    "etapa": "Cerebro, etapa 1",
+    "texto": "Se construye con el equipo el núcleo: insumos, importaciones y proceso."
+   },
+   {
+    "fecha": "Enero",
+    "etapa": "Cerebro, etapa 2",
+    "texto": "Se completa lo que falte: costo del producto terminado y traspaso al equipo."
+   },
+   {
+    "fecha": "Tras el cierre",
+    "etapa": "Seguimiento",
+    "texto": "A 30, 60 y 90 días: uso del cerebro, ajustes y tiempo recuperado."
+   }
+  ]
+ },
+ "seguimiento": {
+  "rango": "30, 60 y 90 días",
+  "texto": "Seguimiento desde el cierre del proyecto",
+  "items": [
+   {
+    "dias": "30 días",
+    "texto": "Uso del cerebro en el cálculo real"
+   },
+   {
+    "dias": "60 días",
+    "texto": "Ajustes y productos nuevos"
+   },
+   {
+    "dias": "90 días",
+    "texto": "Tiempo recuperado y coherencia"
+   }
+  ]
+ },
+ "entregables": {
+  "titulo": "Lo que recibe {cliente_corto}.",
+  "subtitulo": "Lo que se llevan: **la estructura de costos mapeada y un Cerebro Digital en uso**, más el seguimiento a {rango_seguimiento}.",
+  "etiqueta_transversales": "Para todo el proyecto",
+  "transversales": [
+   "Línea base del tiempo que toma hoy calcular un costo.",
+   "Cuaderno de trabajo digital del proyecto.",
+   "Seguimiento a 30, 60 y 90 días con medición."
+  ],
+  "etiqueta_valor": "Valor inmediato",
+  "valor_inmediato": [
+   "Con la Detección: la estructura de costos mapeada.",
+   "Con la etapa 1: insumos, importaciones y proceso en el cerebro.",
+   "Con la etapa 2: el costo del producto y el equipo operándolo."
+  ],
+  "impacto": {
+   "enfoque": "operacion",
+   "texto": "La estructura de costos pasa de vivir en la experiencia de pocas personas a quedar **escrita y viva en el Cerebro Digital**, para que todo el departamento calcule con el mismo criterio."
+  }
+ },
+ "retorno": {
+  "modo": "metodo",
+  "posiciones": false,
+  "titulo": "Retorno esperado: tiempo recuperado, medido.",
+  "subtitulo": "Se mide contra la línea base que el departamento deja al empezar y se sigue a 30, 60 y 90 días.",
+  "etiqueta_pasos": "Cómo se calcula",
+  "pasos": [
+   {
+    "titulo": "Punto de partida",
+    "texto": "Cuánto toma hoy calcular el costo de un producto, de la materia prima al terminado. Es la **línea base**."
+   },
+   {
+    "titulo": "Tiempo con el cerebro",
+    "texto": "Lo que toma el mismo cálculo con el cerebro en uso."
+   },
+   {
+    "titulo": "Horas recuperadas",
+    "texto": "Diferencia entre ambos tiempos: una estimación referencial, sin compromiso de resultado."
+   },
+   {
+    "titulo": "Coherencia del cálculo",
+    "texto": "Cuántas veces dos personas calculan distinto el mismo costo, antes y después."
+   }
+  ],
+  "etiqueta_metas": "Calendario de seguimiento y medición",
+  "metas": [
+   {
+    "dias": "30 días",
+    "texto": "El cerebro en uso real y la línea base validada con el departamento."
+   },
+   {
+    "dias": "60 días",
+    "texto": "Ajustes del cerebro y horas recuperadas medidas contra la línea base."
+   },
+   {
+    "dias": "90 días",
+    "texto": "Medición del tiempo recuperado y de la coherencia del cálculo entre las personas."
+   }
+  ],
+  "etiqueta_destino": "Hacia dónde va el proyecto",
+  "destino": [
+   {
+    "rotulo": "Un solo criterio",
+    "texto": "Todo el equipo calcula el costo **con las mismas reglas**, escritas en el cerebro."
+   },
+   {
+    "rotulo": "Importaciones a la vista",
+    "texto": "Lo que viene de China se calcula **con el mismo método** que el resto."
+   },
+   {
+    "rotulo": "Un cerebro que crece",
+    "texto": "El equipo suma productos y componentes nuevos sin empezar de cero."
+   }
+  ],
+  "gancho": "A los 90 días del cierre, {cliente_corto} contará con el tiempo recuperado y la coherencia del cálculo, medidos contra su línea base."
+ },
+ "inversion": {
+  "duracion": "**{h_total} horas** en total, entre la Detección y las dos etapas del Cerebro Digital. Seguimiento a {rango_seguimiento}.",
+  "programa": [
+   "Servicio de Detección y Habilidades para {cliente_corto} ({codigo}).",
+   "Detección de la estructura de costos, del insumo al producto terminado.",
+   "Construcción de 1 Cerebro Digital en dos etapas, con el equipo del departamento.",
+   "Seguimiento a 30, 60 y 90 días."
+  ],
+  "notas": [
+   "Garantía 30-60-90: seguimiento a {rango_seguimiento} desde el cierre del proyecto.",
+   "Términos y condiciones: los del enlace de «Importante», que ambas partes aceptan al avanzar con esta propuesta.",
+   "Las licencias de la herramienta de IA van aparte y se definen en la Detección."
+  ],
+  "garantia_texto": "Estamos contigo hasta que el cerebro quede en uso."
+ },
+ "proximos_pasos": {
+  "subtitulo": "Esto es lo que sigue cuando {cliente_corto} confirme la propuesta.",
+  "asesora": {
+   "nombre": "Verónica Rubio",
+   "cargo": "Asesora comercial",
+   "correo": "vrubio01@intezia.com",
+   "telefono": "+58 422 3355505"
+  },
+  "pasos": [
+   {
+    "titulo": "Revisión de propuesta",
+    "texto": "Revisamos la propuesta con la dirección del área y resolvemos sus dudas."
+   },
+   {
+    "titulo": "Quiénes y qué datos",
+    "texto": "Acordamos quiénes participan y qué información de costos se comparte en la Detección."
+   },
+   {
+    "titulo": "Reunión de arranque",
+    "texto": "Reunión de unos 30 minutos para alinear la Detección y las dos etapas del cerebro."
+   }
+  ]
+ },
+ "supuestos": [
+  "**Pedido (Keiber Quintana, 02/12/2026):** propuesta DET-073 para Duncan a partir de dos transcripciones de lo que pidió Verónica Rubio (una de ellas, de Granola, escribe «Dunker»; se tomó «Duncan», que es como lo nombró Keiber). Empresa manufacturera de baterías y soluciones de energía. Pide sistematizar la estructura de costos de fabricación, del insumo al producto terminado, con componentes importados de China y muchos más, para que el equipo del departamento (2 personas y la dirección del área, que sabe algo del tema) pueda operarla y seguir construyéndola.",
+  "**Insumos (§4.23):** no hay Ficha de Levantamiento ni transcripción de una reunión con el cliente; la fuente son esas dos transcripciones. Todo lo que dice el deck sale de ellas. No se nombran productos, procesos, sistemas ni personas del cliente, y no se inventan cifras (cuántos productos, componentes importados o etapas tiene la fabricación).",
+  "**Estructura:** una sola propuesta en dos partes, Detección y Habilidades, en el formato de Habilidades con `servicio_rotulo` («Servicio de Detección y Habilidades») y `por_fases` (como CAI-032 y DET-063). `meta.json` queda en `deteccion` (código DET y combo parcial, §4.1a). La Detección es la fase 1 (`proceso_base`); el Cerebro Digital va en dos etapas, la 1 desde el 11 de diciembre y la 2 en enero.",
+  "**Lo que no dice el deck (pedido de Keiber, 02/12/2026):** no se explica por qué se fijan esas fechas ni se habla de cambios en el equipo. El deck habla de levantar y escribir el criterio con el que hoy se calcula la estructura y de dejar al equipo operándola. El contexto concreto no se registra aquí.",
+  "**División y alianza:** Educación y sin alianza, por la «estructura habitual» que pidió Keiber; no se lo confirmó nadie. Asesora comercial: Verónica Rubio (quien hizo el pedido); correo y teléfono tomados de la CAI-099.",
+  "**Horas (estimación mía, por confirmar con Ivana): 20 h.** Detección 8 h (4 jornadas de 2 h, del 7 al 10 de diciembre, las fechas que dio Verónica). Cerebro Digital 12 h: etapa 1, 8 h (insumos nacionales 2, importaciones de China 2, proceso de fabricación 4); etapa 2, 4 h (costo del producto terminado 2, guía y traspaso 2). El reparto por día de la Detección (insumos, importaciones, proceso y producto terminado) también es mío, para confirmar con Verónica.",
+  "**Calendario:** es la hoja pedida por Verónica (Detección del 7 al 10 de diciembre y Cerebro Digital con su parte de este año y su parte de enero). Es una excepción puntual al §4.23 (como Prodimic DET-059): fechas solo en esa slide, referenciales y sujetas a la reunión de arranque. El 7 de diciembre es lunes y el 10, jueves. No se asumió una pausa de fin de año: confirmar las fechas de cierre de Intezia en diciembre.",
+  "**Etapa 2:** es el margen para completar en enero lo que no cierre este año. Si todo cierra en 2026, la etapa 2 se adelanta («o si este año se fue completo, bueno, sí», dijo Verónica). Las 12 h son el total del Cerebro Digital; por confirmar con Ivana si el valor cambia en ese caso.",
+  "**Herramienta:** el deck habla de «Cerebro Digital» y «la herramienta de IA» sin nombrarla, como en la variante de GSC Moda (Claude no está oficialmente soportado en Venezuela) y porque una Detección no pre-recomienda herramienta (§4.22). Verónica mencionó tres opciones (agente de IA, Cerebro Digital o flujo automatizado) y pidió el Cerebro Digital; el deck deja los agentes y los flujos automáticos fuera del alcance. Las licencias van aparte y se definen en la Detección.",
+  "**Impacto:** enfoque `operacion` (tiempo, calidad y coherencia del cálculo), sin cifras ni lenguaje de nómina; lo elegí yo, hay que confirmarlo con Ivana (§4.21).",
+  "**Retorno:** modo `metodo` (línea base, horas recuperadas y coherencia del cálculo). No se inventan tiempos ni valores: el cliente no dio datos.",
+  "**Palabra «costo»:** es el tema del cliente, así que se agregó a `frases_ok` para que el generador no avise de ella. Lo que paga el cliente se dice «valor» o «inversión» en todo el deck. Sin facilidad de pago (`omitir: pago`, regla de Ivana), seguimiento 30-60-90 estándar y hoja de inversión con valores vacíos para Ventas, en REF.",
+  "**Datos sensibles:** costos, compras, proveedores e importaciones. El deck dice que solo se carga en el cerebro lo que Duncan decida compartir."
+ ],
+ "pendientes": [
+  "Valor, descuento y total: campos vacíos para Ventas (un solo total por las 20 h, Detección y Cerebro Digital juntos). Moneda REF.",
+  "Confirmar con Ivana las 20 h y su reparto (Detección 8 h; etapa 1 de 8 h; etapa 2 de 4 h), el enfoque del impacto y si el valor cambia cuando el cerebro cierra en diciembre y no hace falta la etapa 2.",
+  "Confirmar con Verónica el nombre del cliente (Duncan o Dunker), quiénes participan, la modalidad (presencial o virtual) y la disponibilidad de esas personas del 7 al 10 de diciembre.",
+  "Recibir la Ficha de Levantamiento o la transcripción de una reunión con el cliente: sin ellas, el alcance sale solo del pedido de Verónica. Cuántos productos y componentes importados tiene la fabricación y en qué herramientas viven hoy los costos (hoja de cálculo o sistema) condiciona el tamaño real del cerebro y de la etapa 1.",
+  "Confirmar si la etapa 1 (8 h) puede empezar el 11 de diciembre y cerrar este año, y las fechas de cierre de Intezia en diciembre; si no, pasa más a enero.",
+  "Confirmar el reparto de los cuatro días de la Detección (insumos, importaciones, proceso y producto terminado) con quien lleva la estructura de costos.",
+  "Confirmar que Educación y sin alianza son correctos, y el teléfono y el correo de Verónica Rubio.",
+  "Ventas debe tener a mano el valor de las licencias de la herramienta de IA para cuando el cliente pregunte; el deck no lo trae."
+ ]
+}
