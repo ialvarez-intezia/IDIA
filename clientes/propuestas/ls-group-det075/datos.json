@@ -1,0 +1,344 @@
+{
+ "version": 3,
+ "formato": "deteccion",
+ "cliente": {
+  "nombre": "LS Group",
+  "slug": "ls-group-det075",
+  "codigo": "DET-075",
+  "nombre_pie": "LS Group"
+ },
+ "division": "educacion",
+ "alianza": false,
+ "sin_horas_trabajo": true,
+ "servicio_rotulo": "Servicio de Detección",
+ "meta_servicio": "deteccion",
+ "meta_tipo": "Detección · 5 áreas de la casa matriz (Finanzas, Tecnología, Comunicaciones, Mercadeo y Legal) con nivelación de las 10 personas · 22 h (20 h de levantamiento y 2 h de nivelación) · un solo proyecto · virtual · calendario referencial · formato compacto de Detección v3",
+ "eje": "Detección de oportunidades de IA en las cinco áreas de la casa matriz de LS Group, con foco en automatizar sobre su ERP sin reemplazarlo, y nivelación del equipo",
+ "origen": "Correo de María Iribarren del 01/12/2026 con el resumen de la reunión virtual con LS Group (referido por Leomar) y su pedido de propuesta. Sin transcripción de la reunión ni Ficha de Levantamiento",
+ "fuente_insumo": "Correo de María Iribarren (01/12/2026) sobre la reunión virtual con LS Group. Sin transcripción ni Ficha de Levantamiento",
+ "siglas_ok": [
+  "IA",
+  "ERP"
+ ],
+ "omitir": [
+  "pago"
+ ],
+ "portada": {
+  "titulo_lineas": [
+   "Mapa de prioridades de IA y un",
+   "equipo nivelado"
+  ],
+  "titulo_destacado": "en {n_areas} áreas de {cliente_corto}",
+  "lead": "Auditamos las **{n_areas_txt}** de la casa matriz de {cliente_corto}, proceso por proceso, con quien hace el trabajo, y nivelamos al equipo para **liberar tiempo sin reemplazar a nadie** y sobre el ERP que ya usan.",
+  "hechos": [
+   {
+    "num": "3",
+    "texto": "personas de finanzas llevan la contabilidad de todas las empresas del grupo, cada día."
+   },
+   {
+    "num": "A mano",
+    "texto": "se pasa a la contabilidad cada comprobante de pago que baja del banco."
+   },
+   {
+    "num": "50 a 100",
+    "texto": "consultas al día atiende Tecnología, leyendo el código para responder más rápido."
+   },
+   {
+    "num": "Sin plan",
+    "texto": "el ecosistema de IA del grupo: hoy se prueban herramientas sueltas."
+   }
+  ]
+ },
+ "deteccion": {
+  "areas": [
+   "Finanzas",
+   "Tecnología",
+   "Comunicaciones",
+   "Mercadeo",
+   "Legal"
+  ],
+  "etiqueta_departamentos": "Finanzas reúne",
+  "departamentos": [
+   "Administración",
+   "Contabilidad",
+   "Recursos Humanos"
+  ],
+  "horas": {
+   "levantamiento": 20,
+   "arranque": 1,
+   "nivelacion": 2
+  },
+  "foco": "El equipo de la casa matriz, de **10 personas**: un solo proyecto para las cinco áreas, con la IA conectada al ERP de {cliente_corto} y sin reemplazarlo.",
+  "logros_minimos": 3,
+  "texto_horas": "**{h_levantamiento} horas** de levantamiento, repartidas según lo que necesite cada área.",
+  "para_que": [
+   {
+    "titulo": "Ver la operación real",
+    "texto": "Cómo trabaja hoy cada área y dónde la IA libera tiempo sin reemplazar a nadie."
+   },
+   {
+    "titulo": "Procesos completos",
+    "texto": "Cada proceso de punta a punta, no paso por paso, y cómo conectarlo con el ERP."
+   },
+   {
+    "titulo": "Definir el ecosistema",
+    "texto": "Qué herramientas de IA conviene tener y para qué labores, con los datos levantados."
+   },
+   {
+    "titulo": "Cuidar la información",
+    "texto": "Qué datos maneja cada área, quién accede a ellos y cómo se resguardan."
+   }
+  ],
+  "etapas": [
+   {
+    "titulo": "Arranque",
+    "texto": "Reunión de arranque: alcance, quiénes participan en cada área y calendario."
+   },
+   {
+    "titulo": "Nivelación",
+    "texto": "**{h_nivelacion} horas** de Fundamentos de IA para las 10 personas, en un solo grupo."
+   },
+   {
+    "titulo": "Levantamiento",
+    "texto": "Área por área, con su líder y quien hace el trabajo, por videollamada.",
+    "horas": true
+   },
+   {
+    "titulo": "Priorización",
+    "texto": "Intezia cruza lo levantado y ordena las oportunidades por impacto y esfuerzo."
+   },
+   {
+    "titulo": "Informe Final",
+    "texto": "Diagnóstico, Mapa de Calor y hoja de ruta, presentados a la dirección."
+   }
+  ],
+  "ruta_completa": [
+   {
+    "cuando": "Ahora",
+    "servicio": "Detección",
+    "texto": "Auditar las cinco áreas y nivelar al equipo en IA."
+   },
+   {
+    "cuando": "Después",
+    "servicio": "Habilidades",
+    "texto": "Construir con el equipo las soluciones de los procesos mapeados."
+   }
+  ],
+  "entregables": [
+   {
+    "cuando": "Al arrancar",
+    "titulo": "Alcance y calendario",
+    "texto": "Acordados en el arranque: quiénes participan en cada área, el orden de las áreas y las fechas."
+   },
+   {
+    "cuando": "Al arrancar",
+    "titulo": "Equipo nivelado en IA",
+    "texto": "**{h_nivelacion} horas** de fundamentos: qué es y qué no es la IA, cómo pedirle bien y qué información cuidar."
+   },
+   {
+    "cuando": "En el levantamiento",
+    "titulo": "Logros inmediatos",
+    "texto": "Construidos con el equipo de cada área y en uso desde el primer día, **cuando el proceso o el área lo permite**."
+   },
+   {
+    "cuando": "Al cierre",
+    "titulo": "Mapa de Calor",
+    "texto": "Las oportunidades de IA de las cinco áreas, en un solo mapa, por impacto y esfuerzo."
+   },
+   {
+    "cuando": "Al cierre",
+    "titulo": "Informe Final y hoja de ruta",
+    "texto": "Diagnóstico y prioridades, con cómo conectar la IA con su ERP y dejar cada proceso documentado."
+   },
+   {
+    "cuando": "Al cierre",
+    "titulo": "Inversión inteligente en licencias",
+    "texto": "El ecosistema de IA que conviene y cómo licenciarlo: por áreas y labores compartidas, no un asiento por persona."
+   }
+  ]
+ },
+ "alcance": {
+  "subtitulo": "Revisamos proceso por proceso dónde la IA suma más; las soluciones se construyen con el equipo.",
+  "fuera_alcance": [
+   "Reemplazar o modificar el ERP: la IA se conecta a lo que ya usan.",
+   "Las demás empresas del grupo: el alcance es el equipo de la casa matriz.",
+   "Licencias de IA: no están en la inversión; el Informe Final dice cuáles hacen falta y cuántas."
+  ]
+ },
+ "metodo": {
+  "por_que_orden": "Empezamos por Finanzas, el equipo con más carga, que lleva la contabilidad de todo el grupo. Sigue Tecnología, que conecta lo que se automatice con el ERP; luego Comunicaciones y Mercadeo, que se apoyan entre sí, y cierra Legal, ya con el criterio del grupo claro.",
+  "quien_construye": "**Intezia guía** y cada área construye con herramientas de IA; Tecnología es la contraparte técnica del proyecto.",
+  "datos": "Contabilidad, bancos y proveedores son información sensible: se levanta con autorización de cada líder y sin cargar datos a una herramienta sin su permiso."
+ },
+ "logistica": {
+  "modalidad": "Virtual, por videollamada; el horario se acuerda en la reunión de arranque.",
+  "participantes": "Por área, su líder y su equipo; la nivelación, para las 10 personas de la casa matriz.",
+  "ritmo": "Las conversaciones se agendan por área, sin sacar a un equipo completo de su puesto a la vez.",
+  "arranque": "El arranque y la nivelación, antes de la pausa de fin de año; el levantamiento, al regreso."
+ },
+ "entregables": {
+  "impacto": {
+   "enfoque": "operacion",
+   "texto": "El diagnóstico muestra dónde el equipo carga datos a mano y qué se puede automatizar. Con él, {cliente_corto} decide qué liberar primero, para que un equipo pequeño atienda más volumen **sin que nadie sea reemplazado**."
+  },
+  "transversales": [
+   "Ficha de levantamiento de cada área, que valida su líder",
+   "Procesos documentados en el grupo",
+   "Informe Final presentado a la dirección"
+  ],
+  "valor_inmediato": [
+   "Logros inmediatos en uso, cuando el proceso lo permite",
+   "Claridad sobre cómo conectar la IA con el ERP",
+   "Datos para decidir el ecosistema y las licencias"
+  ]
+ },
+ "retorno": {
+  "subtitulo": "El Informe Final estima, por oportunidad, el tiempo que hoy se invierte y el que se recupera, para evaluar la inversión.",
+  "pasos": [
+   {
+    "titulo": "Horas de hoy",
+    "texto": "Cuánto toma hoy cada proceso y cuántas veces se repite al mes, según quien lo hace."
+   },
+   {
+    "titulo": "Horas con la solución",
+    "texto": "La estimación de Intezia para cada oportunidad del Mapa de Calor."
+   },
+   {
+    "titulo": "Horas recuperables",
+    "texto": "La diferencia entre ambas: una estimación de referencia, no un compromiso de resultado."
+   },
+   {
+    "titulo": "Prioridad",
+    "texto": "Impacto, esfuerzo y riesgo de cada oportunidad, para decidir qué abordar primero."
+   }
+  ],
+  "metas": [
+   {
+    "dias": "Prioridades",
+    "texto": "Qué abordar primero según el impacto y el esfuerzo de cada oportunidad."
+   },
+   {
+    "dias": "Licencias",
+    "texto": "La ruta de licencias según los datos del levantamiento, para cuántas personas y qué labores."
+   },
+   {
+    "dias": "Control",
+    "texto": "Qué información sale de cada área, quién la maneja y qué decide siempre una persona."
+   }
+  ],
+  "destino": [
+   {
+    "rotulo": "Un equipo liberado",
+    "texto": "Menos tiempo en tareas manuales y repetitivas, **sin reemplazar** a nadie."
+   },
+   {
+    "rotulo": "Proceso documentado",
+    "texto": "Cada proceso queda escrito, para que el grupo **no dependa** de una sola persona o herramienta."
+   },
+   {
+    "rotulo": "Listos para construir",
+    "texto": "Con las prioridades claras, Habilidades arranca por lo que más retorno da."
+   }
+  ],
+  "gancho": "Con el Informe Final, {cliente_corto} sabe por dónde empezar y cuánto tiempo recupera, con datos de sus propias áreas."
+ },
+ "inversion": {
+  "duracion": "Reunión de arranque, **{h_nivelacion} horas de nivelación** y **{h_levantamiento} horas de levantamiento** en {n_areas_txt}.",
+  "programa": [
+   "Servicio de Detección para {cliente_corto} ({codigo}), un solo proyecto.",
+   "Nivelación en IA y levantamiento en {n_areas_txt}.",
+   "Logros inmediatos, Mapa de Calor e Informe Final.",
+   "Habilidades se cotiza aparte, con lo que arroje la Detección."
+  ],
+  "notas": [
+   "Esta inversión no incluye licencias de IA: su estimado va aparte, por cuenta de {cliente_corto}.",
+   "Modalidad virtual."
+  ]
+ },
+ "proximos_pasos": {
+  "asesora": {
+   "nombre": "María Iribarren",
+   "cargo": "Directora comercial",
+   "correo": "miribarren@intezia.com",
+   "telefono": "+58 414 0570056"
+  },
+  "pasos": [
+   {
+    "titulo": "Revisión de la propuesta",
+    "texto": "Presentamos la propuesta, aclaramos dudas y ajustamos el alcance."
+   },
+   {
+    "titulo": "Lista de responsables",
+    "texto": "Nos comparten, por área, su líder y su equipo, con cuántas personas hay en cada una."
+   },
+   {
+    "titulo": "Reunión de arranque",
+    "texto": "Una hora para cerrar el alcance, el calendario y el orden de las áreas."
+   }
+  ]
+ },
+ "calendario": {
+  "titulo": "Calendario referencial de arranque.",
+  "subtitulo": "Arranque y nivelación en diciembre; el levantamiento, de enero a febrero.",
+  "etiqueta": "Referencial · arranque el 14 de diciembre",
+  "intro": "Las fechas son una guía, no un compromiso: se confirman y ajustan en la reunión de arranque.",
+  "filas": [
+   {
+    "fecha": "14 al 16 dic",
+    "etapa": "Arranque",
+    "texto": "Reunión de arranque: alcance, quiénes participan en cada área y calendario."
+   },
+   {
+    "fecha": "17 o 18 dic",
+    "etapa": "Nivelación",
+    "texto": "2 horas de Fundamentos de IA para las 10 personas, en un solo grupo."
+   },
+   {
+    "fecha": "19 dic al 10 ene",
+    "etapa": "Pausa de fin de año",
+    "texto": "Sin actividad del proyecto.",
+    "pausa": true
+   },
+   {
+    "fecha": "18 al 29 ene",
+    "etapa": "Levantamiento · 1.ª parte",
+    "texto": "Finanzas primero y luego Tecnología, cada una con su líder y su equipo."
+   },
+   {
+    "fecha": "1 al 12 feb",
+    "etapa": "Levantamiento · 2.ª parte",
+    "texto": "Comunicaciones, Mercadeo y Legal, en ese orden."
+   },
+   {
+    "fecha": "15 y 16 feb",
+    "etapa": "Priorización",
+    "texto": "Intezia cruza lo levantado y ordena las oportunidades."
+   },
+   {
+    "fecha": "17 y 18 feb",
+    "etapa": "Informe Final",
+    "texto": "Diagnóstico, Mapa de Calor y hoja de ruta, presentados a la dirección."
+   }
+  ]
+ },
+ "supuestos": [
+  "**Pedido (María Iribarren, 01/12/2026):** una sola Detección para las cinco áreas de la casa matriz (10 personas), con la nivelación incluida, virtual, sin opciones ni fases separadas. La propuesta dice **LS Group**, no una marca (Venpax, Bensat/TVSAT, Estacionate, Publicitar, Aviair no se nombran). Referido por Leomar (no va en el deck; María lo copia al enviar).",
+  "**Insumos (§4.23):** no hay transcripción ni Ficha de Levantamiento; la fuente es el correo de María. Los hechos de portada salen de su resumen, sin citas ni nombres de personas. No se nombra el ERP (María lo oyó como «T Virtual» y lo confirma), ni a la alcaldía que es cliente de Tecnología, ni el bloqueo de las licencias anteriores de IA.",
+  "**Horas (estimación mía, por confirmar con Servicio): 23 h internas** = arranque 1 h, nivelación 2 h y levantamiento 20 h. Reparto del levantamiento (solo interno, el deck las muestra en global por la regla de Keiber de §4.22): Finanzas 6 h (3 personas, varias contabilidades, banco, Seguro Social y proveedores: la más cargada), Tecnología 4 h (incluye revisar la carga de soporte), Comunicaciones 3 h, Mercadeo 4 h (equipo y una pasante) y Legal 3 h. María pidió horas por área; van en este programa y en el correo, no en la lámina.",
+  "**Orden de ejecución (pedido de María):** Finanzas, Tecnología, Comunicaciones, Mercadeo y Legal, con el porqué en «Cómo trabajamos» y en el calendario. Finanzas primero por la carga (criterio de María); Tecnología segundo porque es la contraparte técnica y conecta lo automatizado con el ERP; Comunicaciones y Mercadeo juntos por afinidad; Legal al final, con el criterio ya claro. Mercadeo y Legal no estuvieron en la llamada, así que ir al final les da tiempo de confirmar quién participa. No son «áreas prioritarias»: es el orden de la agenda, y los focos salen del levantamiento.",
+  "**Calendario (pedido de María):** hoja referencial con fechas, excepción puntual a §4.23 como Prodimic DET-059 y Duncan DET-073. Diciembre: arranque del 14 al 16 y nivelación el 17 o 18, porque el departamento para el 15 con sesiones hasta cerca del 18 (con margen hasta el 21 en algunos consultores); pausa colectiva hasta el 8 de enero, regreso el 11. Enero y febrero: levantamiento del 18 de enero al 12 de febrero, priorización e Informe Final a mediados de febrero. Son fechas **propuestas**: Keiber asigna los consultores y cierra la agenda de enero y febrero.",
+  "**Presupuesto 2026 comprometido (María):** por eso el grueso va en enero y febrero y en diciembre solo caben el arranque y la nivelación (esta es un regalo de Intezia). El deck no lo dice con esas palabras.",
+  "**Tecnología (María):** la propuesta no da por hecho ningún ecosistema; no nombra ChatGPT, Claude ni Gemini. La ruta de licencias se define con los datos de la Detección y se integra al ERP sin reemplazarlo. Sin bloque de estimado de licencias. La estructura de licencias por áreas y labores compartidas, no un asiento por persona, va en el entregable de licencias y en el retorno.",
+  "**Valor:** María dio de referencia verbal 2.300 a 2.700 REF y lo define con el tabulador; la propuesta deja los montos vacíos y las cuotas las arma ella después. Sin hoja de facilidad de pago (`omitir: pago`, regla de Ivana).",
+  "**Valores de LS Group (María):** liberar a un equipo con demasiada carga sin reemplazarlo, proceso documentado y no depender de un proveedor; creen en las personas y en la tecnología para escalar con calidad. Se reflejan en la portada, el retorno y «Proceso documentado».",
+  "División Educación y sin alianza: criterio estándar, sin confirmar. Asesora comercial: María Iribarren, Directora comercial; teléfono tomado de G-MAX."
+ ],
+ "pendientes": [
+  "Servicio: confirmar las 23 h internas (20 de levantamiento: Finanzas 6, Tecnología 4, Comunicaciones 3, Mercadeo 4, Legal 3; nivelación 2; arranque 1) y su reparto.",
+  "María: confirmar con LS Group cuántas personas hay en cada área (Finanzas 3 según la llamada; Mercadeo con su equipo y una pasante; Mercadeo y Legal no estuvieron en la reunión) y que la nivelación es para 10 personas.",
+  "Keiber: confirmar las fechas propuestas (arranque 14 al 16 de dic, nivelación 17 o 18, levantamiento 18 de ene al 12 de feb) y los consultores; cerrar la agenda de enero y febrero.",
+  "María: confirmar el nombre del ERP («T Virtual») y los datos de la cuenta bloqueada que pasará Bárbara; el deck no los menciona.",
+  "María llena inversión, descuento y total (un solo total por el proyecto de las cinco áreas) y arma el plan de cuotas; moneda REF.",
+  "Confirmar con Keiber o Ivana que el calendario con fechas se queda en la propuesta (excepción a §4.23, pedido de María)."
+ ]
+}

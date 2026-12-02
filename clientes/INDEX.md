@@ -1,198 +1,199 @@
 # Índice relacional — Sistema de Propuestas Intezia
 
-> Generado por `scripts/indexar.py` el **2026-11-24**. No editar a mano: se regenera. Fuente fechada = los `meta.json` (§4.19).
+> Generado por `scripts/indexar.py` el **2026-12-02**. No editar a mano: se regenera. Fuente fechada = los `meta.json` (§4.19).
 
-**339 propuestas** · 295 registradas · 44 pendientes de backfill · 29 dashboards
+**342 propuestas** · 298 registradas · 44 pendientes de backfill · 29 dashboards
 
-**Pipeline:** Aprobada: 4 · Borrador: 112 · En corrección: 2 · Enviada: 177  
-**División:** educacion: 294 · fundacion: 1
+**Pipeline:** Aprobada: 4 · Borrador: 114 · En corrección: 3 · Enviada: 177  
+**División:** educacion: 297 · fundacion: 1
 
 ## 🔧 En corrección (reenvío pendiente)
 
 - **CAI-039** · Fivenca — vuelve a revisión; regresa a «Enviada» al cerrarse.
 - **CAP-056** · Meru — vuelve a revisión; regresa a «Enviada» al cerrarse.
+- **DET-067** · LICORELA — vuelve a revisión; regresa a «Enviada» al cerrarse.
 
 ## ⏱️ Cotizaciones — ventana de 30 días
 
 | Código | Cliente | Entregada | Días | Estado cotización |
 |---|---|---|---|---|
-| CAP-INT-01 | Intezia (interna) | 2026-06-07 | 170 | ⚠️ vencida hace 140d |
-| CAP-048 | CrediYA | 2026-06-07 | 170 | ⚠️ vencida hace 140d |
-| CAP-043 | Colchones Regal | 2026-06-08 | 169 | ⚠️ vencida hace 139d |
-| TA-025 | Ninja Park | 2026-06-09 | 168 | ⚠️ vencida hace 138d |
-| CAP-047 | Venemergencia | 2026-06-09 | 168 | ⚠️ vencida hace 138d |
-| CAP-052 | Anabella | 2026-06-10 | 167 | ⚠️ vencida hace 137d |
-| CAP-049 | Laboratorios Farma | 2026-06-10 | 167 | ⚠️ vencida hace 137d |
-| TA-026 | Skalto | 2026-06-11 | 166 | ⚠️ vencida hace 136d |
-| CAP-055 | Corporación Bel | 2026-06-11 | 166 | ⚠️ vencida hace 136d |
-| CAP-053 | Representaciones Joalca | 2026-06-11 | 166 | ⚠️ vencida hace 136d |
-| (sin código) | Patricia | 2026-06-11 | 166 | ⚠️ vencida hace 136d |
-| CAP-054 | Bit Honor | 2026-06-12 | 165 | ⚠️ vencida hace 135d |
-| (sin código) | Fivenca | 2026-06-12 | 165 | ⚠️ vencida hace 135d |
-| CAP-061 | Fivenca | 2026-06-16 | 161 | ⚠️ vencida hace 131d |
-| CAP-060 | Catálogo (genérica) | 2026-06-16 | 161 | ⚠️ vencida hace 131d |
-| CAP-063 | PetWao | 2026-06-17 | 160 | ⚠️ vencida hace 130d |
-| CAP-062 | Fivenca | 2026-06-17 | 160 | ⚠️ vencida hace 130d |
-| CAP-064 | Petroval | 2026-06-18 | 159 | ⚠️ vencida hace 129d |
-| CAP-070 | Ailyn Gruszka | 2026-07-03 | 144 | ⚠️ vencida hace 114d |
-| TA-024 | Dr. Care | 2026-07-16 | 131 | ⚠️ vencida hace 101d |
-| CAP-079 | Beeper | 2026-07-16 | 131 | ⚠️ vencida hace 101d |
-| CAP-078 | Diram | 2026-07-16 | 131 | ⚠️ vencida hace 101d |
-| TA-030 | Empléate | 2026-07-18 | 129 | ⚠️ vencida hace 99d |
-| CAP-080 | Robin Agency | 2026-07-20 | 127 | ⚠️ vencida hace 97d |
-| CAP-081 | Pago Tronic | 2026-07-22 | 125 | ⚠️ vencida hace 95d |
-| CAP-083 | Aerocentro | 2026-07-23 | 124 | ⚠️ vencida hace 94d |
-| CAP-082 | Aerocentro | 2026-07-23 | 124 | ⚠️ vencida hace 94d |
-| CU-012 | URBE University (Doral, Florida) | 2026-07-24 | 123 | ⚠️ vencida hace 93d |
-| CAP-075 | Médica Campestre | 2026-07-24 | 123 | ⚠️ vencida hace 93d |
-| TA-031 | Producto de catálogo · sin colegio asignado (vía aliada) | 2026-07-28 | 119 | ⚠️ vencida hace 89d |
-| CAP-085 | Messangi | 2026-07-28 | 119 | ⚠️ vencida hace 89d |
-| CAP-059 | Zoom | 2026-07-28 | 119 | ⚠️ vencida hace 89d |
-| CAP-058 | Zoom | 2026-07-28 | 119 | ⚠️ vencida hace 89d |
-| CAP-046 | Zoom Miami | 2026-07-28 | 119 | ⚠️ vencida hace 89d |
-| CH-007 | DUSA | 2026-08-03 | 113 | ⚠️ vencida hace 83d |
-| CAP-091 | Puro Lomo | 2026-08-03 | 113 | ⚠️ vencida hace 83d |
-| CAP-090 | Puro Lomo | 2026-08-03 | 113 | ⚠️ vencida hace 83d |
-| CAP-089 | Laboratorios Conspat | 2026-08-03 | 113 | ⚠️ vencida hace 83d |
-| CAP-088 | DUSA | 2026-08-03 | 113 | ⚠️ vencida hace 83d |
-| CAP-087 | DUSA | 2026-08-03 | 113 | ⚠️ vencida hace 83d |
-| CAP-086 | Miami Emprendedores | 2026-08-03 | 113 | ⚠️ vencida hace 83d |
-| CH-008 | Comunidad de Doral (Miami) × South Florida International College (SFIC) | 2026-08-04 | 112 | ⚠️ vencida hace 82d |
-| CAP-093 | Doral (David Nibia) | 2026-08-04 | 112 | ⚠️ vencida hace 82d |
-| CAP-092 | Doral | 2026-08-04 | 112 | ⚠️ vencida hace 82d |
-| CAP-094 | Alianza Team | 2026-08-05 | 111 | ⚠️ vencida hace 81d |
-| CAP-096 | AgroMundial | 2026-08-06 | 110 | ⚠️ vencida hace 80d |
-| CAP-097 | Calzados Discovery | 2026-08-07 | 109 | ⚠️ vencida hace 79d |
-| CAP-098 | IOED | 2026-08-10 | 106 | ⚠️ vencida hace 76d |
-| CAP-100 | Canguro | 2026-08-11 | 105 | ⚠️ vencida hace 75d |
-| TA-034 | RUSH Academy | 2026-08-12 | 104 | ⚠️ vencida hace 74d |
-| CH-009 | Venemergencia | 2026-08-13 | 103 | ⚠️ vencida hace 73d |
-| CAP-103 | Luppro | 2026-08-13 | 103 | ⚠️ vencida hace 73d |
-| CAP-102 | Servicom | 2026-08-13 | 103 | ⚠️ vencida hace 73d |
-| CAP-106 | Grupo Osorio | 2026-08-14 | 102 | ⚠️ vencida hace 72d |
-| CAP-105 | Fivenca | 2026-08-14 | 102 | ⚠️ vencida hace 72d |
-| CAP-107 | Corporaciones EasyAccess | 2026-08-16 | 100 | ⚠️ vencida hace 70d |
-| CAP-108 | Casupo | 2026-08-17 | 99 | ⚠️ vencida hace 69d |
-| CAP-050 | Zoom | 2026-08-17 | 99 | ⚠️ vencida hace 69d |
-| CAP-109 | Diego | 2026-08-19 | 97 | ⚠️ vencida hace 67d |
-| CAP-109 | Good Latam | 2026-08-19 | 97 | ⚠️ vencida hace 67d |
-| CAP-111 | Grupo Giraud | 2026-08-20 | 96 | ⚠️ vencida hace 66d |
-| CAP-112 | Pagasi | 2026-08-21 | 95 | ⚠️ vencida hace 65d |
-| (sin código) | IESA | 2026-08-24 | 92 | ⚠️ vencida hace 62d |
-| (sin código) | IESA | 2026-08-24 | 92 | ⚠️ vencida hace 62d |
-| (sin código) | IESA | 2026-08-24 | 92 | ⚠️ vencida hace 62d |
-| (sin código) | IESA | 2026-08-24 | 92 | ⚠️ vencida hace 62d |
-| (sin código) | IESA | 2026-08-24 | 92 | ⚠️ vencida hace 62d |
-| (sin código) | IESA | 2026-08-24 | 92 | ⚠️ vencida hace 62d |
-| (sin código) | IESA | 2026-08-24 | 92 | ⚠️ vencida hace 62d |
-| CAP-114 | Enzo Chiesa | 2026-08-25 | 91 | ⚠️ vencida hace 61d |
-| CAP-113 | Daniela Chiesa | 2026-08-25 | 91 | ⚠️ vencida hace 61d |
-| DET-001 | Amcor Rigid Packaging de Venezuela | 2026-08-26 | 90 | ⚠️ vencida hace 60d |
-| CAP-030 | Go Pharma | 2026-08-26 | 90 | ⚠️ vencida hace 60d |
-| CAI-001 | Cavedatos | 2026-08-27 | 89 | ⚠️ vencida hace 59d |
-| DET-003 | Embutidos Zeus | 2026-08-28 | 88 | ⚠️ vencida hace 58d |
-| DET-002 | Simple TV | 2026-08-28 | 88 | ⚠️ vencida hace 58d |
-| CAI-003 | Simple TV | 2026-08-28 | 88 | ⚠️ vencida hace 58d |
-| CAI-002 | Simple TV | 2026-08-28 | 88 | ⚠️ vencida hace 58d |
-| ALL-001 | Simple TV | 2026-08-28 | 88 | ⚠️ vencida hace 58d |
-| INN-002 | Zoom | 2026-08-30 | 86 | ⚠️ vencida hace 56d |
-| INN-001 | Zoom | 2026-08-30 | 86 | ⚠️ vencida hace 56d |
-| DET-004 | DHL | 2026-08-30 | 86 | ⚠️ vencida hace 56d |
-| CAI-006 | Miosoty Villalobos | 2026-08-30 | 86 | ⚠️ vencida hace 56d |
-| CAI-005 | DHL (Miguel Hernández) | 2026-08-30 | 86 | ⚠️ vencida hace 56d |
-| CAI-004 | Yoyokids | 2026-08-30 | 86 | ⚠️ vencida hace 56d |
-| CH-010 | DUSA | 2026-08-31 | 85 | ⚠️ vencida hace 55d |
-| DET-005 | Grupo Ferrara | 2026-09-01 | 84 | ⚠️ vencida hace 54d |
-| CAI-007 | Grupo Ferrara | 2026-09-01 | 84 | ⚠️ vencida hace 54d |
-| CAP-095 | Alianza Team | 2026-09-02 | 83 | ⚠️ vencida hace 53d |
-| DET-006 | Everest | 2026-09-03 | 82 | ⚠️ vencida hace 52d |
-| CH-011 | INCRET | 2026-09-03 | 82 | ⚠️ vencida hace 52d |
-| CAI-009 | Miguel Ángel da Silva | 2026-09-03 | 82 | ⚠️ vencida hace 52d |
-| CAI-008 | Aerocentro | 2026-09-03 | 82 | ⚠️ vencida hace 52d |
-| DET-007 | Industria de Café Yocoima | 2026-09-04 | 81 | ⚠️ vencida hace 51d |
-| CAI-011 | Bidzi | 2026-09-04 | 81 | ⚠️ vencida hace 51d |
-| DET-008 | Productos Bixa | 2026-09-07 | 78 | ⚠️ vencida hace 48d |
-| CAI-015 | Simple TV | 2026-09-07 | 78 | ⚠️ vencida hace 48d |
-| CAI-014 | Simple TV | 2026-09-07 | 78 | ⚠️ vencida hace 48d |
-| CAI-013 | Simple TV | 2026-09-07 | 78 | ⚠️ vencida hace 48d |
-| CAI-012 | DUSA | 2026-09-07 | 78 | ⚠️ vencida hace 48d |
-| ALL-002 | Simple TV | 2026-09-07 | 78 | ⚠️ vencida hace 48d |
-| CAI-017 | Zoom | 2026-09-08 | 77 | ⚠️ vencida hace 47d |
-| CAI-016 | IMECA | 2026-09-08 | 77 | ⚠️ vencida hace 47d |
-| DET-011 | Hoteles Cumberland | 2026-09-09 | 76 | ⚠️ vencida hace 46d |
-| DET-010 | Farmacéutica 24 | 2026-09-09 | 76 | ⚠️ vencida hace 46d |
-| CH-013 | Grupo Ferrara | 2026-09-09 | 76 | ⚠️ vencida hace 46d |
-| CAI-010 | Good Latam | 2026-09-09 | 76 | ⚠️ vencida hace 46d |
-| DET-012 | Igamcor | 2026-09-10 | 75 | ⚠️ vencida hace 45d |
-| CH-014 | City of Doral | 2026-09-10 | 75 | ⚠️ vencida hace 45d |
-| CAI-019 | Corporación Socialista de Cemento (CSC) | 2026-09-10 | 75 | ⚠️ vencida hace 45d |
-| CAI-018 | Venezolano de Crédito | 2026-09-10 | 75 | ⚠️ vencida hace 45d |
-| DET-013 | Velas 3N | 2026-09-14 | 71 | ⚠️ vencida hace 41d |
-| DET-014 | Toyocentro | 2026-09-15 | 70 | ⚠️ vencida hace 40d |
-| DET-015 | Robin Agency | 2026-09-16 | 69 | ⚠️ vencida hace 39d |
-| CAI-020 | Venezolano de Crédito | 2026-09-16 | 69 | ⚠️ vencida hace 39d |
-| CAI-021 | Maurel & Prom Venezuela | 2026-09-17 | 68 | ⚠️ vencida hace 38d |
-| CAI-021 | Maurel & Prom Venezuela | 2026-09-17 | 68 | ⚠️ vencida hace 38d |
-| ALL-003 | Maurel & Prom Venezuela | 2026-09-17 | 68 | ⚠️ vencida hace 38d |
-| ALL-003 | Maurel & Prom Venezuela | 2026-09-17 | 68 | ⚠️ vencida hace 38d |
-| CAI-022 | HCA Venezuela | 2026-09-18 | 67 | ⚠️ vencida hace 37d |
-| DET-016 | Andrómeda | 2026-09-20 | 65 | ⚠️ vencida hace 35d |
-| DET-018 | Dumogas | 2026-09-21 | 64 | ⚠️ vencida hace 34d |
-| DET-017 | Dumogas | 2026-09-21 | 64 | ⚠️ vencida hace 34d |
-| DET-020 | La Tienda del Blumer | 2026-09-23 | 62 | ⚠️ vencida hace 32d |
-| DET-019 | AMV Tecnología | 2026-09-23 | 62 | ⚠️ vencida hace 32d |
-| CAI-026 | Banco Plaza | 2026-09-23 | 62 | ⚠️ vencida hace 32d |
-| CAI-025 | Banco Plaza | 2026-09-23 | 62 | ⚠️ vencida hace 32d |
-| CAI-024 | Banco Plaza | 2026-09-23 | 62 | ⚠️ vencida hace 32d |
-| CAI-023 | AMV Tecnología | 2026-09-23 | 62 | ⚠️ vencida hace 32d |
-| DET-022 | ESS Solutions | 2026-09-24 | 61 | ⚠️ vencida hace 31d |
-| DET-021 | Banco Activo | 2026-09-24 | 61 | ⚠️ vencida hace 31d |
-| CAI-028 | Venemergencia | 2026-09-24 | 61 | ⚠️ vencida hace 31d |
-| CAI-027 | Banco Activo | 2026-09-24 | 61 | ⚠️ vencida hace 31d |
-| DET-023 | Sociedad Anticancerosa de Venezuela (Clínica) | 2026-09-25 | 60 | ⚠️ vencida hace 30d |
-| CAI-029 | Luis Sosa | 2026-09-25 | 60 | ⚠️ vencida hace 30d |
-| CAI-030 | FastMed | 2026-09-27 | 58 | ⚠️ vencida hace 28d |
-| CAI-031 | HJB Química | 2026-09-28 | 57 | ⚠️ vencida hace 27d |
-| DET-024 | Fibraspol | 2026-09-29 | 56 | ⚠️ vencida hace 26d |
-| CAI-032 | Laboratorios Farma | 2026-09-29 | 56 | ⚠️ vencida hace 26d |
-| TA-036 | Alfonzo Rivas & Cia. | 2026-09-30 | 55 | ⚠️ vencida hace 25d |
-| TA-035 | Universidad Metropolitana (Unimet) · Gerencia de Atención Socioeconómica Estudiantil | 2026-09-30 | 55 | ⚠️ vencida hace 25d |
-| DET-024 | G-MAX | 2026-10-01 | 54 | ⚠️ vencida hace 24d |
-| CAI-034 | N58 Banco Digital | 2026-10-01 | 54 | ⚠️ vencida hace 24d |
-| CAI-033 | Grupo Nena (Droguería Nena · Farmacia Xana) | 2026-10-01 | 54 | ⚠️ vencida hace 24d |
-| CAI-035 | DUSA | 2026-10-04 | 51 | ⚠️ vencida hace 21d |
-| DET-027 | Clínica Santiago de León | 2026-10-06 | 49 | ⚠️ vencida hace 19d |
-| DET-026 | Conserval (Balance) | 2026-10-06 | 49 | ⚠️ vencida hace 19d |
-| DET-025 | Acua-e | 2026-10-06 | 49 | ⚠️ vencida hace 19d |
-| CH-015 | Alfonzo Rivas & Cia. | 2026-10-06 | 49 | ⚠️ vencida hace 19d |
-| CAI-040 | Marcelo Restrepo | 2026-10-06 | 49 | ⚠️ vencida hace 19d |
-| CAI-038 | Steam Solutions | 2026-10-06 | 49 | ⚠️ vencida hace 19d |
-| CAI-037 | N58 Banco Digital | 2026-10-06 | 49 | ⚠️ vencida hace 19d |
-| CAI-036 | Alfonzo Rivas & Cia. | 2026-10-06 | 49 | ⚠️ vencida hace 19d |
-| DET-030 | Universal de Seguros | 2026-10-08 | 47 | ⚠️ vencida hace 17d |
-| DET-028 | Metalurgia Metalblanc | 2026-10-08 | 47 | ⚠️ vencida hace 17d |
-| CAI-043 | Ridery | 2026-10-08 | 47 | ⚠️ vencida hace 17d |
-| CAI-042 | Hernán | 2026-10-08 | 47 | ⚠️ vencida hace 17d |
-| CAI-051 | Decamino Market | 2026-10-13 | 42 | ⚠️ vencida hace 12d |
-| TA-038 | Hidrocarburos | 2026-10-14 | 41 | ⚠️ vencida hace 11d |
-| TA-037 | Hidrocarburos | 2026-10-14 | 41 | ⚠️ vencida hace 11d |
-| DET-034 | Grupo Leti | 2026-10-14 | 41 | ⚠️ vencida hace 11d |
-| DET-033 | FUTVE | 2026-10-14 | 41 | ⚠️ vencida hace 11d |
-| CAI-053 | FUTVE | 2026-10-14 | 41 | ⚠️ vencida hace 11d |
-| CAI-052 | Maenca | 2026-10-14 | 41 | ⚠️ vencida hace 11d |
-| DET-035 | Cinex | 2026-10-15 | 40 | ⚠️ vencida hace 10d |
-| DET-038 | Supermercados Viva | 2026-10-16 | 39 | ⚠️ vencida hace 9d |
-| DET-037 | Supermercados Viva | 2026-10-16 | 39 | ⚠️ vencida hace 9d |
-| DET-036 | Supermercados Viva | 2026-10-16 | 39 | ⚠️ vencida hace 9d |
-| CAI-057 | COD Salud Visual | 2026-10-16 | 39 | ⚠️ vencida hace 9d |
-| CAI-055 | Aqua Vista | 2026-10-16 | 39 | ⚠️ vencida hace 9d |
-| CAI-054 | La Tienda del Blumer | 2026-10-16 | 39 | ⚠️ vencida hace 9d |
-| DET-039 | Cinex / Grupo Evenpro | 2026-10-19 | 36 | ⚠️ vencida hace 6d |
-| CAI-083 | Proimca | 2026-11-04 | 20 | ✅ vigente (10d) |
-| CAI-100 | Unilynk C.A. | 2026-11-16 | 8 | ✅ vigente (22d) |
-| DET-060 | Corimón | 2026-11-17 | 7 | ✅ vigente (23d) |
-| CAI-102 | Grupo Ferrara | 2026-11-17 | 7 | ✅ vigente (23d) |
-| CAI-101 | Grupo Ferrara | 2026-11-17 | 7 | ✅ vigente (23d) |
+| CAP-INT-01 | Intezia (interna) | 2026-06-07 | 178 | ⚠️ vencida hace 148d |
+| CAP-048 | CrediYA | 2026-06-07 | 178 | ⚠️ vencida hace 148d |
+| CAP-043 | Colchones Regal | 2026-06-08 | 177 | ⚠️ vencida hace 147d |
+| TA-025 | Ninja Park | 2026-06-09 | 176 | ⚠️ vencida hace 146d |
+| CAP-047 | Venemergencia | 2026-06-09 | 176 | ⚠️ vencida hace 146d |
+| CAP-052 | Anabella | 2026-06-10 | 175 | ⚠️ vencida hace 145d |
+| CAP-049 | Laboratorios Farma | 2026-06-10 | 175 | ⚠️ vencida hace 145d |
+| TA-026 | Skalto | 2026-06-11 | 174 | ⚠️ vencida hace 144d |
+| CAP-055 | Corporación Bel | 2026-06-11 | 174 | ⚠️ vencida hace 144d |
+| CAP-053 | Representaciones Joalca | 2026-06-11 | 174 | ⚠️ vencida hace 144d |
+| (sin código) | Patricia | 2026-06-11 | 174 | ⚠️ vencida hace 144d |
+| CAP-054 | Bit Honor | 2026-06-12 | 173 | ⚠️ vencida hace 143d |
+| (sin código) | Fivenca | 2026-06-12 | 173 | ⚠️ vencida hace 143d |
+| CAP-061 | Fivenca | 2026-06-16 | 169 | ⚠️ vencida hace 139d |
+| CAP-060 | Catálogo (genérica) | 2026-06-16 | 169 | ⚠️ vencida hace 139d |
+| CAP-063 | PetWao | 2026-06-17 | 168 | ⚠️ vencida hace 138d |
+| CAP-062 | Fivenca | 2026-06-17 | 168 | ⚠️ vencida hace 138d |
+| CAP-064 | Petroval | 2026-06-18 | 167 | ⚠️ vencida hace 137d |
+| CAP-070 | Ailyn Gruszka | 2026-07-03 | 152 | ⚠️ vencida hace 122d |
+| TA-024 | Dr. Care | 2026-07-16 | 139 | ⚠️ vencida hace 109d |
+| CAP-079 | Beeper | 2026-07-16 | 139 | ⚠️ vencida hace 109d |
+| CAP-078 | Diram | 2026-07-16 | 139 | ⚠️ vencida hace 109d |
+| TA-030 | Empléate | 2026-07-18 | 137 | ⚠️ vencida hace 107d |
+| CAP-080 | Robin Agency | 2026-07-20 | 135 | ⚠️ vencida hace 105d |
+| CAP-081 | Pago Tronic | 2026-07-22 | 133 | ⚠️ vencida hace 103d |
+| CAP-083 | Aerocentro | 2026-07-23 | 132 | ⚠️ vencida hace 102d |
+| CAP-082 | Aerocentro | 2026-07-23 | 132 | ⚠️ vencida hace 102d |
+| CU-012 | URBE University (Doral, Florida) | 2026-07-24 | 131 | ⚠️ vencida hace 101d |
+| CAP-075 | Médica Campestre | 2026-07-24 | 131 | ⚠️ vencida hace 101d |
+| TA-031 | Producto de catálogo · sin colegio asignado (vía aliada) | 2026-07-28 | 127 | ⚠️ vencida hace 97d |
+| CAP-085 | Messangi | 2026-07-28 | 127 | ⚠️ vencida hace 97d |
+| CAP-059 | Zoom | 2026-07-28 | 127 | ⚠️ vencida hace 97d |
+| CAP-058 | Zoom | 2026-07-28 | 127 | ⚠️ vencida hace 97d |
+| CAP-046 | Zoom Miami | 2026-07-28 | 127 | ⚠️ vencida hace 97d |
+| CH-007 | DUSA | 2026-08-03 | 121 | ⚠️ vencida hace 91d |
+| CAP-091 | Puro Lomo | 2026-08-03 | 121 | ⚠️ vencida hace 91d |
+| CAP-090 | Puro Lomo | 2026-08-03 | 121 | ⚠️ vencida hace 91d |
+| CAP-089 | Laboratorios Conspat | 2026-08-03 | 121 | ⚠️ vencida hace 91d |
+| CAP-088 | DUSA | 2026-08-03 | 121 | ⚠️ vencida hace 91d |
+| CAP-087 | DUSA | 2026-08-03 | 121 | ⚠️ vencida hace 91d |
+| CAP-086 | Miami Emprendedores | 2026-08-03 | 121 | ⚠️ vencida hace 91d |
+| CH-008 | Comunidad de Doral (Miami) × South Florida International College (SFIC) | 2026-08-04 | 120 | ⚠️ vencida hace 90d |
+| CAP-093 | Doral (David Nibia) | 2026-08-04 | 120 | ⚠️ vencida hace 90d |
+| CAP-092 | Doral | 2026-08-04 | 120 | ⚠️ vencida hace 90d |
+| CAP-094 | Alianza Team | 2026-08-05 | 119 | ⚠️ vencida hace 89d |
+| CAP-096 | AgroMundial | 2026-08-06 | 118 | ⚠️ vencida hace 88d |
+| CAP-097 | Calzados Discovery | 2026-08-07 | 117 | ⚠️ vencida hace 87d |
+| CAP-098 | IOED | 2026-08-10 | 114 | ⚠️ vencida hace 84d |
+| CAP-100 | Canguro | 2026-08-11 | 113 | ⚠️ vencida hace 83d |
+| TA-034 | RUSH Academy | 2026-08-12 | 112 | ⚠️ vencida hace 82d |
+| CH-009 | Venemergencia | 2026-08-13 | 111 | ⚠️ vencida hace 81d |
+| CAP-103 | Luppro | 2026-08-13 | 111 | ⚠️ vencida hace 81d |
+| CAP-102 | Servicom | 2026-08-13 | 111 | ⚠️ vencida hace 81d |
+| CAP-106 | Grupo Osorio | 2026-08-14 | 110 | ⚠️ vencida hace 80d |
+| CAP-105 | Fivenca | 2026-08-14 | 110 | ⚠️ vencida hace 80d |
+| CAP-107 | Corporaciones EasyAccess | 2026-08-16 | 108 | ⚠️ vencida hace 78d |
+| CAP-108 | Casupo | 2026-08-17 | 107 | ⚠️ vencida hace 77d |
+| CAP-050 | Zoom | 2026-08-17 | 107 | ⚠️ vencida hace 77d |
+| CAP-109 | Diego | 2026-08-19 | 105 | ⚠️ vencida hace 75d |
+| CAP-109 | Good Latam | 2026-08-19 | 105 | ⚠️ vencida hace 75d |
+| CAP-111 | Grupo Giraud | 2026-08-20 | 104 | ⚠️ vencida hace 74d |
+| CAP-112 | Pagasi | 2026-08-21 | 103 | ⚠️ vencida hace 73d |
+| (sin código) | IESA | 2026-08-24 | 100 | ⚠️ vencida hace 70d |
+| (sin código) | IESA | 2026-08-24 | 100 | ⚠️ vencida hace 70d |
+| (sin código) | IESA | 2026-08-24 | 100 | ⚠️ vencida hace 70d |
+| (sin código) | IESA | 2026-08-24 | 100 | ⚠️ vencida hace 70d |
+| (sin código) | IESA | 2026-08-24 | 100 | ⚠️ vencida hace 70d |
+| (sin código) | IESA | 2026-08-24 | 100 | ⚠️ vencida hace 70d |
+| (sin código) | IESA | 2026-08-24 | 100 | ⚠️ vencida hace 70d |
+| CAP-114 | Enzo Chiesa | 2026-08-25 | 99 | ⚠️ vencida hace 69d |
+| CAP-113 | Daniela Chiesa | 2026-08-25 | 99 | ⚠️ vencida hace 69d |
+| DET-001 | Amcor Rigid Packaging de Venezuela | 2026-08-26 | 98 | ⚠️ vencida hace 68d |
+| CAP-030 | Go Pharma | 2026-08-26 | 98 | ⚠️ vencida hace 68d |
+| CAI-001 | Cavedatos | 2026-08-27 | 97 | ⚠️ vencida hace 67d |
+| DET-003 | Embutidos Zeus | 2026-08-28 | 96 | ⚠️ vencida hace 66d |
+| DET-002 | Simple TV | 2026-08-28 | 96 | ⚠️ vencida hace 66d |
+| CAI-003 | Simple TV | 2026-08-28 | 96 | ⚠️ vencida hace 66d |
+| CAI-002 | Simple TV | 2026-08-28 | 96 | ⚠️ vencida hace 66d |
+| ALL-001 | Simple TV | 2026-08-28 | 96 | ⚠️ vencida hace 66d |
+| INN-002 | Zoom | 2026-08-30 | 94 | ⚠️ vencida hace 64d |
+| INN-001 | Zoom | 2026-08-30 | 94 | ⚠️ vencida hace 64d |
+| DET-004 | DHL | 2026-08-30 | 94 | ⚠️ vencida hace 64d |
+| CAI-006 | Miosoty Villalobos | 2026-08-30 | 94 | ⚠️ vencida hace 64d |
+| CAI-005 | DHL (Miguel Hernández) | 2026-08-30 | 94 | ⚠️ vencida hace 64d |
+| CAI-004 | Yoyokids | 2026-08-30 | 94 | ⚠️ vencida hace 64d |
+| CH-010 | DUSA | 2026-08-31 | 93 | ⚠️ vencida hace 63d |
+| DET-005 | Grupo Ferrara | 2026-09-01 | 92 | ⚠️ vencida hace 62d |
+| CAI-007 | Grupo Ferrara | 2026-09-01 | 92 | ⚠️ vencida hace 62d |
+| CAP-095 | Alianza Team | 2026-09-02 | 91 | ⚠️ vencida hace 61d |
+| DET-006 | Everest | 2026-09-03 | 90 | ⚠️ vencida hace 60d |
+| CH-011 | INCRET | 2026-09-03 | 90 | ⚠️ vencida hace 60d |
+| CAI-009 | Miguel Ángel da Silva | 2026-09-03 | 90 | ⚠️ vencida hace 60d |
+| CAI-008 | Aerocentro | 2026-09-03 | 90 | ⚠️ vencida hace 60d |
+| DET-007 | Industria de Café Yocoima | 2026-09-04 | 89 | ⚠️ vencida hace 59d |
+| CAI-011 | Bidzi | 2026-09-04 | 89 | ⚠️ vencida hace 59d |
+| DET-008 | Productos Bixa | 2026-09-07 | 86 | ⚠️ vencida hace 56d |
+| CAI-015 | Simple TV | 2026-09-07 | 86 | ⚠️ vencida hace 56d |
+| CAI-014 | Simple TV | 2026-09-07 | 86 | ⚠️ vencida hace 56d |
+| CAI-013 | Simple TV | 2026-09-07 | 86 | ⚠️ vencida hace 56d |
+| CAI-012 | DUSA | 2026-09-07 | 86 | ⚠️ vencida hace 56d |
+| ALL-002 | Simple TV | 2026-09-07 | 86 | ⚠️ vencida hace 56d |
+| CAI-017 | Zoom | 2026-09-08 | 85 | ⚠️ vencida hace 55d |
+| CAI-016 | IMECA | 2026-09-08 | 85 | ⚠️ vencida hace 55d |
+| DET-011 | Hoteles Cumberland | 2026-09-09 | 84 | ⚠️ vencida hace 54d |
+| DET-010 | Farmacéutica 24 | 2026-09-09 | 84 | ⚠️ vencida hace 54d |
+| CH-013 | Grupo Ferrara | 2026-09-09 | 84 | ⚠️ vencida hace 54d |
+| CAI-010 | Good Latam | 2026-09-09 | 84 | ⚠️ vencida hace 54d |
+| DET-012 | Igamcor | 2026-09-10 | 83 | ⚠️ vencida hace 53d |
+| CH-014 | City of Doral | 2026-09-10 | 83 | ⚠️ vencida hace 53d |
+| CAI-019 | Corporación Socialista de Cemento (CSC) | 2026-09-10 | 83 | ⚠️ vencida hace 53d |
+| CAI-018 | Venezolano de Crédito | 2026-09-10 | 83 | ⚠️ vencida hace 53d |
+| DET-013 | Velas 3N | 2026-09-14 | 79 | ⚠️ vencida hace 49d |
+| DET-014 | Toyocentro | 2026-09-15 | 78 | ⚠️ vencida hace 48d |
+| DET-015 | Robin Agency | 2026-09-16 | 77 | ⚠️ vencida hace 47d |
+| CAI-020 | Venezolano de Crédito | 2026-09-16 | 77 | ⚠️ vencida hace 47d |
+| CAI-021 | Maurel & Prom Venezuela | 2026-09-17 | 76 | ⚠️ vencida hace 46d |
+| CAI-021 | Maurel & Prom Venezuela | 2026-09-17 | 76 | ⚠️ vencida hace 46d |
+| ALL-003 | Maurel & Prom Venezuela | 2026-09-17 | 76 | ⚠️ vencida hace 46d |
+| ALL-003 | Maurel & Prom Venezuela | 2026-09-17 | 76 | ⚠️ vencida hace 46d |
+| CAI-022 | HCA Venezuela | 2026-09-18 | 75 | ⚠️ vencida hace 45d |
+| DET-016 | Andrómeda | 2026-09-20 | 73 | ⚠️ vencida hace 43d |
+| DET-018 | Dumogas | 2026-09-21 | 72 | ⚠️ vencida hace 42d |
+| DET-017 | Dumogas | 2026-09-21 | 72 | ⚠️ vencida hace 42d |
+| DET-020 | La Tienda del Blumer | 2026-09-23 | 70 | ⚠️ vencida hace 40d |
+| DET-019 | AMV Tecnología | 2026-09-23 | 70 | ⚠️ vencida hace 40d |
+| CAI-026 | Banco Plaza | 2026-09-23 | 70 | ⚠️ vencida hace 40d |
+| CAI-025 | Banco Plaza | 2026-09-23 | 70 | ⚠️ vencida hace 40d |
+| CAI-024 | Banco Plaza | 2026-09-23 | 70 | ⚠️ vencida hace 40d |
+| CAI-023 | AMV Tecnología | 2026-09-23 | 70 | ⚠️ vencida hace 40d |
+| DET-022 | ESS Solutions | 2026-09-24 | 69 | ⚠️ vencida hace 39d |
+| DET-021 | Banco Activo | 2026-09-24 | 69 | ⚠️ vencida hace 39d |
+| CAI-028 | Venemergencia | 2026-09-24 | 69 | ⚠️ vencida hace 39d |
+| CAI-027 | Banco Activo | 2026-09-24 | 69 | ⚠️ vencida hace 39d |
+| DET-023 | Sociedad Anticancerosa de Venezuela (Clínica) | 2026-09-25 | 68 | ⚠️ vencida hace 38d |
+| CAI-029 | Luis Sosa | 2026-09-25 | 68 | ⚠️ vencida hace 38d |
+| CAI-030 | FastMed | 2026-09-27 | 66 | ⚠️ vencida hace 36d |
+| CAI-031 | HJB Química | 2026-09-28 | 65 | ⚠️ vencida hace 35d |
+| DET-024 | Fibraspol | 2026-09-29 | 64 | ⚠️ vencida hace 34d |
+| CAI-032 | Laboratorios Farma | 2026-09-29 | 64 | ⚠️ vencida hace 34d |
+| TA-036 | Alfonzo Rivas & Cia. | 2026-09-30 | 63 | ⚠️ vencida hace 33d |
+| TA-035 | Universidad Metropolitana (Unimet) · Gerencia de Atención Socioeconómica Estudiantil | 2026-09-30 | 63 | ⚠️ vencida hace 33d |
+| DET-024 | G-MAX | 2026-10-01 | 62 | ⚠️ vencida hace 32d |
+| CAI-034 | N58 Banco Digital | 2026-10-01 | 62 | ⚠️ vencida hace 32d |
+| CAI-033 | Grupo Nena (Droguería Nena · Farmacia Xana) | 2026-10-01 | 62 | ⚠️ vencida hace 32d |
+| CAI-035 | DUSA | 2026-10-04 | 59 | ⚠️ vencida hace 29d |
+| DET-027 | Clínica Santiago de León | 2026-10-06 | 57 | ⚠️ vencida hace 27d |
+| DET-026 | Conserval (Balance) | 2026-10-06 | 57 | ⚠️ vencida hace 27d |
+| DET-025 | Acua-e | 2026-10-06 | 57 | ⚠️ vencida hace 27d |
+| CH-015 | Alfonzo Rivas & Cia. | 2026-10-06 | 57 | ⚠️ vencida hace 27d |
+| CAI-040 | Marcelo Restrepo | 2026-10-06 | 57 | ⚠️ vencida hace 27d |
+| CAI-038 | Steam Solutions | 2026-10-06 | 57 | ⚠️ vencida hace 27d |
+| CAI-037 | N58 Banco Digital | 2026-10-06 | 57 | ⚠️ vencida hace 27d |
+| CAI-036 | Alfonzo Rivas & Cia. | 2026-10-06 | 57 | ⚠️ vencida hace 27d |
+| DET-030 | Universal de Seguros | 2026-10-08 | 55 | ⚠️ vencida hace 25d |
+| DET-028 | Metalurgia Metalblanc | 2026-10-08 | 55 | ⚠️ vencida hace 25d |
+| CAI-043 | Ridery | 2026-10-08 | 55 | ⚠️ vencida hace 25d |
+| CAI-042 | Hernán | 2026-10-08 | 55 | ⚠️ vencida hace 25d |
+| CAI-051 | Decamino Market | 2026-10-13 | 50 | ⚠️ vencida hace 20d |
+| TA-038 | Hidrocarburos | 2026-10-14 | 49 | ⚠️ vencida hace 19d |
+| TA-037 | Hidrocarburos | 2026-10-14 | 49 | ⚠️ vencida hace 19d |
+| DET-034 | Grupo Leti | 2026-10-14 | 49 | ⚠️ vencida hace 19d |
+| DET-033 | FUTVE | 2026-10-14 | 49 | ⚠️ vencida hace 19d |
+| CAI-053 | FUTVE | 2026-10-14 | 49 | ⚠️ vencida hace 19d |
+| CAI-052 | Maenca | 2026-10-14 | 49 | ⚠️ vencida hace 19d |
+| DET-035 | Cinex | 2026-10-15 | 48 | ⚠️ vencida hace 18d |
+| DET-038 | Supermercados Viva | 2026-10-16 | 47 | ⚠️ vencida hace 17d |
+| DET-037 | Supermercados Viva | 2026-10-16 | 47 | ⚠️ vencida hace 17d |
+| DET-036 | Supermercados Viva | 2026-10-16 | 47 | ⚠️ vencida hace 17d |
+| CAI-057 | COD Salud Visual | 2026-10-16 | 47 | ⚠️ vencida hace 17d |
+| CAI-055 | Aqua Vista | 2026-10-16 | 47 | ⚠️ vencida hace 17d |
+| CAI-054 | La Tienda del Blumer | 2026-10-16 | 47 | ⚠️ vencida hace 17d |
+| DET-039 | Cinex / Grupo Evenpro | 2026-10-19 | 44 | ⚠️ vencida hace 14d |
+| CAI-083 | Proimca | 2026-11-04 | 28 | 🔸 vence en 2d |
+| CAI-100 | Unilynk C.A. | 2026-11-16 | 16 | ✅ vigente (14d) |
+| DET-060 | Corimón | 2026-11-17 | 15 | ✅ vigente (15d) |
+| CAI-102 | Grupo Ferrara | 2026-11-17 | 15 | ✅ vigente (15d) |
+| CAI-101 | Grupo Ferrara | 2026-11-17 | 15 | ✅ vigente (15d) |
 
 ## 📋 Propuestas registradas
 
@@ -389,8 +390,11 @@
 | INN-005 | Equipos y Sistemas Hidrocaven | Consultoría de Innovación · 14 h con Claude: Proyectos de Claude, Artifacts, Dashboards y Claude Code · sin fases ni entregables a la vista · hoja de inversión sin facilidad de pago · formato compacto v3 | Borrador | — | educacion | ✓ |
 | INN-004 | Zoom | Plan de Innovación · Gems a Skills (2 h por área) en seis áreas ya trabajadas y Claude Fundamentals (de 8 a 10 h por área priorizada) · sin entregables ni hoja de cotización · formato compacto v3 | Borrador | — | educacion | ✓ |
 | INN-003 | Zoom | Plan de Innovación · Claude Fundamentals (de 8 a 10 h por área priorizada) y bootcamp de 2 h, hasta 25 personas, para migrar Gems a Skills · sin entregables ni hoja de cotización · formato compacto v3 | Borrador | — | educacion | ✓ |
+| DET-075 | LS Group | Detección · 5 áreas de la casa matriz (Finanzas, Tecnología, Comunicaciones, Mercadeo y Legal) con nivelación de las 10 personas · 22 h (20 h de levantamiento y 2 h de nivelación) · un solo proyecto · virtual · calendario referencial · formato compacto de Detección v3 | Borrador | — | educacion | ✓ |
+| DET-073 | Duncan | Detección y Habilidades · Detección de 8 h y Cerebro Digital de 12 h en dos etapas (estructura de costos de fabricación), 20 h · calendario referencial · formato compacto v3 | Borrador | — | educacion | ✓ |
 | DET-069 | Tealca | Detección · arranque, nivelación y 28 h de levantamiento en 2 áreas, sin reparto de horas por área · formato compacto v3 | Borrador | — | educacion | ✓ |
 | DET-068 | Grupo Cobeca | Detección · arranque, nivelación y 20 h de levantamiento en 5 áreas, sin reparto de horas por área · formato compacto v3 | Borrador | — | educacion | ✓ |
+| DET-067 | LICORELA | Detección · arranque, nivelación y 16 h de levantamiento en 4 áreas, sin reparto de horas por área · formato compacto v3 | En corrección | — | educacion | ✓ |
 | DET-066 | MAC y Sal Marina | Detección · arranque, nivelación y 24 h de levantamiento en 6 áreas, sin reparto de horas por área · formato compacto v3 | Borrador | — | educacion | ✓ |
 | DET-065 | Profesionales Aduaneros JM | Detección · arranque, nivelación y 20 h de levantamiento en 5 áreas, sin reparto de horas por área · formato compacto v3 | Borrador | — | educacion | ✓ |
 | DET-064 | Magnabyte | Detección · arranque, nivelación y 8 h de levantamiento en 2 áreas, sin reparto de horas por área · formato compacto v3 | Borrador | — | educacion | ✓ |
@@ -443,7 +447,7 @@
 | CAI-105 | El Palacio del Pan | Capacitación In-Company · Herramientas con IA para cuatro áreas administrativas (caja, pagos, producción e inventario), 12 h por área = 48 h con el equipo · formato compacto v3 | Borrador | — | educacion | ✓ |
 | CAI-104 | Clínica Santiago de León | Cerebros Digitales · 10 cerebros para gerentes de distintas áreas, 6 h cada uno (60 h en total) · formato compacto v3 | Borrador | — | educacion | ✓ |
 | CAI-103 | Clínica Santiago de León | Capacitación In-Company · Entrenamiento general en IA para 30 colaboradores de distintas áreas · 5 módulos, 20 h con el grupo · formato compacto v3 | Borrador | — | educacion | ✓ |
-| CAI-099 | GSC Moda | Habilidades · 1 Cerebro Digital para la dueña (inventario, compras y finanzas, con sus criterios de atención) · 4 entregables de 2 h = 8 h con ella · Claude · seguimiento 30-60-90 · sin facilidad de pago · formato compacto v3 | Borrador | — | educacion | ✓ |
+| CAI-099 | GSC Moda | Habilidades · 1 Cerebro Digital para la dueña (atención, envíos, inventario, compras, finanzas, redes y ventas) · 8 entregables en 2 etapas = 12 h con ella · Claude · seguimiento 30-60-90 · sin facilidad de pago · formato compacto v3 | Borrador | — | educacion | ✓ |
 | CAI-098 | GSC Moda | Habilidades · 2 áreas (Ventas, y Atención en redes sociales y marketplaces) con levantamiento acotado: 2 h de levantamiento y 11 h de construcción, pruebas y adopción por área = 26 h con el equipo · Claude · seguimiento 30-60-90 · sin facilidad de pago · formato compacto v3 | Borrador | — | educacion | ✓ |
 | CAI-097 | Banco del Tesoro | Capacitación In-Company · IA para directivos: uso responsable, provecho, estrategia y prácticas con Gemini · 4 módulos de 2 h = 8 h · presencial · formato compacto v3 | Borrador | — | educacion | ✓ |
 | CAI-096 | Ocean Marine Service International LLC | Habilidades · agente de IA para las compras de Stores y materiales técnicos · dos opciones de 50 h cada una: A) construcción en casa (25 h asíncronas) y 25 h síncronas con el equipo; B) 25 h de construcción con el equipo y 25 h más para testear y adoptar · seguimiento 30-60-90 · sin facilidad de pago · formato compacto v3 | Borrador | — | educacion | ✓ |
