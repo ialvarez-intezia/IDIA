@@ -53,7 +53,7 @@
     ]
    },
    {
-    "num": "China",
+    "num": "Importado",
     "texto": "parte de los componentes se importa y lleva su propio costo hasta llegar a planta.",
     "resuelto_por": [
      "INS-2"
@@ -91,9 +91,9 @@
      "entregable": "Mapa de la estructura de costos",
      "h": 8,
      "fase": "F1",
-     "detalle": "Referencia interna (8 h: 4 jornadas de 2 h, del 7 al 10 de diciembre, fechas dadas por Verónica Rubio). Con quien lleva hoy la estructura de costos, las 2 personas del departamento y la dirección del área. Se levanta, con ejemplos reales, cómo se calcula el costo de cada insumo y componente (nacional e importado de China), cómo se suma en cada etapa del proceso y cómo se llega al costo del producto terminado, y qué datos, archivos y reglas se usan y dónde viven. Entrega el mapa escrito de la estructura de costos, que es la base del Cerebro Digital. La Detección no pre-recomienda herramienta (§4.22).",
+     "detalle": "Referencia interna (8 h: 4 jornadas de 2 h, del 7 al 10 de diciembre, fechas dadas por Verónica Rubio). Con quien lleva hoy la estructura de costos, las 2 personas del departamento y la dirección del área. Se levanta, con ejemplos reales, cómo se calcula el costo de cada insumo y componente (nacional o importado), cómo se suma en cada etapa del proceso y cómo se llega al costo del producto terminado, y qué datos, archivos y reglas se usan y dónde viven. Entrega el mapa escrito de la estructura de costos, que es la base del Cerebro Digital. La Detección no pre-recomienda herramienta (§4.22).",
      "incluye": [
-      "Insumos y componentes, nacionales y de China",
+      "Insumos y componentes, nacionales e importados",
       "El costo que se suma en cada etapa del proceso",
       "Reglas, datos y archivos que se usan hoy"
      ]
@@ -121,7 +121,7 @@
     },
     {
      "id": "INS-2",
-     "entregable": "Costo de las importaciones de China",
+     "entregable": "Costo de las importaciones",
      "h": 2,
      "fase": "F2",
      "detalle": "Referencia interna (2 h, con las 2 personas del departamento). Se escribe en el Cerebro Digital cómo se pasa del pedido de un componente importado a su costo final en planta, con los gastos de importación que Duncan use hoy, bajo el mismo método que los insumos nacionales. Se prueba con importaciones reales. Entrega la regla en uso. Qué gastos de importación se suman y en qué moneda se llevan: por confirmar en la Detección.",
@@ -309,7 +309,7 @@
    {
     "fecha": "8 dic",
     "etapa": "Detección · día 2",
-    "texto": "Importaciones de China: del pedido al costo final de cada componente."
+    "texto": "Importaciones: del pedido al costo final de cada componente."
    },
    {
     "fecha": "9 dic",
@@ -423,7 +423,7 @@
    },
    {
     "rotulo": "Importaciones a la vista",
-    "texto": "Lo que viene de China se calcula **con el mismo método** que el resto."
+    "texto": "Lo que se importa se calcula **con el mismo método** que el resto."
    },
    {
     "rotulo": "Un cerebro que crece",
@@ -471,12 +471,12 @@
   ]
  },
  "supuestos": [
-  "**Pedido (Keiber Quintana, 02/12/2026):** propuesta DET-073 para Duncan a partir de dos transcripciones de lo que pidió Verónica Rubio (una de ellas, de Granola, escribe «Dunker»; se tomó «Duncan», que es como lo nombró Keiber). Empresa manufacturera de baterías y soluciones de energía. Pide sistematizar la estructura de costos de fabricación, del insumo al producto terminado, con componentes importados de China y muchos más, para que el equipo del departamento (2 personas y la dirección del área, que sabe algo del tema) pueda operarla y seguir construyéndola.",
+  "**Pedido (Keiber Quintana, 02/12/2026):** propuesta DET-073 para Duncan a partir de dos transcripciones de lo que pidió Verónica Rubio (una de ellas, de Granola, escribe «Dunker»; se tomó «Duncan», que es como lo nombró Keiber). Empresa manufacturera de baterías y soluciones de energía. Pide sistematizar la estructura de costos de fabricación, del insumo al producto terminado, con componentes importados y muchos más, para que el equipo del departamento (2 personas y la dirección del área, que sabe algo del tema) pueda operarla y seguir construyéndola.",
   "**Insumos (§4.23):** no hay Ficha de Levantamiento ni transcripción de una reunión con el cliente; la fuente son esas dos transcripciones. Todo lo que dice el deck sale de ellas. No se nombran productos, procesos, sistemas ni personas del cliente, y no se inventan cifras (cuántos productos, componentes importados o etapas tiene la fabricación).",
   "**Estructura:** una sola propuesta en dos partes, Detección y Habilidades, en el formato de Habilidades con `servicio_rotulo` («Servicio de Detección y Habilidades») y `por_fases` (como CAI-032 y DET-063). `meta.json` queda en `deteccion` (código DET y combo parcial, §4.1a). La Detección es la fase 1 (`proceso_base`); el Cerebro Digital va en dos etapas, la 1 desde el 11 de diciembre y la 2 en enero.",
   "**Lo que no dice el deck (pedido de Keiber, 02/12/2026):** no se explica por qué se fijan esas fechas ni se habla de cambios en el equipo. El deck habla de levantar y escribir el criterio con el que hoy se calcula la estructura y de dejar al equipo operándola. El contexto concreto no se registra aquí.",
   "**División y alianza:** Educación y sin alianza, por la «estructura habitual» que pidió Keiber; no se lo confirmó nadie. Asesora comercial: Verónica Rubio (quien hizo el pedido); correo y teléfono tomados de la CAI-099.",
-  "**Horas (estimación mía, por confirmar con Ivana): 20 h.** Detección 8 h (4 jornadas de 2 h, del 7 al 10 de diciembre, las fechas que dio Verónica). Cerebro Digital 12 h: etapa 1, 8 h (insumos nacionales 2, importaciones de China 2, proceso de fabricación 4); etapa 2, 4 h (costo del producto terminado 2, guía y traspaso 2). El reparto por día de la Detección (insumos, importaciones, proceso y producto terminado) también es mío, para confirmar con Verónica.",
+  "**Horas (estimación mía, por confirmar con Ivana): 20 h.** Detección 8 h (4 jornadas de 2 h, del 7 al 10 de diciembre, las fechas que dio Verónica). Cerebro Digital 12 h: etapa 1, 8 h (insumos nacionales 2, importaciones 2, proceso de fabricación 4); etapa 2, 4 h (costo del producto terminado 2, guía y traspaso 2). El reparto por día de la Detección (insumos, importaciones, proceso y producto terminado) también es mío, para confirmar con Verónica.",
   "**Calendario:** es la hoja pedida por Verónica (Detección del 7 al 10 de diciembre y Cerebro Digital con su parte de este año y su parte de enero). Es una excepción puntual al §4.23 (como Prodimic DET-059): fechas solo en esa slide, referenciales y sujetas a la reunión de arranque. El 7 de diciembre es lunes y el 10, jueves. No se asumió una pausa de fin de año: confirmar las fechas de cierre de Intezia en diciembre.",
   "**Etapa 2:** es el margen para completar en enero lo que no cierre este año. Si todo cierra en 2026, la etapa 2 se adelanta («o si este año se fue completo, bueno, sí», dijo Verónica). Las 12 h son el total del Cerebro Digital; por confirmar con Ivana si el valor cambia en ese caso.",
   "**Herramienta:** el deck habla de «Cerebro Digital» y «la herramienta de IA» sin nombrarla, como en la variante de GSC Moda (Claude no está oficialmente soportado en Venezuela) y porque una Detección no pre-recomienda herramienta (§4.22). Verónica mencionó tres opciones (agente de IA, Cerebro Digital o flujo automatizado) y pidió el Cerebro Digital; el deck deja los agentes y los flujos automáticos fuera del alcance. Las licencias van aparte y se definen en la Detección.",
