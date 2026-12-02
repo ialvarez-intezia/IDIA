@@ -12,7 +12,7 @@
 - **Tipo de documento**: categoría de catálogo Capacitación In-Company (`CAI-099`), presentada al cliente como **propuesta de proyecto**; formato compacto de 8 slides (con hoja de inversión (campos de monto vacíos para ventas))
 - **Eje temático**: Construcción guiada de un Cerebro Digital (asistente personal) en Claude para la dueña de GSC Moda, en dos etapas: lo urgente (atención a clientes y envíos) y lo importante (inventario y compras, contabilidad y facturación, redes y contenido, ventas y nuevas vías de venta), con seguimiento a 30, 60 y 90 días
 <!--auto:inicio-->
-- **Alcance**: 8 entregables en 5 bloques · 10 h de trabajo · seguimiento a 30, 60 y 90 días
+- **Alcance**: 8 entregables en 5 bloques · 12 h de trabajo · seguimiento a 30, 60 y 90 días
 - **Orden de las slides**: 1 Portada · 2 Alcance · 3 Ruta · 4 Cómo trabajamos · 5 Entregables · 6 Retorno · 7 Inversión · 8 Próximos pasos
 - **Asesora comercial que ve el cliente (última slide)**: Verónica Rubio, Asesora comercial · vrubio01@intezia.com · +58 422 3355505
 <!--auto:fin-->
@@ -27,23 +27,23 @@
 - **Fuente del insumo**: Ficha de Levantamiento (11/11/2026) y transcripción de la reunión de Verónica Rubio con GSC Moda (11/11/2026); matriz de cuatro cuadrantes de la dueña (archivo «cuatro cuadrantes GSC Moda.xlsx») y pedido de Verónica Rubio del 02/12/2026
 - Las tablas completas (solución, horas C/T/A, fase) están en `programa.md`, generado desde `datos.json` con las sumas calculadas.
 
-## Ajuste del 02/12/2026: la matriz de la dueña y las 10 h
+## Ajuste del 02/12/2026: la matriz de la dueña y las 12 h
 
 Verónica Rubio pidió incluir todos los puntos de la matriz de cuatro cuadrantes (Eisenhower) que envió la dueña. La fila de lo urgente es lo prioritario que se evaluaría realizar incluso este mismo año (**etapa 1**); lo importante pero no urgente queda para una segunda etapa a completar en enero (**etapa 2**). Pidió ajustar las horas para que la cotización final no varíe significativamente frente a la inicial, porque la dueña quiere aprobar la propuesta de una vez.
 
-**Horas: 10 h (antes 8 h, +2 h, +25 %)**, estimación mía, por confirmar con Ivana. Los 23 puntos se agrupan por afinidad en 8 entregables que comparten el mismo método (criterios escritos, prueba con casos reales y uso): lo que se aprende en el primero se reutiliza en los siguientes, y por eso 10 h alcanzan.
+**Horas: 12 h (antes 8 h, +4 h, +50 %)**, estimación mía, por confirmar con Ivana. Es la opción holgada, pedida por Keiber el 02/12/2026 para probarla: EN-1 y VN-1, los dos entregables más densos (5 puntos de la matriz cada uno), pasan de 1 h a 2 h. La primera versión de este ajuste, publicada en GitHub (commit `20cf6ec`), tiene **10 h** (+25 %). Los 23 puntos se agrupan por afinidad en 8 entregables que comparten el mismo método (criterios escritos, prueba con casos reales y uso).
 
 | Etapa | Entregable | Horas | Antes (8 h) |
 |---|---|---|---|
 | 1 | RE-1 Claude explicado y criterios de respuesta | 1 | CD-1 · 2 h (base y criterios de atención) |
 | 1 | RE-2 Respuestas a MercadoLibre, Kommo y correo | 2 | nuevo |
-| 1 | EN-1 Envíos preparados y checklist del día | 1 | nuevo |
+| 1 | EN-1 Envíos preparados y checklist del día | 2 | nuevo (en la versión de 10 h: 1 h) |
 | 2 | IN-1 Inventario recibido y publicado | 1 | CD-2 · 2 h (inventario) |
 | 2 | IN-2 Compras a proveedores con histórico | 1 | CD-3 · 2 h (compras) |
 | 2 | CO-1 Cuentas, retenciones y facturación | 2 | CD-4 · 2 h (paperwork contable y control financiero) |
 | 2 | RC-1 Redes: plan, creativos y respuestas | 1 | nuevo (antes «otras tareas a explorar») |
-| 2 | VN-1 Ventas, márgenes y nuevas vías | 1 | nuevo |
-| | **Total** | **10** (etapa 1: 4 · etapa 2: 6) | 8 |
+| 2 | VN-1 Ventas, márgenes y nuevas vías | 2 | nuevo (en la versión de 10 h: 1 h) |
+| | **Total** | **12** (etapa 1: 5 · etapa 2: 7) | 8 |
 
 Dónde quedó cada uno de los 23 puntos (5 en «Hacer», 4 en «Delegar», 14 en «Programar»; «Eliminar» llegó vacío):
 
@@ -73,7 +73,7 @@ Dónde quedó cada uno de los 23 puntos (5 en «Hacer», 4 en «Delegar», 14 en
 | Programar | Incorporar nuevas vías de venta (Humaniz, Yummy Marketplace, Cashea) | VN-1 |
 | Programar | Acciones NO presentes (ventas, inventario, márgenes, análisis de productos) | VN-1 |
 
-Riesgos de la estimación: EN-1 (5 puntos en 1 h) y VN-1 (5 puntos en 1 h) son los más densos; se resuelven con una lista de verificación y una primera versión del análisis, no con trabajo de fondo. Inventario y compras pasan de 4 h a 2 h entre las dos. Si el valor tiene que quedar en 8 h exactas, hay que sacar un entregable de la etapa 2 (lo natural es VN-1 o RC-1) o pasar EN-1 a la etapa 2; con 12 h el reparto sería más holgado (EN-1 y VN-1 a 2 h).
+Riesgos de la estimación: con 12 h, EN-1 y VN-1 (5 puntos en 2 h cada uno) ya tienen tiempo para probarse con casos reales. En cambio, la cotización sube +50 % frente a las 8 h iniciales, más de lo que pidió Verónica («que no varíe significativamente»). Inventario y compras siguen en 2 h entre las dos (antes 4 h). Alternativas: 10 h (EN-1 y VN-1 a 1 h, más densos; versión del commit `20cf6ec`) o, si el valor tiene que quedar en 8 h exactas, sacar un entregable de la etapa 2 (lo natural es VN-1 o RC-1) o pasar EN-1 a la etapa 2.
 
 ## Decisiones y supuestos (confirmar con el usuario)
 
@@ -81,7 +81,7 @@ Riesgos de la estimación: EN-1 (5 puntos en 1 h) y VN-1 (5 puntos en 1 h) son l
 - Los 4 procesos de la ficha siguen nombrados: 1 atención y respuesta a clientes (RE-1 y RE-2), 2 control de inventario (IN-1), 3 procura y compras a proveedores (IN-2) y 4 paperwork contable y control financiero (CO-1). El proceso 1 se solapa con la CAI-098 (AT-1 a AT-4), que lo trabaja con el equipo: aquí solo se escribe el criterio con el que la dueña responde y supervisa, y se arma su Skill de respuestas.
 - Instagram y las redes ya están en el alcance (RC-1) porque están en la matriz. Creativos para Google, despachos nacionales y las conexiones con Como y Mercasist siguen en «Otras tareas que se pueden explorar al empezar», sin horas ni compromiso (esa lista no se muestra en el modo por fases, pero queda en `datos.json`). En la matriz el nombre es «Mercasist»; en la ficha y la transcripción figuraba «Mercasys».
 - «Delegar» (urgente pero no importante) se puso en la etapa 1 junto a «Hacer» por ser urgente: por confirmar con Verónica.
-- Hoja de inversión única, sin partes: el pedido es una sola cotización que la dueña apruebe de una vez. Si Ventas quiere un valor por etapa, `inversion.partes` lo permite (4 h y 6 h).
+- Hoja de inversión única, sin partes: el pedido es una sola cotización que la dueña apruebe de una vez. Si Ventas quiere un valor por etapa, `inversion.partes` lo permite (5 h y 7 h).
 - Sin agente de IA (se le aclaró a la cliente en la reunión y lo recibió bien) y sin las palabras «agente» ni «bot» más que en el límite de alcance. Responder en MercadoLibre, Kommo, el correo y las redes es redactar el borrador cuando la dueña lo pide: no hay conexión automática. Preparar nómina y pagos es ordenar y revisar: el cerebro no paga. Sin referencias a precios internos del Cerebro Digital («a partir de 2.300»): son para la asesora, no para el deck.
 - Titular de la portada: pasa de «…en inventario, compras y finanzas» a «…en la operación diaria», porque el alcance ya incluye atención, envíos, redes y ventas. El PDF anterior quedó en `_pdf-anteriores/`.
 - El dato «23 tareas» de la portada sale de la matriz de la dueña (5 + 4 + 14 entradas principales; las sub-viñetas no se cuentan). El 85 % de reputación de MercadoLibre es la meta que ella misma anotó en la matriz; en el retorno no se cita la cifra (modo método).
@@ -103,13 +103,13 @@ Riesgos de la estimación: EN-1 (5 puntos en 1 h) y VN-1 (5 puntos en 1 h) son l
 
 ## Pendientes
 
-- Confirmar con Ivana las 10 h y su reparto (etapa 1: 4 h; etapa 2: 6 h), y cómo se solapa el proceso 1 (atención) con la CAI-098.
+- Confirmar con Ivana las 12 h y su reparto (etapa 1: 5 h; etapa 2: 7 h), y cómo se solapa el proceso 1 (atención) con la CAI-098.
 - Confirmar con Verónica que «Delegar» va en la etapa 1 con «Hacer», y si la etapa 1 puede empezar este año (el deck dice «con opción de empezar este año», no lo promete).
 - Confirmar que «Mercasist» (matriz) es el mismo sistema que «Mercasys» (ficha), y que el 85 % es la meta de reputación en MercadoLibre.
 - Reverificar el valor de lista de Claude Team (USD 25 o USD 20 anual, mínimo 2 puestos; verificado el 28/10/2026) y quién ocupa el segundo puesto.
 - Confirmar la modalidad (presencial o virtual); Carmen no definió horario ni duración, y su disponibilidad real empieza en enero.
 - Transcripción incompleta: llega al minuto 49. Revisar la parte final por si trae algo que cambie el alcance.
-- Decidir si se agrega la hoja de facilidad de pago; valor, descuento y total: campos vacíos para ventas (un solo total por las 10 h).
+- Decidir si se agrega la hoja de facilidad de pago; valor, descuento y total: campos vacíos para ventas (un solo total por las 12 h).
 - Verónica quedó en enviar por WhatsApp ejemplos de videos hechos con IA; la propuesta llega por correo antes de agendar la reunión de presentación.
 
 ## Flujo de generación

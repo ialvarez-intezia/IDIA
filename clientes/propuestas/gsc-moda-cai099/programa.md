@@ -5,21 +5,21 @@
 
 ## 1. Resumen
 
-- **8 entregables en 5 bloques**, **10 h** de trabajo, más seguimiento a 30, 60 y 90 días.
-- Herramienta **Claude**: 8 entregables, 10 h.
-- Horas por fase: F1 4 h (3 sol.) · F2 6 h (5 sol.).
+- **8 entregables en 5 bloques**, **12 h** de trabajo, más seguimiento a 30, 60 y 90 días.
+- Herramienta **Claude**: 8 entregables, 12 h.
+- Horas por fase: F1 5 h (3 sol.) · F2 7 h (5 sol.).
 
 ## 2. Líneas de trabajo y ruta
 
 | Línea de trabajo | Herramienta | Áreas | Horas | Soluciones |
 |---|---|---|---|---|
-| El Cerebro Digital de la dueña | Claude | Atención del día, Envíos y seguimiento, Inventario y compras, Contabilidad y facturación, Redes y ventas | 10 | 8 |
+| El Cerebro Digital de la dueña | Claude | Atención del día, Envíos y seguimiento, Inventario y compras, Contabilidad y facturación, Redes y ventas | 12 | 8 |
 
 Sin semanas ni sesiones en la propuesta: el calendario se acuerda en la reunión de arranque (Brief de Kickoff, CLAUDE.md §12).
 
 | Línea de trabajo | Etapa 1 (Lo urgente: atención y envíos) | Etapa 2 (Lo importante: inventario, cuentas, redes y ventas) |
 |---|---|---|
-| El Cerebro Digital de la dueña | 4 h · 3 sol. | 6 h · 5 sol. |
+| El Cerebro Digital de la dueña | 5 h · 3 sol. | 7 h · 5 sol. |
 
 - **Arranque · aparte**: 30 min para acordar el calendario y elegir los casos reales con los que se construye.
 - **Lo urgente**: Respuestas a MercadoLibre, Kommo y correo, y envíos con su checklist del día.
@@ -37,13 +37,13 @@ Para qué (lo que ve el cliente): Responder a clientes con su criterio, sin empe
 | RE-1 | Claude explicado y criterios de respuesta (incluye: Qué es Claude y cómo se usa, en palabras simples; Cómo se responde a clientes y qué nunca se dice; Las tareas del cerebro, con ejemplos de su día) | Referencia interna (1 h, con la dueña). Qué es Claude y cómo se usa, sin términos técnicos: conversar, Projects y Skills. Se escriben los criterios con los que la dueña responde y supervisa (proceso 1 de la ficha: atención y respuesta a clientes) y se delimitan las tareas del cerebro. Se solapa con la CAI-098, que lo trabaja con el equipo: aquí solo el criterio de la dueña. Entrega el propósito, los criterios y los primeros pedidos. | - | - | - | 1 | F1 |
 | RE-2 | Respuestas a MercadoLibre, Kommo y correo (incluye: Preguntas y calificaciones de MercadoLibre; Kommo: pedidos, contactos nuevos, reclamos y presupuestos; El correo de la tienda: MercadoLibre y otros asuntos) | Referencia interna (2 h, con la dueña). Cuadrante «Hacer» de la matriz: Mercasist (responder preguntas de MLibre), Responder Kommo (pedidos de MLibre y MEnvío, nuevos contactos, reclamos o solicitudes, presupuestos), Calificar ventas MLibre y Responder el correo de la tienda (MLibre, calificaciones, preguntas, otros). Con los criterios de RE-1, el cerebro redacta el borrador de cada respuesta cuando se le pega el mensaje; la dueña revisa y envía. Sin conexión automática a MercadoLibre, Kommo ni Mercasist. Se prueba con mensajes reales. Entrega una Skill de respuestas en uso. | - | - | - | 2 | F1 |
 
-### Envíos y seguimiento · 1 entregable · 1 h · Claude · línea A
+### Envíos y seguimiento · 1 entregable · 2 h · Claude · línea A
 
 Para qué (lo que ve el cliente): Preparar los envíos y revisar lo pendiente del día sin depender de la memoria
 
 | ID | Entregable (nombre en el deck) | Detalle de la fuente | C | T | A | Total | Fase |
 |---|---|---|---|---|---|---|---|
-| EN-1 | Envíos preparados y checklist del día (incluye: Cada envío: Mercado Envíos, Mercasist y pago validado en banco; La lista del día: envíos, Kommo, preguntas, correos y redes; Reputación de MercadoLibre y envíos con Zoom y Yummy; Cobros en varias monedas, ordenados) | Referencia interna (1 h, con la dueña). Cuadrante «Hacer»: Preparar MEnvíos (MEnvío, Mercasist, MLibre, bancos para validar pagos). Cuadrante «Delegar»: Revisar reputación ML, Seguimiento Checklist (MEnvíos, Kommo, revisar preguntas, correos pendientes, revisión de redes IG), Gestión Multimoneda y Análisis de envíos con Zoom y Yummy. Es el entregable más denso de la etapa 1 (5 puntos de la matriz en 1 h): se resuelve con una lista de verificación por envío y una revisión del día, no con análisis de fondo. Entrega el checklist en uso. | - | - | - | 1 | F1 |
+| EN-1 | Envíos preparados y checklist del día (incluye: Cada envío: Mercado Envíos, Mercasist y pago validado en banco; La lista del día: envíos, Kommo, preguntas, correos y redes; Reputación de MercadoLibre y envíos con Zoom y Yummy; Cobros en varias monedas, ordenados) | Referencia interna (2 h, con la dueña). Cuadrante «Hacer»: Preparar MEnvíos (MEnvío, Mercasist, MLibre, bancos para validar pagos). Cuadrante «Delegar»: Revisar reputación ML, Seguimiento Checklist (MEnvíos, Kommo, revisar preguntas, correos pendientes, revisión de redes IG), Gestión Multimoneda y Análisis de envíos con Zoom y Yummy. Son 5 puntos de la matriz en 2 h: una lista de verificación por envío y una revisión del día, con tiempo para probarlas con envíos reales y para el análisis de Zoom y Yummy. Entrega el checklist en uso. | - | - | - | 2 | F1 |
 
 ### Inventario y compras · 2 entregables · 2 h · Claude · línea A
 
@@ -62,14 +62,14 @@ Para qué (lo que ve el cliente): Tener las cuentas, las retenciones y la factur
 |---|---|---|---|---|---|---|---|
 | CO-1 | Cuentas, retenciones y facturación (incluye: Conciliación bancaria contra facturación y libro de ventas; Documentos, estados de cuenta, nómina y pagos ordenados; Retenciones, facturación y control financiero en su Excel) | Referencia interna (2 h, con la dueña). Cuadrante «Programar»: Adelantar conciliación bancaria vs facturación, Preparar contabilidad (libro de ventas, organizar documentación, preparar información bancaria, envío de estados de cuenta a contabilidad, preparar nómina y pagos), Aplicar retenciones a clientes y Facturación. Proceso 4 de la ficha: la parte fiscal la lleva el contador externo y la financiera, la dueña en una hoja de Excel. El cerebro prepara y ordena; no paga ni presenta nada. Trabaja con lo que la dueña decide compartir. Entrega una Skill en uso y sus criterios de uso seguro. | - | - | - | 2 | F2 |
 
-### Redes y ventas · 2 entregables · 2 h · Claude · línea A
+### Redes y ventas · 2 entregables · 3 h · Claude · línea A
 
 Para qué (lo que ve el cliente): Planificar las redes y ver ventas, márgenes y nuevas vías de venta
 
 | ID | Entregable (nombre en el deck) | Detalle de la fuente | C | T | A | Total | Fase |
 |---|---|---|---|---|---|---|---|
 | RC-1 | Redes: plan, creativos y respuestas (incluye: Programación, presupuesto de redes y atención validada) | Referencia interna (1 h, con la dueña). Cuadrante «Programar»: Redes Sociales (plan macro y micro, programación, creativos, seguimiento a presupuesto de redes, responder redes, validar la atención al cliente), Responder Redes Sociales y el paso «generar creativos para redes» de la recepción de inventario. El cerebro propone y redacta; la dueña publica. Sin conexión automática a las redes. Entrega una Skill de contenido en uso. | - | - | - | 1 | F2 |
-| VN-1 | Ventas, márgenes y nuevas vías (incluye: Ventas, márgenes y productos en una sola vista; Reputación mensual y nuevas vías: MiPag, Humaniz, Yummy, Cashea) | Referencia interna (1 h, con la dueña). Cuadrante «Programar»: Acciones NO presentes (ventas, inventario, márgenes, análisis de productos), Medición mensual de reputación de MLibre (debe ser sobre 85 %), Kommo (seguimiento a ventas potenciales), Incorporar MiPag a GSC Moda de MLibre e Incorporar nuevas vías de venta (Humaniz, Yummy Marketplace, Cashea). Es el entregable más denso de la etapa 2 (5 puntos de la matriz en 1 h): entrega la primera versión del análisis con los datos que la dueña comparta y la lista de pasos de cada vía. Sin conexión automática. | - | - | - | 1 | F2 |
+| VN-1 | Ventas, márgenes y nuevas vías (incluye: Ventas, márgenes y productos en una sola vista; Reputación mensual y nuevas vías: MiPag, Humaniz, Yummy, Cashea) | Referencia interna (2 h, con la dueña). Cuadrante «Programar»: Acciones NO presentes (ventas, inventario, márgenes, análisis de productos), Medición mensual de reputación de MLibre (debe ser sobre 85 %), Kommo (seguimiento a ventas potenciales), Incorporar MiPag a GSC Moda de MLibre e Incorporar nuevas vías de venta (Humaniz, Yummy Marketplace, Cashea). Son 5 puntos de la matriz en 2 h: la primera versión del análisis con los datos que la dueña comparta, con tiempo para revisarla con ella, y la lista de pasos de cada vía. Sin conexión automática. | - | - | - | 2 | F2 |
 
 ## 4. Fuera de alcance
 
@@ -81,14 +81,14 @@ Para qué (lo que ve el cliente): Planificar las redes y ver ventas, márgenes y
 ## 5. Supuestos a confirmar (antes del método)
 
 - **Ajuste pedido por Verónica Rubio (02/12/2026):** el alcance incluye todos los puntos de la matriz de cuatro cuadrantes de la dueña (23 tareas: 5 en «Hacer», 14 en «Programar», 4 en «Delegar»; «Eliminar» llegó vacío). Lo urgente es la etapa 1 (se evaluaría realizar este mismo año) y lo importante, la etapa 2 (a completar en enero). «Delegar» (urgente pero no importante) se puso en la etapa 1 por urgente: por confirmar con Verónica.
-- **Horas: 10 h (antes 8 h, +25 %)**, ajustadas para que la cotización no varíe significativamente. Etapa 1: 4 h (base 1, respuestas 2, envíos 1). Etapa 2: 6 h (inventario 1, compras 1, contabilidad 2, redes 1, ventas y nuevas vías 1). El reparto es mío, por confirmar con Ivana. Los 23 puntos se agrupan por afinidad en 8 entregables que comparten un mismo método (criterios escritos, prueba con casos reales y uso), por eso 10 h alcanzan; los más densos son EN-1 y VN-1 (5 puntos de la matriz en 1 h cada uno).
+- **Horas: 12 h (antes 8 h, +50 %)**, la opción holgada: los dos entregables más densos, envíos (EN-1) y ventas y nuevas vías (VN-1), pasan de 1 h a 2 h. Etapa 1: 5 h (base 1, respuestas 2, envíos 2). Etapa 2: 7 h (inventario 1, compras 1, contabilidad 2, redes 1, ventas y nuevas vías 2). El reparto es mío, por confirmar con Ivana. Los 23 puntos se agrupan por afinidad en 8 entregables que comparten un mismo método (criterios escritos, prueba con casos reales y uso). La cotización sube más de lo que pidió Verónica (+50 %, no «+25 %»). Alternativa: 10 h con EN-1 y VN-1 en 1 h (más densos), la primera versión de este ajuste.
 - Hoja de inversión única, sin partes: el pedido es una sola cotización que la dueña apruebe de una vez. Si Ventas quiere un valor por etapa, `inversion.partes` lo permite (4 h y 6 h).
 - **Ajuste de Ivana (16/11/2026):** la reunión de arranque pasa de 1 h a 30 min (también en la CAI-098, que además sube a 26 h).
 - Versión inicial (16/11/2026): Cerebro Digital para la dueña de GSC Moda, aparte de la CAI-098, con Verónica Rubio como asesora; Educación y sin alianza; impacto con enfoque operación; herramienta Claude; hoja sin partes; 8 h en 4 entregables de 2 h (base, inventario, compras y finanzas) por los 4 procesos de la ficha. Los 4 procesos siguen dentro de los entregables RE-1, IN-1, IN-2 y CO-1.
 - El proceso 1 de la ficha (atención) se solapa con la CAI-098 (AT-1 a AT-4), que lo trabaja con el equipo: aquí solo se escribe el criterio con el que la dueña responde y supervisa, y se arma su Skill de respuestas.
 - Instagram y las redes ya están en el alcance (RC-1) porque están en la matriz. Creativos para Google, despachos nacionales y las conexiones con Como y Mercasist siguen en «Otras tareas que se pueden explorar al empezar», sin horas ni compromiso. En la matriz el nombre es «Mercasist»; en la ficha y la transcripción figuraba «Mercasys».
 - Sin agente de IA (se le aclaró a la cliente en la reunión y lo recibió bien) y sin las palabras «agente» ni «bot» más que en el límite de alcance. Responder en MercadoLibre, Kommo, el correo y las redes es redactar el borrador cuando la dueña lo pide: no hay conexión automática. Preparar nómina y pagos es ordenar y revisar: el cerebro no paga. Sin referencias a precios internos del Cerebro Digital («a partir de 2.300»): son para la asesora, no para el deck.
-- Contexto interno que no va en el deck: Carmen es contadora pública y consultora; rechaza los bots genéricos; sabe qué debería hacer y no lo hace por carga operativa («el único argumento que le mueve la aguja es ejecución acompañada»); su ancho de banda es el riesgo principal, porque cada entregable depende de su presencia (más ahora, con 10 h y 8 entregables). Se le mostró el Cerebro Digital en vivo (cotización y video) y reaccionó con «suena todo soñado». Su proveedor externo de IT (El Linker) podría ser el gancho de expansión: no se menciona.
+- Contexto interno que no va en el deck: Carmen es contadora pública y consultora; rechaza los bots genéricos; sabe qué debería hacer y no lo hace por carga operativa («el único argumento que le mueve la aguja es ejecución acompañada»); su ancho de banda es el riesgo principal, porque cada entregable depende de su presencia (más ahora, con 12 h y 8 entregables). Se le mostró el Cerebro Digital en vivo (cotización y video) y reaccionó con «suena todo soñado». Su proveedor externo de IT (El Linker) podría ser el gancho de expansión: no se menciona.
 - Arranque: la etapa 1 «con opción de empezar este año» (Verónica dijo «evaluaríamos») y la etapa 2 «en enero». Es una marca de etapa, no un calendario: sin semanas, sesiones ni fechas (§4.23). El 10 de enero y la disponibilidad después de las 6 p.m. o en sábados quedan en el brief.
 - Claude no está soportado oficialmente en Venezuela: el deck no promete acceso ni VPN. Licencias: valor de lista de Claude Team verificado el 28/10/2026 (CAI-070), no reverificado. Mínimo 2 puestos: para un cerebro personal, el segundo puesto puede ser de alguien de confianza; confirmar con Ivana.
 - Sin facilidad de pago (omitida), como en las últimas propuestas. Seguimiento 30-60-90 estándar desde el cierre del proyecto.
