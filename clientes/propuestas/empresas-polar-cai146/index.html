@@ -1,0 +1,458 @@
+<!doctype html>
+<!--
+  Propuesta · Empresas Polar · Servicio de Habilidades (CAI-146)
+  División: Educación · Servicio: Habilidades (§4.1a) · Alianza: no
+  GENERADO por scripts/generar-habilidades-compacto.py (plantilla 3.0 (2026-10-08), formato habilidades) desde datos.json.
+  No editar a mano: editar datos.json y regenerar. Estilos propios del deck: overrides.css.
+  Fuente del insumo: Transcripción de la reunión del 08/12/2026; sin ficha de levantamiento
+
+  Formato compacto de 8 slides, en el orden de las preguntas del cliente (Ventas, 2026-10-07), sin semanas, sesiones
+  ni fechas (Keiber, 2026-10-08):
+    1 Portada · 2 Alcance · 3 Ruta · 4 Cómo trabajamos · 5 Entregables · 6 Retorno · 7 Inversión · 8 Próximos pasos
+  Marcadores de detección de AcroForms (agregar-campo-precio.py), por página: «Propuesta Económica» solo en la slide de
+  inversión; «Lo que se llevan» y «Entregables» solo en la de entregables; «Facilidad de pago» solo en la de pago.
+  Campos AcroForm: Programa, Notas, PrecioBase, Descuento, PrecioTotal (inversión) y Entregables, Acreditacion (entregables). Se reposicionan con scripts/customize-habilidades-compacto.py.
+-->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Propuesta · Empresas Polar · Intezia Educación</title>
+  <link rel="stylesheet" href="..\_base\styles.css">
+  <link rel="stylesheet" href="habilidades-compacto.css">
+  <link rel="stylesheet" href="overrides.css">
+</head>
+<body>
+
+  <main class="deck">
+
+    <!-- 1 · Portada: ¿cuál es mi problema? -->
+    <section class="slide s-cover">
+      <span class="counter">01 / 08</span>
+      <div class="logo-big">
+        <img src="..\..\..\logos\educacion/BLANCO.png" alt="Intezia Educación">
+      </div>
+      <div class="body">
+        <p class="eyebrow">Propuesta de proyecto · Servicio de Habilidades</p>
+        <h1 style="font-size:46px">
+          Administración y flujos de n8n<br>
+          con SAP y Google<br>
+          <span class="hl">para Empresas Polar</span>
+        </h1>
+        <p class="lead">
+          Una formación <strong>práctica y presencial</strong> para que 7 personas del equipo de tecnología administren <strong>n8n</strong>, lo integren con <strong>SAP, Google Cloud y Google Workspace</strong> y lo repliquen en otros grupos.
+        </p>
+        <div class="pain-strip">
+          <div class="pain-item">
+            <span class="pain-num">7</span>
+            <span class="pain-lbl">personas del equipo de tecnología se forman como administradores y luego replican a otros grupos.</span>
+          </div>
+          <div class="pain-item">
+            <span class="pain-num">3</span>
+            <span class="pain-lbl">plataformas principales de la empresa se integran con n8n: SAP, Google Cloud y Google Workspace.</span>
+          </div>
+          <div class="pain-item">
+            <span class="pain-num">Antes</span>
+            <span class="pain-lbl">del despliegue: el equipo se forma antes de instalar n8n en la organización.</span>
+          </div>
+          <div class="pain-item">
+            <span class="pain-num">Reales</span>
+            <span class="pain-lbl">los flujos de práctica son los que el equipo ya tiene identificados, de muchos pasos.</span>
+          </div>
+        </div>
+      </div>
+      <div class="id-line">
+        <span class="codigo">Código: CAI-146</span>
+        <span class="cliente">Empresas Polar</span>
+      </div>
+    </section>
+
+    <!-- 2 · Alcance: qué vamos a hacer y para qué -->
+    <section class="slide s-scope roomy">
+      <span class="counter">02 / 08</span>
+      <p class="eyebrow">02 · Alcance</p>
+      <h2>6 módulos, de administrar n8n a replicarlo.</h2>
+      <p class="sub">Seis módulos para <strong>7 personas</strong> del equipo de tecnología, con prácticas sobre flujos reales de Empresas Polar.</p>
+
+      <div class="scope-panels one" style="--np:1">
+        <div class="scope-panel acc-y">
+          <div class="scope-head">
+            <span class="scope-tag">Administración e integración de n8n</span>
+            <span class="scope-total"><b>6</b> módulos</span>
+          </div>
+          <ul class="scope-rows">
+              <li><span class="area">Módulo 1 · Fundamentos de n8n</span><span class="para">Entender cómo funciona n8n por dentro, desde la mirada de quien lo administra</span></li>
+              <li><span class="area">Módulo 2 · Flujos de muchos pasos</span><span class="para">Construir flujos con muchos pasos y que no fallen en silencio</span></li>
+              <li><span class="area">Módulo 3 · Google Workspace y Cloud</span><span class="para">Conectar n8n con las herramientas de Google que la empresa ya usa</span></li>
+              <li><span class="area">Módulo 4 · Integración con SAP</span><span class="para">Llevar datos entre n8n y SAP, el sistema de gestión de la empresa, con cuidado</span></li>
+              <li><span class="area">Módulo 5 · Administración y gobierno</span><span class="para">Mantener n8n ordenado, seguro y vigilado cuando lo usen más grupos</span></li>
+              <li><span class="area">Módulo 6 · Flujos finales y réplica</span><span class="para">Cerrar con los flujos del equipo funcionando y listos para enseñar a otros grupos</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="scope-out">
+        <p class="scope-card-label">Fuera de este alcance</p>
+        <ul>
+          <li>Formar a los usuarios avanzados de otras áreas: es un proyecto aparte, con su propia estrategia.</li>
+          <li>Instalar n8n o cambiar licencias: la formación usa la plataforma que Empresas Polar instale.</li>
+          <li>Construir los flujos de cada área: el equipo los construye con lo aprendido.</li>
+        </ul>
+      </div>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/NEGRO.png" alt="">
+        <span class="meta">Empresas Polar · CAI-146</span>
+      </div>
+    </section>
+
+    <!-- 3 · Ruta: qué pasa en cada fase -->
+    <section class="slide s-route">
+      <span class="counter">03 / 08</span>
+      <p class="eyebrow">03 · Ruta</p>
+      <h2>De las bases a replicar el conocimiento.</h2>
+      <p class="sub">Dos módulos de bases, dos de integración y dos de operación. La garantía y el seguimiento a 30, 60 y 90 días corren desde el cierre.</p>
+
+      <div class="route-grid n1" style="--cols:3; --rows:1; --rowh:214px">
+
+        <div class="rg-corner"></div>
+        <div class="rg-phase rg-ph-1">
+          <span class="rg-phase-top"><span class="rg-phase-tag">Bases</span></span>
+          <span class="rg-phase-name"><strong>N8n y flujos de muchos pasos</strong></span>
+        </div>
+        <div class="rg-phase rg-ph-2 hi">
+          <span class="rg-phase-top"><span class="rg-phase-tag">Unir</span></span>
+          <span class="rg-phase-name"><strong>Google y SAP conectados</strong></span>
+        </div>
+        <div class="rg-phase rg-ph-3">
+          <span class="rg-phase-top"><span class="rg-phase-tag">Operar</span></span>
+          <span class="rg-phase-name"><strong>Administración y réplica</strong></span>
+        </div>
+        <div class="rg-phase rg-fu">
+          <span class="rg-phase-top"><span class="rg-phase-tag">Garantía</span></span>
+          <span class="rg-phase-date">30, 60 y 90 días</span>
+          <span class="rg-phase-txt">Seguimiento desde el cierre</span>
+        </div>
+
+        <div class="rg-front acc-y">
+          <span class="rg-front-h">n8n, 7 administradores</span>
+          <span class="rg-front-row"><span class="rg-front-tool">n8n</span></span>
+          <span class="rg-front-meta"></span>
+        </div>
+        <div class="rg-cell"><p>Cómo funciona n8n y los primeros flujos de muchos pasos.</p></div>
+        <div class="rg-cell hi"><p>Flujos conectados a Google Workspace, Google Cloud y SAP.</p></div>
+        <div class="rg-cell"><p>Administración, gobierno y material para replicar.</p></div>
+
+        <div class="rg-follow" style="grid-column:5; grid-row:2 / span 1">
+          <ul>
+            <li><b>30 días</b><span>Dudas y brechas al usar n8n</span></li>
+            <li><b>60 días</b><span>Flujos nuevos del equipo</span></li>
+            <li><b>90 días</b><span>Informe de resultados</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="route-miles" style="grid-template-columns:repeat(4,1fr)">
+        <div class="mile"><span class="mile-d"></span><b>Arranque</b><p>Se confirman los 7 participantes, los flujos de práctica y los accesos a n8n.</p></div>
+        <div class="mile"><span class="mile-d"></span><b>Bases</b><p>El equipo domina n8n y construye su primer flujo de muchos pasos.</p></div>
+        <div class="mile"><span class="mile-d"></span><b>Integración</b><p>Flujos conectados a Google y a SAP, o su diseño documentado.</p></div>
+        <div class="mile"><span class="mile-d"></span><b>Cierre</b><p>Flujos terminados y material listo para replicar; empieza la garantía.</p></div>
+      </div>
+      <p class="route-note">Las 24 h con el equipo se reparten así: 8 h de bases, 8 h de integración y 8 h de operación. La reunión de arranque no suma horas.</p>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/BLANCO.png" alt="">
+        <span class="meta">Empresas Polar · CAI-146</span>
+      </div>
+    </section>
+
+    <!-- 4 · Cómo trabajamos: pasos, por qué en ese orden, casos reales, práctica, datos y logística -->
+    <section class="slide s-method">
+      <span class="counter">04 / 08</span>
+      <p class="eyebrow">04 · Cómo trabajamos</p>
+      <h2>Así trabajamos con el equipo.</h2>
+      <p class="sub">Aprender haciendo: cada módulo se resuelve con retos sobre flujos reales del equipo.</p>
+
+      <ol class="mt-steps" style="--n:4">
+          <li><b>Entendemos</b><span>Cómo funciona n8n y qué decide un administrador.</span></li>
+          <li><b>Construimos</b><span>Flujos reales del equipo, con retos.</span></li>
+          <li><b>Integramos</b><span>Google Cloud, Workspace y SAP.</span></li>
+          <li><b>Replicamos</b><span>Material para formar a otros grupos.</span></li>
+      </ol>
+      <div class="mt-strips">
+        <p class="mt-why"><b>Por qué en este orden</b> Primero lo básico de n8n, porque quien administra necesita entenderlo; luego las integraciones, que son el valor para la empresa; al final el gobierno y la replicación, para escalar con orden.</p>
+        <p class="mt-who"><b>Quién construye</b> <strong>Intezia guía</strong> y el equipo construye en vivo sus propios flujos, con retos prácticos en cada módulo.</p>
+      </div>
+
+      <div class="mt-info">
+        <div class="mt-card">
+          <p class="mt-card-label">Cómo funciona en la práctica</p>
+          <ul><li><b>Con flujos reales.</b> El equipo trae los flujos que ya tiene identificados; en el arranque se ordenan y se eligen los de práctica.</li><li><b>Presencial.</b> En las instalaciones de Empresas Polar; si algún integrante está en otra ciudad, se une en línea.</li><li><b>Sin esperar la instalación.</b> Si n8n aún no está instalado, Intezia dispone un acceso solo para la formación.</li></ul>
+        </div>
+        <div class="mt-card">
+          <p class="mt-card-label">Cómo cuidamos sus datos</p>
+          <p>En las prácticas con SAP y con Google no se usan datos reales sin autorización: se usan datos de prueba que Empresas Polar aprueba.</p>
+        </div>
+      </div>
+
+      <div class="mt-logi">
+        <div class="mt-tile"><span>Modalidad</span><b>Presencial en las instalaciones de Empresas Polar; en línea para quien esté en otra ciudad.</b></div>
+        <div class="mt-tile"><span>Participantes</span><b>Las 7 personas del equipo de tecnología que administrarán n8n.</b></div>
+        <div class="mt-tile"><span>Ritmo de trabajo</span><b>Según la disponibilidad de cada área, sin frenar su operación diaria.</b></div>
+        <div class="mt-tile"><span>Arranque</span><b>El calendario y la organización se acuerdan en la reunión de arranque.</b></div>
+      </div>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/NEGRO.png" alt="">
+        <span class="meta">Empresas Polar · CAI-146</span>
+      </div>
+    </section>
+
+    <!-- 5 · Entregables: ¿con qué me quedo? (catálogo + piezas transversales) -->
+    <section class="slide s-deliv roomy con-imp">
+      <span class="counter">05 / 08</span>
+      <p class="eyebrow">05 · Entregables</p>
+      <div class="deliv-head">
+        <h2>Lo que recibe el equipo.</h2>
+        <p class="deliv-sub"><strong><span class="nw">Lo que se llevan</span></strong> los participantes: lo trabajado en los seis módulos, de la lista de instalación al kit de replicación.</p>
+      </div>
+
+      <div class="deliv-impact grande">
+        <span class="di-label">Impacto</span>
+        <p>n8n llega a la organización con <strong>un equipo preparado</strong> para administrarlo, integrarlo con SAP y Google, y <strong>replicarlo</strong> con orden en otros grupos.</p>
+      </div>
+
+      <div class="deliv-carriles" style="--ncols:3">
+        <span class="dc acc-y" style="grid-column: span 3">Administración e integración de n8n</span>
+      </div>
+
+      <div class="deliv-cols" style="--ncols:3">
+
+        <div class="deliv-col acc-y">
+          <div class="da">
+            <p class="da-name">Módulo 1 · Fundamentos de n8n</p>
+            <ul>
+              <li>Mapa de la plataforma n8n</li>
+              <li>Lista de revisión de la instalación</li>
+            </ul>
+          </div>
+          <div class="da">
+            <p class="da-name">Módulo 2 · Flujos de muchos pasos</p>
+            <ul>
+              <li>Flujo de varios pasos con ramas</li>
+              <li>Errores y reintentos del flujo</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="deliv-col acc-y">
+          <div class="da">
+            <p class="da-name">Módulo 3 · Google Workspace y Cloud</p>
+            <ul>
+              <li>Conexión segura con Workspace</li>
+              <li>Flujo con servicios de Google Cloud</li>
+            </ul>
+          </div>
+          <div class="da">
+            <p class="da-name">Módulo 4 · Integración con SAP</p>
+            <ul>
+              <li>Opciones de conexión con SAP</li>
+              <li>Flujo de prueba contra SAP</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="deliv-col acc-y">
+          <div class="da">
+            <p class="da-name">Módulo 5 · Administración y gobierno</p>
+            <ul>
+              <li>Usuarios, roles y credenciales</li>
+              <li>Respaldo, versiones y monitoreo</li>
+            </ul>
+          </div>
+          <div class="da">
+            <p class="da-name">Módulo 6 · Flujos finales y réplica</p>
+            <ul>
+              <li>Flujos reales terminados</li>
+              <li>Kit para replicar a otros grupos</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="deliv-band">
+        <div class="db-card db-1">
+          <span class="db-label">Para todo el programa</span>
+        </div>
+        <div class="db-card db-2">
+          <span class="db-label">Valor inmediato</span>
+        </div>
+      </div>
+      <!-- Cajas multiline editables (vacías en HTML: el contenido vive dentro del AcroForm /V). -->
+      <div class="multi-box db-box db-box-1" data-field="Entregables"></div>
+      <div class="multi-box db-box db-box-2" data-field="Acreditacion"></div>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/BLANCO.png" alt="">
+        <span class="meta">Empresas Polar · CAI-146</span>
+      </div>
+    </section>
+
+    <!-- 6 · Retorno: ¿qué gano? (método de cálculo). Sin estudios ni citas externas. -->
+    <section class="slide s-roi">
+      <span class="counter">06 / 08</span>
+      <p class="eyebrow">06 · Retorno</p>
+      <h2>Retorno esperado: automatización con orden.</h2>
+      <p class="sub">Se calcula con los flujos que el equipo ya tiene identificados, partiendo del tiempo que hoy toma cada proceso a mano.</p>
+
+      <div class="roi-body">
+        <div class="roi-panel">
+          <p class="roi-panel-title">Cómo se calcula, por flujo</p>
+          <ol class="roi-steps">
+            <li><b>Flujos del equipo</b><span>Qué procesos se automatizan y cuántas veces al mes se ejecutan.</span></li>
+            <li><b>Tiempo actual</b><span>Cuánto toma hoy cada proceso a mano; se mide al arrancar y es la <strong>línea base</strong>.</span></li>
+            <li><b>Tiempo con n8n</b><span>Lo que toma el mismo proceso con el flujo funcionando.</span></li>
+            <li><b>Horas recuperadas al mes</b><span>Ejecuciones por la diferencia entre el tiempo actual y el tiempo con n8n.</span></li>
+          </ol>
+        </div>
+
+        <div class="roi-right">
+          <p class="roi-right-title">Calendario de garantía, desde el cierre</p>
+          <div class="roi-card">
+            <b>30 días</b>
+            <p>El equipo usa n8n y cierra las brechas que hayan surgido.</p>
+          </div>
+          <div class="roi-card">
+            <b>60 días</b>
+            <p>Flujos nuevos construidos por el propio equipo.</p>
+          </div>
+          <div class="roi-card">
+            <b>90 días</b>
+            <p>Informe del retorno desde el inicio, contra la línea base.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="roi-dest-wrap">
+        <p class="roi-dest-title">Hacia dónde va el proyecto</p>
+        <div class="roi-dest">
+          <div class="rd-item"><b>Tiempo para lo importante</b><p>Si el tiempo se libera, las personas pueden dedicarlo a trabajo de <strong>mayor valor</strong>.</p></div>
+          <div class="rd-item"><b>Orden desde el inicio</b><p>Accesos, respaldos y versiones definidos antes de que crezca el uso.</p></div>
+          <div class="rd-item"><b>Una base para crecer</b><p>Con 7 replicadores, la empresa puede formar a más grupos cuando lo decida.</p></div>
+        </div>
+      </div>
+
+      <div class="roi-hook"><p>A los 90 días del cierre, Empresas Polar conocerá el retorno de sus flujos desde el punto de partida.</p></div>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/NEGRO.png" alt="">
+        <span class="meta">Empresas Polar · CAI-146</span>
+      </div>
+    </section>
+
+    <!-- 7 · Inversión (hoja de cotización estándar; antepenúltima slide) -->
+    <section class="slide s-price">
+      <span class="counter">07 / 08</span>
+      <h2 class="title">Inversión del proyecto.</h2>
+      <p class="price-intro">Propuesta Económica · Servicio de Habilidades</p>
+
+      <div class="block">
+        <span class="block-eyebrow">Duración</span>
+        <p class="block-value">Formación de 6 módulos para 7 personas: 24 horas en total, con seguimiento y garantía a 30, 60 y 90 días.</p>
+      </div>
+
+      <div class="block block-programa">
+        <span class="block-eyebrow">Programa</span>
+      </div>
+      <div class="multi-box programa-box" data-field="Programa"></div>
+
+      <div class="block block-cotizacion">
+        <span class="block-eyebrow">Cotización</span>
+      </div>
+
+      <span class="cot-label cot-label-base">Propuesta + Inversión</span>
+      <span class="cot-sign cot-sign-base">REF</span>
+      <div class="cot-frame base-frame"></div>
+
+      <span class="cot-label cot-label-discount">Descuento</span>
+      <span class="cot-sign-minus">&minus;REF</span>
+      <div class="cot-frame discount-frame"></div>
+      <span class="cot-urgent-note">Descuento válido por 15 días</span>
+
+      <span class="cot-label cot-label-total">TOTAL</span>
+      <span class="cot-sign cot-sign-total">REF</span>
+      <div class="cot-frame total-frame"></div>
+
+      <p class="cot-moneda">Pago en Divisas o Bolívares a Tasa BCV del Euro</p>
+      <p class="cot-validity">Cotización válida por 30 días.</p>
+      <div class="cot-terms-box">
+        <span class="cot-terms-label">Importante</span>
+        <p class="cot-terms-text">Este servicio se presta bajo nuestros <a href="https://drive.google.com/file/d/1PA-ZSt4KnyY5dpxXzgkIk6-yfGlV2eF8/view?usp=drive_link" target="_blank" rel="noopener">términos y condiciones</a>. Al avanzar con esta propuesta, ambas partes los aceptan.</p>
+      </div>
+
+      <div class="cot-garantia-badge">
+        <span class="cot-garantia-tag">Garantía 30-60-90</span>
+        <p class="cot-garantia-text">Estamos contigo hasta que la habilidad quede instalada.</p>
+      </div>
+
+      <div class="block block-notes-container">
+        <span class="block-eyebrow">Notas</span>
+      </div>
+      <div class="multi-box notas-box" data-field="Notas"></div>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/NEGRO.png" alt="">
+        <span class="meta">Empresas Polar · CAI-146</span>
+      </div>
+    </section>
+
+    <!-- 9 · Próximos pasos: qué hacer y a quién escribir (última slide) -->
+    <section class="slide s-next">
+      <span class="counter">08 / 08</span>
+      <p class="eyebrow">08 · Próximos pasos</p>
+      <h2>Tres pasos para arrancar.</h2>
+      <p class="sub">Esto es lo que sigue cuando Empresas Polar confirme la propuesta.</p>
+
+      <div class="nx-steps">
+        <div class="nx-step acc-y">
+          <span class="nx-num">1</span>
+          <b>Revisar la propuesta</b>
+          <p>El equipo nos comparte sus comentarios y ajustamos el contenido en conjunto.</p>
+        </div>
+        <div class="nx-step acc-o">
+          <span class="nx-num">2</span>
+          <b>Reunión de arranque</b>
+          <p>En sus instalaciones: se presentan los flujos de práctica, se acuerda el calendario y se confirman los accesos.</p>
+        </div>
+        <div class="nx-step acc-w">
+          <span class="nx-num">3</span>
+          <b>Reservar el calendario</b>
+          <p>Dejamos las fechas reservadas, según la instalación de n8n y la agenda del equipo.</p>
+        </div>
+      </div>
+
+      <div class="nx-contact">
+        <div class="nx-card nx-ase">
+          <span class="nx-label">¿Dudas? Escribe a tu directora comercial</span>
+          <b class="nx-name">María Iribarren</b>
+          <span class="nx-role">Directora comercial</span>
+          <p class="nx-line"><a href="mailto:miribarren@intezia.com">miribarren@intezia.com</a></p>
+          <p class="nx-line">+58 414 0570056</p>
+        </div>
+        <div class="nx-card nx-emp">
+          <span class="nx-label">Intezia</span>
+          <p class="nx-line">Intezia C.A J-505657950</p>
+          <p class="nx-line"><a href="mailto:servicio@intezia.com">servicio@intezia.com</a></p>
+        </div>
+      </div>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/BLANCO.png" alt="">
+        <span class="meta">Empresas Polar · CAI-146</span>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>

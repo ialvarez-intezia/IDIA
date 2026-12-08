@@ -1,0 +1,480 @@
+{
+ "version": 3,
+ "cliente": {
+  "nombre": "Empresas Polar",
+  "slug": "empresas-polar-cai146",
+  "codigo": "CAI-146",
+  "nombre_pie": "Empresas Polar"
+ },
+ "division": "educacion",
+ "alianza": false,
+ "sin_horas_trabajo": true,
+ "meta_tipo": "Capacitación In-Company · Formación de administradores de n8n para el equipo de tecnología: 6 módulos, 24 h con el grupo · formato compacto v3",
+ "eje": "Formar a 7 personas del equipo de tecnología de Empresas Polar como administradores de n8n, con integraciones a SAP, Google Cloud y Google Workspace, y como replicadores de lo aprendido en otros grupos de la empresa",
+ "origen": "Transcripción de la reunión con Empresas Polar del 08/12/2026 (equipo de tecnología y formación) e instrucciones de Keiber Quintana: 24 h como base, sobre las 12 h que se mencionaron en la reunión como media de referencia",
+ "fuente_insumo": "Transcripción de la reunión del 08/12/2026; sin ficha de levantamiento",
+ "vocabulario": {
+  "solucion": [
+   "entregable",
+   "entregables"
+  ],
+  "area": [
+   "módulo",
+   "módulos"
+  ]
+ },
+ "siglas_ok": [
+  "IA",
+  "N8N",
+  "SAP"
+ ],
+ "portada": {
+  "titulo_lineas": [
+   "Administración y flujos de n8n",
+   "con SAP y Google"
+  ],
+  "titulo_destacado": "para {cliente_corto}",
+  "lead": "Una formación **práctica y presencial** para que 7 personas del equipo de tecnología administren **n8n**, lo integren con **SAP, Google Cloud y Google Workspace** y lo repliquen en otros grupos.",
+  "hechos": [
+   {
+    "num": "7",
+    "texto": "personas del equipo de tecnología se forman como administradores y luego replican a otros grupos.",
+    "resuelto_por": [
+     "M5-1",
+     "M6-2"
+    ]
+   },
+   {
+    "num": "3",
+    "texto": "plataformas principales de la empresa se integran con n8n: SAP, Google Cloud y Google Workspace.",
+    "resuelto_por": [
+     "M3-1",
+     "M4-1"
+    ]
+   },
+   {
+    "num": "Antes",
+    "texto": "del despliegue: el equipo se forma antes de instalar n8n en la organización.",
+    "resuelto_por": [
+     "M1-1",
+     "M1-2"
+    ]
+   },
+   {
+    "num": "Reales",
+    "texto": "los flujos de práctica son los que el equipo ya tiene identificados, de muchos pasos.",
+    "resuelto_por": [
+     "M2-1",
+     "M6-1"
+    ]
+   }
+  ]
+ },
+ "carriles": [
+  {
+   "id": "n8n",
+   "nombre": "Administración e integración de n8n",
+   "nombre_corto": "n8n",
+   "color": "amarillo"
+  }
+ ],
+ "areas": [
+  {
+   "id": "M1",
+   "nombre": "Módulo 1 · Fundamentos de n8n",
+   "carril": "n8n",
+   "frente": "A",
+   "para_que": "Entender cómo funciona n8n por dentro, desde la mirada de quien lo administra",
+   "soluciones": [
+    {
+     "id": "M1-1",
+     "entregable": "Mapa de la plataforma n8n",
+     "h": 2,
+     "fase": "F1",
+     "detalle": "Cómo se organiza n8n: flujos, nodos, ejecuciones, credenciales y entornos, y qué decide quien lo administra."
+    },
+    {
+     "id": "M1-2",
+     "entregable": "Lista de revisión de la instalación",
+     "h": 2,
+     "fase": "F1",
+     "detalle": "Los puntos que el equipo revisa al instalar n8n en la organización, para llegar al despliegue con las decisiones tomadas."
+    }
+   ]
+  },
+  {
+   "id": "M2",
+   "nombre": "Módulo 2 · Flujos de muchos pasos",
+   "carril": "n8n",
+   "frente": "A",
+   "para_que": "Construir flujos con muchos pasos y que no fallen en silencio",
+   "soluciones": [
+    {
+     "id": "M2-1",
+     "entregable": "Flujo de varios pasos con ramas",
+     "h": 2,
+     "fase": "F1",
+     "detalle": "Se construye en vivo uno de los flujos que el equipo ya tiene identificado, con ramas, condiciones y flujos dentro de otros flujos."
+    },
+    {
+     "id": "M2-2",
+     "entregable": "Errores y reintentos del flujo",
+     "h": 2,
+     "fase": "F1",
+     "detalle": "Cómo detectar un fallo, avisar a la persona indicada y reintentar sin duplicar datos."
+    }
+   ]
+  },
+  {
+   "id": "M3",
+   "nombre": "Módulo 3 · Google Workspace y Cloud",
+   "carril": "n8n",
+   "frente": "A",
+   "para_que": "Conectar n8n con las herramientas de Google que la empresa ya usa",
+   "soluciones": [
+    {
+     "id": "M3-1",
+     "entregable": "Conexión segura con Workspace",
+     "h": 2,
+     "fase": "F2",
+     "detalle": "Cómo se dan los accesos a Google Workspace (correo, hojas de cálculo y Drive) con los permisos mínimos y quién los administra."
+    },
+    {
+     "id": "M3-2",
+     "entregable": "Flujo con servicios de Google Cloud",
+     "h": 2,
+     "fase": "F2",
+     "detalle": "Un flujo real que lee o escribe en Google Cloud, con la cuenta de servicio y los permisos que el equipo defina."
+    }
+   ]
+  },
+  {
+   "id": "M4",
+   "nombre": "Módulo 4 · Integración con SAP",
+   "carril": "n8n",
+   "frente": "A",
+   "para_que": "Llevar datos entre n8n y SAP, el sistema de gestión de la empresa, con cuidado",
+   "soluciones": [
+    {
+     "id": "M4-1",
+     "entregable": "Opciones de conexión con SAP",
+     "h": 2,
+     "fase": "F2",
+     "detalle": "Las formas de conectar n8n con SAP, cómo se autentica cada una y sus límites, según lo que el equipo de SAP habilite."
+    },
+    {
+     "id": "M4-2",
+     "entregable": "Flujo de prueba contra SAP",
+     "h": 2,
+     "fase": "F2",
+     "detalle": "Un flujo de prueba con datos que la empresa autoriza; si el acceso aún no está listo, queda documentado el diseño para armarlo después."
+    }
+   ]
+  },
+  {
+   "id": "M5",
+   "nombre": "Módulo 5 · Administración y gobierno",
+   "carril": "n8n",
+   "frente": "A",
+   "para_que": "Mantener n8n ordenado, seguro y vigilado cuando lo usen más grupos",
+   "soluciones": [
+    {
+     "id": "M5-1",
+     "entregable": "Usuarios, roles y credenciales",
+     "h": 2,
+     "fase": "F3",
+     "detalle": "Quién puede crear, ver y ejecutar flujos, cómo se guardan las credenciales y cómo se revisan los accesos."
+    },
+    {
+     "id": "M5-2",
+     "entregable": "Respaldo, versiones y monitoreo",
+     "h": 2,
+     "fase": "F3",
+     "detalle": "Cómo respaldar los flujos, llevar control de sus versiones y vigilar las ejecuciones para actuar a tiempo."
+    }
+   ]
+  },
+  {
+   "id": "M6",
+   "nombre": "Módulo 6 · Flujos finales y réplica",
+   "carril": "n8n",
+   "frente": "A",
+   "para_que": "Cerrar con los flujos del equipo funcionando y listos para enseñar a otros grupos",
+   "soluciones": [
+    {
+     "id": "M6-1",
+     "entregable": "Flujos reales terminados",
+     "h": 2,
+     "fase": "F3",
+     "detalle": "Los flujos de práctica quedan probados, documentados y listos para usar cuando n8n esté en la organización."
+    },
+    {
+     "id": "M6-2",
+     "entregable": "Kit para replicar a otros grupos",
+     "h": 2,
+     "fase": "F3",
+     "detalle": "Guía y ejercicios para que el equipo forme a otros grupos y a quienes entren al departamento, sin repetir la formación."
+    }
+   ]
+  }
+ ],
+ "alcance": {
+  "titulo": "6 módulos, de administrar n8n a replicarlo.",
+  "subtitulo": "Seis módulos para **7 personas** del equipo de tecnología, con prácticas sobre flujos reales de {cliente_corto}.",
+  "fuera_alcance": [
+   "Formar a los usuarios avanzados de otras áreas: es un proyecto aparte, con su propia estrategia.",
+   "Instalar n8n o cambiar licencias: la formación usa la plataforma que {cliente_corto} instale.",
+   "Construir los flujos de cada área: el equipo los construye con lo aprendido."
+  ]
+ },
+ "metodo": {
+  "titulo": "Así trabajamos con el equipo.",
+  "subtitulo": "Aprender haciendo: cada módulo se resuelve con retos sobre flujos reales del equipo.",
+  "pasos": [
+   {
+    "titulo": "Entendemos",
+    "texto": "Cómo funciona n8n y qué decide un administrador."
+   },
+   {
+    "titulo": "Construimos",
+    "texto": "Flujos reales del equipo, con retos."
+   },
+   {
+    "titulo": "Integramos",
+    "texto": "Google Cloud, Workspace y SAP."
+   },
+   {
+    "titulo": "Replicamos",
+    "texto": "Material para formar a otros grupos."
+   }
+  ],
+  "por_que_orden": "Primero lo básico de n8n, porque quien administra necesita entenderlo; luego las integraciones, que son el valor para la empresa; al final el gobierno y la replicación, para escalar con orden.",
+  "quien_construye": "**Intezia guía** y el equipo construye en vivo sus propios flujos, con retos prácticos en cada módulo.",
+  "practica": [
+   {
+    "titulo": "Con flujos reales",
+    "texto": "El equipo trae los flujos que ya tiene identificados; en el arranque se ordenan y se eligen los de práctica."
+   },
+   {
+    "titulo": "Presencial",
+    "texto": "En las instalaciones de {cliente_corto}; si algún integrante está en otra ciudad, se une en línea."
+   },
+   {
+    "titulo": "Sin esperar la instalación",
+    "texto": "Si n8n aún no está instalado, Intezia dispone un acceso solo para la formación."
+   }
+  ],
+  "datos": "En las prácticas con SAP y con Google no se usan datos reales sin autorización: se usan datos de prueba que {cliente_corto} aprueba."
+ },
+ "logistica": {
+  "modalidad": "Presencial en las instalaciones de {cliente_corto}; en línea para quien esté en otra ciudad.",
+  "participantes": "Las 7 personas del equipo de tecnología que administrarán n8n.",
+  "arranque": "El calendario y la organización se acuerdan en la reunión de arranque."
+ },
+ "fases": [
+  {
+   "id": "F1",
+   "titulo": "Bases",
+   "descripcion": "**n8n y flujos de muchos pasos**"
+  },
+  {
+   "id": "F2",
+   "titulo": "Unir",
+   "descripcion": "**Google y SAP conectados**",
+   "destacada": true
+  },
+  {
+   "id": "F3",
+   "titulo": "Operar",
+   "descripcion": "**administración y réplica**"
+  }
+ ],
+ "frentes": [
+  {
+   "id": "A",
+   "carril": "n8n",
+   "nombre": "n8n, 7 administradores",
+   "celdas": {
+    "F1": "Cómo funciona n8n y los primeros flujos de muchos pasos.",
+    "F2": "Flujos conectados a Google Workspace, Google Cloud y SAP.",
+    "F3": "Administración, gobierno y material para replicar."
+   }
+  }
+ ],
+ "ruta": {
+  "titulo": "De las bases a replicar el conocimiento.",
+  "subtitulo": "Dos módulos de bases, dos de integración y dos de operación. La garantía y el seguimiento a 30, 60 y 90 días corren desde el cierre.",
+  "nota": "Las {h_total} h con el equipo se reparten así: {h_f1} h de bases, {h_f2} h de integración y {h_f3} h de operación. La reunión de arranque no suma horas.",
+  "hitos": [
+   {
+    "titulo": "Arranque",
+    "texto": "Se confirman los 7 participantes, los flujos de práctica y los accesos a n8n."
+   },
+   {
+    "titulo": "Bases",
+    "texto": "El equipo domina n8n y construye su primer flujo de muchos pasos."
+   },
+   {
+    "titulo": "Integración",
+    "texto": "Flujos conectados a Google y a SAP, o su diseño documentado."
+   },
+   {
+    "titulo": "Cierre",
+    "texto": "Flujos terminados y material listo para replicar; empieza la garantía."
+   }
+  ]
+ },
+ "seguimiento": {
+  "rango": "30, 60 y 90 días",
+  "texto": "Seguimiento desde el cierre",
+  "items": [
+   {
+    "dias": "30 días",
+    "texto": "Dudas y brechas al usar n8n"
+   },
+   {
+    "dias": "60 días",
+    "texto": "Flujos nuevos del equipo"
+   },
+   {
+    "dias": "90 días",
+    "texto": "Informe de resultados"
+   }
+  ]
+ },
+ "entregables": {
+  "titulo": "Lo que recibe el equipo.",
+  "subtitulo": "**Lo que se llevan** los participantes: lo trabajado en los seis módulos, de la lista de instalación al kit de replicación.",
+  "etiqueta_transversales": "Para todo el programa",
+  "transversales": [
+   "Material de cada módulo, para su plataforma de formación.",
+   "Línea base del equipo y dashboard de resultados.",
+   "Certificado de asistencia de INTEZIA."
+  ],
+  "valor_inmediato": [
+   "Módulo 1: la lista de revisión para instalar n8n.",
+   "Módulo 4: un flujo de prueba contra SAP.",
+   "Cierre: flujos reales listos y un kit para replicar."
+  ],
+  "impacto": {
+   "enfoque": "operacion",
+   "texto": "n8n llega a la organización con **un equipo preparado** para administrarlo, integrarlo con SAP y Google, y **replicarlo** con orden en otros grupos."
+  },
+  "columnas_por_carril": [
+   3
+  ]
+ },
+ "retorno": {
+  "modo": "metodo",
+  "posiciones": false,
+  "titulo": "Retorno esperado: automatización con orden.",
+  "subtitulo": "Se calcula con los flujos que el equipo ya tiene identificados, partiendo del tiempo que hoy toma cada proceso a mano.",
+  "etiqueta_pasos": "Cómo se calcula, por flujo",
+  "pasos": [
+   {
+    "titulo": "Flujos del equipo",
+    "texto": "Qué procesos se automatizan y cuántas veces al mes se ejecutan."
+   },
+   {
+    "titulo": "Tiempo actual",
+    "texto": "Cuánto toma hoy cada proceso a mano; se mide al arrancar y es la **línea base**."
+   },
+   {
+    "titulo": "Tiempo con n8n",
+    "texto": "Lo que toma el mismo proceso con el flujo funcionando."
+   },
+   {
+    "titulo": "Horas recuperadas al mes",
+    "texto": "Ejecuciones por la diferencia entre el tiempo actual y el tiempo con n8n."
+   }
+  ],
+  "etiqueta_metas": "Calendario de garantía, desde el cierre",
+  "metas": [
+   {
+    "dias": "30 días",
+    "texto": "El equipo usa n8n y cierra las brechas que hayan surgido."
+   },
+   {
+    "dias": "60 días",
+    "texto": "Flujos nuevos construidos por el propio equipo."
+   },
+   {
+    "dias": "90 días",
+    "texto": "Informe del retorno desde el inicio, contra la línea base."
+   }
+  ],
+  "destino": [
+   {
+    "rotulo": "Tiempo para lo importante",
+    "texto": "Si el tiempo se libera, las personas pueden dedicarlo a trabajo de **mayor valor**."
+   },
+   {
+    "rotulo": "Orden desde el inicio",
+    "texto": "Accesos, respaldos y versiones definidos antes de que crezca el uso."
+   },
+   {
+    "rotulo": "Una base para crecer",
+    "texto": "Con 7 replicadores, la empresa puede formar a más grupos cuando lo decida."
+   }
+  ],
+  "gancho": "A los 90 días del cierre, {cliente_corto} conocerá el retorno de sus flujos desde el punto de partida."
+ },
+ "inversion": {
+  "duracion": "Formación de {n_areas_txt} para 7 personas: {h_total} horas en total, con seguimiento y garantía a 30, 60 y 90 días.",
+  "programa": [
+   "Administración e integración de n8n con SAP y Google ({codigo}).",
+   "Seis módulos: bases, flujos de muchos pasos, Google, SAP, administración y replicación.",
+   "{h_total} horas con el equipo, más la reunión de arranque aparte."
+  ],
+  "notas": [
+   "Garantía 30-60-90: seguimiento a {rango_seguimiento} desde el cierre.",
+   "Términos y condiciones: los del enlace de «Importante», que ambas partes aceptan al avanzar con esta propuesta.",
+   "Licencias aparte: se usa la plataforma que {cliente_corto} instale; si aún no está lista, Intezia dispone un acceso para la formación."
+  ]
+ },
+ "omitir": [
+  "pago"
+ ],
+ "proximos_pasos": {
+  "etiqueta_contacto": "¿Dudas? Escribe a tu directora comercial",
+  "asesora": {
+   "nombre": "María Iribarren",
+   "cargo": "Directora comercial",
+   "correo": "miribarren@intezia.com",
+   "telefono": "+58 414 0570056"
+  },
+  "pasos": [
+   {
+    "titulo": "Revisar la propuesta",
+    "texto": "El equipo nos comparte sus comentarios y ajustamos el contenido en conjunto."
+   },
+   {
+    "titulo": "Reunión de arranque",
+    "texto": "En sus instalaciones: se presentan los flujos de práctica, se acuerda el calendario y se confirman los accesos."
+   },
+   {
+    "titulo": "Reservar el calendario",
+    "texto": "Dejamos las fechas reservadas, según la instalación de n8n y la agenda del equipo."
+   }
+  ]
+ },
+ "frases_ok": [],
+ "supuestos": [
+  "Insumo: transcripción de la reunión del 08/12/2026 (María Iribarren, Keiber Quintana, el equipo de tecnología y formación de Empresas Polar); sin ficha de levantamiento. Si algo contradice la transcripción, manda la transcripción (§4.23). Las etiquetas de hablante son poco fiables: las cifras (7 personas, 2 h diarias) se atribuyeron por contexto.",
+  "Horas: **24 h como base**, decisión de Keiber (08/12/2026): sobre las 12 h que María mencionó como media de referencia de un proyecto de automatización. 6 módulos de 4 h con 2 entregables de 2 h cada uno. El cliente propuso unas 2 h por jornada; cómo se reparten las horas y las jornadas va al kickoff (§4.23), no al deck.",
+  "Alcance técnico: administración de n8n e integraciones con SAP (el sistema de gestión), Google Cloud y Google Workspace, como lo pidió el cliente. Los flujos de práctica son los 3 a 5 que el equipo ya tiene (de muchos pasos); se traen al kickoff y Intezia lleva la propuesta de cada uno. Los módulos 3 y 4 dependen de los accesos y de la versión de SAP.",
+  "Presencial en las instalaciones, como pidió el cliente; si n8n no está instalado a tiempo, Intezia dispone un acceso solo para la formación (ofrecido por María en la reunión).",
+  "Material: presentaciones, cuaderno de práctica y ebook, en formato reutilizable en la plataforma de formación de la empresa; se ofreció en la reunión y se incluyó como entregable transversal. Las cápsulas de video no se prometen: confirmar con Ivana.",
+  "Seguimiento 30-60-90 incluido por ser estándar de Habilidades y por lo dicho en la reunión; certificado de asistencia de INTEZIA, no universitario. Sin facilidad de pago (regla permanente). Impacto «operacion» es supuesto mío (equipo técnico, sin hablar de personas): confirmar con Ivana. Educación y sin alianza son supuestos míos.",
+  "Fuera de esta propuesta: la formación de usuarios avanzados de otras áreas (100 a 200 personas, segundo proyecto que el cliente ve para más adelante) y el despliegue masivo en su plataforma de formación. No va en el deck: el arranque en la segunda semana de enero (Intezia vuelve el 11 de enero) ni las 2 h diarias."
+ ],
+ "pendientes": [
+  "Valor, descuento y total: campos vacíos para Ventas.",
+  "Aval universitario (doble certificación): María lo consulta con los aliados y avisa a Cristina; puede subir la tarifa y demorar el inicio. No va en el deck.",
+  "Versión de SAP y modalidad de n8n (nube o servidor propio): sin ellos, el módulo 4 queda genérico.",
+  "Confirmar con Ivana el enfoque de impacto, las cápsulas de video y las 24 h.",
+  "Confirmar los 7 participantes y los 3 a 5 flujos de práctica en el kickoff.",
+  "Confirmar con María si el correo y el teléfono de la última slide siguen vigentes (tomados de la memoria del sistema).",
+  "Educación y sin alianza son supuestos míos: confirmar."
+ ]
+}
