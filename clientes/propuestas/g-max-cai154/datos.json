@@ -1,0 +1,393 @@
+{
+  "version": 3,
+  "cliente": {
+    "nombre": "G-MAX",
+    "slug": "g-max-cai154",
+    "codigo": "CAI-154",
+    "nombre_pie": "G-MAX"
+  },
+  "division": "educacion",
+  "alianza": false,
+  "sin_horas_trabajo": true,
+  "meta_tipo": "Capacitación In-Company · Reconstrucción del inventario con IA: diagnóstico, inventario teórico, hoja de conteo y cierre, 28 h · formato compacto v3",
+  "eje": "Reconstruir con IA el inventario que G-MAX perdió en Odoo, a partir de la información manual que conserva, hasta tener un saldo confiable por producto para cargar como inventario inicial",
+  "origen": "Solicitud de G-MAX a Intezia por la pérdida de la data de inventario; levantamiento de David (2 h en la clínica) y su estimación de horas: 20 h para la etapa 1 y 8 h para el cierre",
+  "fuente_insumo": "Solicitud de G-MAX y estimación de horas del consultor; sin ficha de levantamiento",
+  "vocabulario": {
+    "solucion": ["entregable", "entregables"],
+    "area": ["bloque", "bloques"]
+  },
+  "siglas_ok": ["IA", "ODOO", "EXCEL"],
+  "portada": {
+    "titulo_lineas": [
+      "Reconstrucción del inventario",
+      "con IA, conteo físico y cierre"
+    ],
+    "titulo_destacado": "para {cliente_corto}",
+    "lead": "Con la información manual que la clínica conserva, **reconstruimos con IA** el saldo de cada producto, lo contrastamos con el **conteo físico** y entregamos el **inventario final** para cargarlo en Odoo.",
+    "hechos": [
+      {
+        "num": "Toda",
+        "texto": "la data del inventario se perdió en Odoo; la clínica conserva información manual.",
+        "resuelto_por": ["C3-1", "C5-1"]
+      },
+      {
+        "num": "2",
+        "texto": "almacenes, el central y el piso 2, con traslados registrados en papel.",
+        "resuelto_por": ["C4-1", "C5-1"]
+      },
+      {
+        "num": "Excel",
+        "texto": "las órdenes de compra se llevan en Excel y hay que contrastarlas con Odoo.",
+        "resuelto_por": ["C1-1", "C2-1"]
+      }
+    ]
+  },
+  "carriles": [
+    {
+      "id": "excel",
+      "nombre": "Reconstrucción del inventario en Excel, con IA",
+      "nombre_corto": "Excel con IA",
+      "color": "amarillo"
+    }
+  ],
+  "areas": [
+    {
+      "id": "C1",
+      "nombre": "Bloque 1 · Órdenes de compra",
+      "carril": "excel",
+      "frente": "A",
+      "para_que": "Saber qué órdenes de compra faltan en Odoo y cargarlas antes del conteo",
+      "soluciones": [
+        {
+          "id": "C1-1",
+          "entregable": "Órdenes de compra: Excel contra Odoo",
+          "h": 5,
+          "fase": "F1",
+          "detalle": "Se comparan, por número y proveedor, las órdenes que lleva compras en Excel con las registradas en Odoo, y se indica a Tecnología cuáles faltan."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "nombre": "Bloque 2 · Códigos de producto",
+      "carril": "excel",
+      "frente": "A",
+      "para_que": "Identificar los productos sin código o fuera del maestro de Odoo",
+      "soluciones": [
+        {
+          "id": "C2-1",
+          "entregable": "Productos sin código o fuera del maestro",
+          "h": 4,
+          "fase": "F1",
+          "detalle": "Se cruzan los productos de las órdenes con el maestro de Odoo y se lista los que no tienen código o no aparecen en el maestro."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "nombre": "Bloque 3 · Inventario teórico",
+      "carril": "excel",
+      "frente": "A",
+      "para_que": "Calcular cuánto debería haber de cada producto, con un solo saldo por producto",
+      "soluciones": [
+        {
+          "id": "C3-1",
+          "entregable": "Inventario teórico por producto",
+          "h": 8,
+          "fase": "F2",
+          "detalle": "A partir de las existencias que entrega Tecnología, se suma la mercancía recibida que no figura en el saldo y se descuentan las salidas del período.",
+          "incluye": [
+            "Verificación de qué entradas ya incluye el saldo de Odoo",
+            "Un solo saldo por producto para ambos almacenes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "nombre": "Bloque 4 · Conteo físico",
+      "carril": "excel",
+      "frente": "A",
+      "para_que": "Que el equipo cuente por separado el almacén central y el piso 2",
+      "soluciones": [
+        {
+          "id": "C4-1",
+          "entregable": "Hoja de conteo: central y piso 2",
+          "h": 3,
+          "fase": "F2",
+          "detalle": "Hoja preparada para que la clínica registre por separado el conteo de cada almacén; la suma de ambos se compara con el saldo teórico."
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "nombre": "Bloque 5 · Cierre del inventario",
+      "carril": "excel",
+      "frente": "A",
+      "para_que": "Conciliar lo contado con lo calculado y dejar el inventario listo para Odoo",
+      "soluciones": [
+        {
+          "id": "C5-1",
+          "entregable": "Inventario final para cargar en Odoo",
+          "h": 8,
+          "fase": "F3",
+          "detalle": "Con los resultados del conteo, se actualizan entradas y salidas hasta el corte, se compara el saldo teórico con lo contado y se aplican los ajustes que valide la clínica.",
+          "incluye": [
+            "Comparación contra la suma de los dos conteos",
+            "Ajustes validados por la clínica",
+            "Archivo para cargar como inventario inicial"
+          ]
+        }
+      ]
+    }
+  ],
+  "alcance": {
+    "titulo": "{n_areas_txt} para reconstruir el inventario.",
+    "subtitulo": "Del diagnóstico al **inventario final**, con el Excel de existencias de {cliente_corto}.",
+    "fuera_alcance": [
+      "El conteo físico en ambos almacenes: lo realiza el equipo de {cliente_corto}, que conoce la mercancía.",
+      "La carga en Odoo (órdenes faltantes, recepciones e inventario inicial): la hace Tecnología, que administra el sistema.",
+      "Restaurar la data perdida: se reconstruye con la información manual disponible, no se recupera el sistema.",
+      "Los ajustes de inventario: los valida y aprueba la clínica, que responde por sus existencias."
+    ]
+  },
+  "metodo": {
+    "titulo": "Así reconstruimos el inventario.",
+    "subtitulo": "Primero se ordena lo que hay, luego se calcula y se cuenta, y al final se concilia.",
+    "pasos": [
+      {
+        "titulo": "Comparamos",
+        "texto": "Órdenes de compra y códigos de producto contra Odoo."
+      },
+      {
+        "titulo": "Calculamos",
+        "texto": "El inventario teórico, con un saldo por producto."
+      },
+      {
+        "titulo": "Contamos",
+        "texto": "La clínica cuenta cada almacén con la hoja preparada."
+      },
+      {
+        "titulo": "Cerramos",
+        "texto": "Conciliamos y entregamos el inventario final."
+      }
+    ],
+    "por_que_orden": "Antes de calcular hay que saber qué órdenes y productos están en Odoo; antes de cerrar hay que contar. Cada paso entrega al siguiente información confiable.",
+    "quien_construye": "**Intezia** hace los cruces y los cálculos con IA en el Excel de existencias; la clínica hace el conteo físico y Tecnología carga en Odoo.",
+    "practica": [
+      {
+        "titulo": "Sobre su Excel",
+        "texto": "Cruces y cálculos en el Excel de existencias que la clínica ya usa, sin cambiar su forma de trabajar."
+      },
+      {
+        "titulo": "Sin sumar dos veces",
+        "texto": "Se verifica qué entradas ya incluye el saldo de Odoo antes de sumar la mercancía recibida."
+      },
+      {
+        "titulo": "Traslados en papel",
+        "texto": "Como los traslados entre almacenes van en papel, se calcula un solo saldo por producto y se compara con la suma de los dos conteos."
+      }
+    ],
+    "datos": "Se trabaja con los archivos que entrega Tecnología y con los datos de existencias y órdenes; se usan solo para esta reconstrucción."
+  },
+  "logistica": {
+    "modalidad": "Trabajo de Intezia sobre el Excel de existencias; el conteo se hace en el almacén central y el piso 2.",
+    "participantes": "Tecnología, compras y los equipos de ambos almacenes de {cliente_corto}.",
+    "arranque": "El plan de entregas y el conteo se acuerdan en la reunión de arranque."
+  },
+  "fases": [
+    {
+      "id": "F1",
+      "titulo": "Diagnóstico",
+      "descripcion": "**órdenes y códigos**"
+    },
+    {
+      "id": "F2",
+      "titulo": "Teórico",
+      "descripcion": "**inventario teórico y hoja de conteo**",
+      "destacada": true
+    },
+    {
+      "id": "F3",
+      "titulo": "Cierre",
+      "descripcion": "**después del conteo físico**"
+    }
+  ],
+  "frentes": [
+    {
+      "id": "A",
+      "carril": "excel",
+      "nombre": "Reconstrucción del inventario",
+      "celdas": {
+        "F1": "Órdenes de compra contra Odoo y productos sin código.",
+        "F2": "Saldo teórico por producto y hoja de conteo por almacén.",
+        "F3": "Saldo teórico contra conteo, ajustes e inventario final."
+      }
+    }
+  ],
+  "ruta": {
+    "titulo": "Del diagnóstico al inventario final.",
+    "subtitulo": "Las dos primeras fases son la etapa 1; la tercera es la etapa de cierre, que empieza cuando la clínica termina el conteo.",
+    "nota": "El conteo físico y la carga en Odoo los hace {cliente_corto}. La reunión de arranque define el plan de entregas y la fecha del conteo.",
+    "hitos": [
+      {
+        "titulo": "Arranque",
+        "texto": "Tecnología entrega las existencias y las órdenes de compra."
+      },
+      {
+        "titulo": "Diagnóstico",
+        "texto": "Tecnología carga las órdenes faltantes y registra las recepciones."
+      },
+      {
+        "titulo": "Conteo físico",
+        "texto": "La clínica cuenta el almacén central y el piso 2."
+      },
+      {
+        "titulo": "Cierre",
+        "texto": "Inventario final listo para cargar en Odoo."
+      }
+    ]
+  },
+  "seguimiento": {
+    "tipo": "ninguno"
+  },
+  "entregables": {
+    "titulo": "Lo que recibe la clínica.",
+    "subtitulo": "**Lo que se llevan** el equipo de {cliente_corto} y Tecnología: del diagnóstico al inventario final.",
+    "etiqueta_transversales": "Para todo el proyecto",
+    "transversales": [
+      "Excel de existencias actualizado en cada entrega.",
+      "Registro de los ajustes que valida la clínica."
+    ],
+    "valor_inmediato": [
+      "Diagnóstico: qué órdenes cargar y qué recepciones registrar.",
+      "Hoja de conteo lista para los dos almacenes.",
+      "Cierre: inventario final para cargar en Odoo."
+    ],
+    "impacto": {
+      "enfoque": "operacion",
+      "texto": "{cliente_corto} recupera **un inventario confiable, producto por producto**, y vuelve a operar sobre Odoo con un punto de partida ordenado y validado por la propia clínica."
+    },
+    "columnas_por_carril": [3]
+  },
+  "retorno": {
+    "modo": "metodo",
+    "posiciones": false,
+    "titulo": "Retorno esperado: un inventario en que confiar.",
+    "subtitulo": "Se calcula con el tiempo que tomaría reconstruir el inventario a mano, medido al arrancar.",
+    "etiqueta_pasos": "Cómo se calcula",
+    "pasos": [
+      {
+        "titulo": "Lo que se reconstruye",
+        "texto": "Cuántas órdenes, productos y movimientos hay que ordenar; se cuentan en el diagnóstico."
+      },
+      {
+        "titulo": "Tiempo a mano",
+        "texto": "Cuánto tomaría cruzar órdenes, códigos y saldos sin apoyo; es la **línea base**."
+      },
+      {
+        "titulo": "Tiempo con IA",
+        "texto": "Lo que toma el mismo trabajo con los cruces hechos en el Excel."
+      },
+      {
+        "titulo": "Horas recuperadas",
+        "texto": "La diferencia, en horas del equipo de la clínica."
+      }
+    ],
+    "etiqueta_metas": "Calendario de resultados",
+    "metas": [
+      {
+        "dias": "Diagnóstico",
+        "texto": "Órdenes faltantes y productos sin código, identificados."
+      },
+      {
+        "dias": "Conteo",
+        "texto": "Hoja de conteo en uso en ambos almacenes."
+      },
+      {
+        "dias": "Cierre",
+        "texto": "Inventario final conciliado, listo para Odoo."
+      }
+    ],
+    "destino": [
+      {
+        "rotulo": "Un punto de partida",
+        "texto": "Odoo arranca con un **inventario inicial** conciliado con el conteo físico."
+      },
+      {
+        "rotulo": "Registro al día",
+        "texto": "Órdenes y recepciones cargadas antes del conteo, para no repetir el desorden."
+      },
+      {
+        "rotulo": "Una base para crecer",
+        "texto": "La clínica puede usar el mismo método en próximos cortes de inventario."
+      }
+    ],
+    "gancho": "Al cierre, {cliente_corto} tendrá el inventario conciliado y el tiempo recuperado frente a hacerlo a mano."
+  },
+  "inversion": {
+    "sin_garantia": true,
+    "duracion": "Proyecto de {n_areas_txt} en {n_fases_txt}: la etapa 1 (diagnóstico e inventario teórico) y la etapa de cierre, tras el conteo físico.",
+    "partes": [
+      {
+        "nombre": "Etapa 1",
+        "detalle": "Diagnóstico y saldo teórico."
+      },
+      {
+        "nombre": "Etapa de cierre",
+        "detalle": "Conciliación e inventario final."
+      }
+    ],
+    "programa": [
+      "Reconstrucción del inventario con IA ({codigo}).",
+      "Etapa 1: diagnóstico de órdenes y códigos, inventario teórico y hoja de conteo.",
+      "Cierre: conciliación con el conteo e inventario final para Odoo."
+    ],
+    "notas": [
+      "Términos y condiciones: los del enlace de «Importante», que ambas partes aceptan al avanzar con esta propuesta.",
+      "El conteo físico y la carga en Odoo los realiza {cliente_corto} y no suman horas."
+    ]
+  },
+  "omitir": ["pago"],
+  "proximos_pasos": {
+    "etiqueta_contacto": "¿Dudas? Escribe a tu directora comercial",
+    "asesora": {
+      "nombre": "María Iribarren",
+      "cargo": "Directora comercial",
+      "correo": "miribarren@intezia.com",
+      "telefono": "+58 414 0570056"
+    },
+    "pasos": [
+      {
+        "titulo": "Aprobar la propuesta",
+        "texto": "Nos confirman el alcance para arrancar cuanto antes."
+      },
+      {
+        "titulo": "Entregar los insumos",
+        "texto": "Tecnología comparte las existencias, y compras las órdenes de compra en Excel."
+      },
+      {
+        "titulo": "Reunión de arranque",
+        "texto": "Se acuerda el plan de entregas y cómo se organizará el conteo."
+      }
+    ]
+  },
+  "frases_ok": [],
+  "supuestos": [
+    "Insumo: la solicitud de G-MAX (pérdida de la data de inventario en Odoo; solo queda información manual) y el resumen de David tras 2 h de levantamiento en la clínica. Sin transcripción ni ficha de levantamiento a la mano: si algo contradice la transcripción, manda la transcripción (§4.23).",
+    "Horas: 28 h en total, según la estimación de David: etapa 1 de 20 h (5 h órdenes de compra contra Odoo, 4 h códigos y maestro, 8 h inventario teórico, 3 h hoja de conteo) y cierre de 8 h tras el conteo físico. Se mapean a las 3 fases: F1 = 9 h, F2 = 11 h, F3 = 8 h.",
+    "Fechas fuera del deck (§6 «Ruta»): David ofreció a G-MAX un avance de la etapa 1 para el viernes 18 de diciembre de 2026 y el inventario final con corte al 31 de diciembre, para cargarlo como inventario inicial del 1 de enero de 2027. Van al kickoff y al correo de envío, no a las láminas.",
+    "Nombres de personas del cliente (Tecnología, compras, la contacta) no se exponen en el deck: se habla de roles.",
+    "Sin garantía 30-60-90, `seguimiento.tipo = ninguno`: es un proyecto de 28 h de reconstrucción y la estimación de David no la incluye. Confirmar con Ivana. Sin facilidad de pago (regla permanente).",
+    "Valor por parte: dos cajas (etapa 1 y etapa de cierre) para que Ventas cotice cada una por separado, porque la de cierre depende de que la clínica termine el conteo; la suma sale sola. Educación y sin alianza son supuestos míos: confirmar.",
+    "Retorno en modo método y enfoque de impacto «operación» (la reconstrucción no habla de personas): confirmar con Ivana. El deck no promete tiempos recuperados ni cifras de la clínica."
+  ],
+  "pendientes": [
+    "Valor, descuento y total (y valor de cada parte): campos vacíos para Ventas.",
+    "Confirmar con David que «con IA» describe la herramienta que usará (la estimación dice «archivo de existencias en Excel»).",
+    "Confirmar con Tecnología si Intezia tendrá algún acceso a Odoo o solo recibe archivos; el deck dice que se trabaja con los archivos que entrega Tecnología.",
+    "Confirmar con María Iribarren si el correo y el teléfono de la última slide siguen vigentes.",
+    "Avisar a la clínica que la fecha del avance (18 de diciembre) depende de recibir las existencias y las órdenes a tiempo."
+  ]
+}
