@@ -8,16 +8,26 @@
   },
   "division": "educacion",
   "alianza": false,
-  "sin_horas_trabajo": true,
+  "sin_horas_trabajo": false,
   "meta_tipo": "Capacitación In-Company · Reconstrucción del inventario con IA: diagnóstico, inventario teórico, hoja de conteo y cierre, 28 h · formato compacto v3",
   "eje": "Reconstruir con IA el inventario que G-MAX perdió en Odoo, a partir de la información manual que conserva, hasta tener un saldo confiable por producto para cargar como inventario inicial",
   "origen": "Solicitud de G-MAX a Intezia por la pérdida de la data de inventario; levantamiento de David (2 h en la clínica) y su estimación de horas: 20 h para la etapa 1 y 8 h para el cierre",
   "fuente_insumo": "Solicitud de G-MAX y estimación de horas del consultor; sin ficha de levantamiento",
   "vocabulario": {
-    "solucion": ["entregable", "entregables"],
-    "area": ["bloque", "bloques"]
+    "solucion": [
+      "entregable",
+      "entregables"
+    ],
+    "area": [
+      "bloque",
+      "bloques"
+    ]
   },
-  "siglas_ok": ["IA", "ODOO", "EXCEL"],
+  "siglas_ok": [
+    "IA",
+    "ODOO",
+    "EXCEL"
+  ],
   "portada": {
     "titulo_lineas": [
       "Reconstrucción del inventario",
@@ -29,17 +39,26 @@
       {
         "num": "Toda",
         "texto": "la data del inventario se perdió en Odoo; la clínica conserva información manual.",
-        "resuelto_por": ["C3-1", "C5-1"]
+        "resuelto_por": [
+          "C3-1",
+          "C5-1"
+        ]
       },
       {
         "num": "2",
         "texto": "almacenes, el central y el piso 2, con traslados registrados en papel.",
-        "resuelto_por": ["C4-1", "C5-1"]
+        "resuelto_por": [
+          "C4-1",
+          "C5-1"
+        ]
       },
       {
         "num": "Excel",
         "texto": "las órdenes de compra se llevan en Excel y hay que contrastarlas con Odoo.",
-        "resuelto_por": ["C1-1", "C2-1"]
+        "resuelto_por": [
+          "C1-1",
+          "C2-1"
+        ]
       }
     ]
   },
@@ -269,7 +288,9 @@
       "enfoque": "operacion",
       "texto": "{cliente_corto} recupera **un inventario confiable, producto por producto**, y vuelve a operar sobre Odoo con un punto de partida ordenado y validado por la propia clínica."
     },
-    "columnas_por_carril": [3]
+    "columnas_por_carril": [
+      3
+    ]
   },
   "retorno": {
     "modo": "metodo",
@@ -328,17 +349,7 @@
   },
   "inversion": {
     "sin_garantia": true,
-    "duracion": "Proyecto de {n_areas_txt} en {n_fases_txt}: la etapa 1 (diagnóstico e inventario teórico) y la etapa de cierre, tras el conteo físico.",
-    "partes": [
-      {
-        "nombre": "Etapa 1",
-        "detalle": "Diagnóstico y saldo teórico."
-      },
-      {
-        "nombre": "Etapa de cierre",
-        "detalle": "Conciliación e inventario final."
-      }
-    ],
+    "duracion": "Proyecto de {n_areas_txt} en {n_fases_txt}, con la etapa 1 y la etapa de cierre tras el conteo físico: {h_total} horas de trabajo.",
     "programa": [
       "Reconstrucción del inventario con IA ({codigo}).",
       "Etapa 1: diagnóstico de órdenes y códigos, inventario teórico y hoja de conteo.",
@@ -349,7 +360,9 @@
       "El conteo físico y la carga en Odoo los realiza {cliente_corto} y no suman horas."
     ]
   },
-  "omitir": ["pago"],
+  "omitir": [
+    "pago"
+  ],
   "proximos_pasos": {
     "etiqueta_contacto": "¿Dudas? Escribe a tu directora comercial",
     "asesora": {
@@ -380,8 +393,9 @@
     "Fechas fuera del deck (§6 «Ruta»): David ofreció a G-MAX un avance de la etapa 1 para el viernes 18 de diciembre de 2026 y el inventario final con corte al 31 de diciembre, para cargarlo como inventario inicial del 1 de enero de 2027. Van al kickoff y al correo de envío, no a las láminas.",
     "Nombres de personas del cliente (Tecnología, compras, la contacta) no se exponen en el deck: se habla de roles.",
     "Sin garantía 30-60-90, `seguimiento.tipo = ninguno`: es un proyecto de 28 h de reconstrucción y la estimación de David no la incluye. Confirmar con Ivana. Sin facilidad de pago (regla permanente).",
-    "Valor por parte: dos cajas (etapa 1 y etapa de cierre) para que Ventas cotice cada una por separado, porque la de cierre depende de que la clínica termine el conteo; la suma sale sola. Educación y sin alianza son supuestos míos: confirmar.",
-    "Retorno en modo método y enfoque de impacto «operación» (la reconstrucción no habla de personas): confirmar con Ivana. El deck no promete tiempos recuperados ni cifras de la clínica."
+    "Valor único (Keiber, 14/12/2026): una sola caja de valor para las 28 h, sin dividir por etapa. Educación y sin alianza son supuestos míos: confirmar.",
+    "Retorno en modo método y enfoque de impacto «operación» (la reconstrucción no habla de personas): confirmar con Ivana. El deck no promete tiempos recuperados ni cifras de la clínica.",
+    "Horas de trabajo en la Duración de la inversión por pedido expreso de Keiber (14/12/2026), aunque §4.23 punto 4 las deja fuera de las láminas; confirmar con Ivana."
   ],
   "pendientes": [
     "Valor, descuento y total (y valor de cada parte): campos vacíos para Ventas.",

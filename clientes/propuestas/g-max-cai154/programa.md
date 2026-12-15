@@ -82,8 +82,9 @@ Para qué (lo que ve el cliente): Conciliar lo contado con lo calculado y dejar 
 - Fechas fuera del deck (§6 «Ruta»): David ofreció a G-MAX un avance de la etapa 1 para el viernes 18 de diciembre de 2026 y el inventario final con corte al 31 de diciembre, para cargarlo como inventario inicial del 1 de enero de 2027. Van al kickoff y al correo de envío, no a las láminas.
 - Nombres de personas del cliente (Tecnología, compras, la contacta) no se exponen en el deck: se habla de roles.
 - Sin garantía 30-60-90, `seguimiento.tipo = ninguno`: es un proyecto de 28 h de reconstrucción y la estimación de David no la incluye. Confirmar con Ivana. Sin facilidad de pago (regla permanente).
-- Valor por parte: dos cajas (etapa 1 y etapa de cierre) para que Ventas cotice cada una por separado, porque la de cierre depende de que la clínica termine el conteo; la suma sale sola. Educación y sin alianza son supuestos míos: confirmar.
+- Valor único (Keiber, 14/12/2026): una sola caja de valor para las 28 h, sin dividir por etapa. Educación y sin alianza son supuestos míos: confirmar.
 - Retorno en modo método y enfoque de impacto «operación» (la reconstrucción no habla de personas): confirmar con Ivana. El deck no promete tiempos recuperados ni cifras de la clínica.
+- Horas de trabajo en la Duración de la inversión por pedido expreso de Keiber (14/12/2026), aunque §4.23 punto 4 las deja fuera de las láminas; confirmar con Ivana.
 
 ## 6. Cómo trabajamos (slide 4)
 
