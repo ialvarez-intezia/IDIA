@@ -1,0 +1,491 @@
+<!doctype html>
+<!--
+  Propuesta · Tracker GPS · Servicio de Habilidades (CAI-159)
+  División: Educación · Servicio: Habilidades (§4.1a) · Alianza: no
+  GENERADO por scripts/generar-habilidades-compacto.py (plantilla 3.0 (2026-10-08), formato habilidades) desde datos.json.
+  No editar a mano: editar datos.json y regenerar. Estilos propios del deck: overrides.css.
+  Fuente del insumo: Ficha de Levantamiento (15/12/2026), transcripción de la reunión del 15/12/2026 y correo de la asesora del 17/12/2026
+
+  Formato compacto de 9 slides, en el orden de las preguntas del cliente (Ventas, 2026-10-07), sin semanas, sesiones
+  ni fechas (Keiber, 2026-10-08):
+    1 Portada · 2 Alcance · 3 Ruta · 4 Cómo trabajamos · 5 Entregables · 6 Retorno · 7 Inversión · 8 Facilidad de pago · 9 Próximos pasos
+  Marcadores de detección de AcroForms (agregar-campo-precio.py), por página: «Propuesta Económica» solo en la slide de
+  inversión; «Lo que se llevan» y «Entregables» solo en la de entregables; «Facilidad de pago» solo en la de pago.
+  Campos AcroForm: Programa, Notas, PrecioBase, Descuento, PrecioTotal (inversión), PagoCuota1..2 (pago) y Entregables, Acreditacion (entregables). Se reposicionan con scripts/customize-habilidades-compacto.py.
+-->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Propuesta · Tracker GPS · Intezia Educación</title>
+  <link rel="stylesheet" href="..\_base\styles.css">
+  <link rel="stylesheet" href="habilidades-compacto.css">
+  <link rel="stylesheet" href="overrides.css">
+</head>
+<body>
+
+  <main class="deck">
+
+    <!-- 1 · Portada: ¿cuál es mi problema? -->
+    <section class="slide s-cover">
+      <span class="counter">01 / 09</span>
+      <div class="logo-big">
+        <img src="..\..\..\logos\educacion/BLANCO.png" alt="Intezia Educación">
+      </div>
+      <div class="body">
+        <p class="eyebrow">Propuesta de proyecto · Servicio de Habilidades</p>
+        <h1 style="font-size:46px">
+          Contenido B2B ágil con agentes<br>
+          de IA por canal<br>
+          <span class="hl">en Mercadeo de Tracker GPS</span>
+        </h1>
+        <p class="lead">
+          Construimos con el equipo de Mercadeo un <strong>agente de IA por canal</strong> y un <strong>criterio común</strong>, para que el contenido conserve su tecnicismo y se entienda en cada red, correo y anuncio.
+        </p>
+        <div class="pain-strip">
+          <div class="pain-item">
+            <span class="pain-num">90 % B2B</span>
+            <span class="pain-lbl">es el negocio: el contenido hay que pensarlo y estructurarlo muy bien.</span>
+          </div>
+          <div class="pain-item">
+            <span class="pain-num">Dos</span>
+            <span class="pain-lbl">herramientas de IA distintas usa el equipo, sin criterio ni agentes en común.</span>
+          </div>
+          <div class="pain-item">
+            <span class="pain-num">Uno a uno</span>
+            <span class="pain-lbl">se piensa, se lee y se redacta el contenido de cada canal, y no rinde igual en todos.</span>
+          </div>
+        </div>
+      </div>
+      <div class="id-line">
+        <span class="codigo">Código: CAI-159</span>
+        <span class="cliente">Tracker GPS</span>
+      </div>
+    </section>
+
+    <!-- 2 · Alcance: qué vamos a hacer y para qué -->
+    <section class="slide s-scope roomy">
+      <span class="counter">02 / 09</span>
+      <p class="eyebrow">02 · Alcance</p>
+      <h2>Cinco frentes de Mercadeo, en tres fases.</h2>
+      <p class="sub">Primero el criterio común y la base de conocimiento; después un agente por canal.</p>
+
+      <div class="scope-panels one" style="--np:1">
+        <div class="scope-panel acc-y">
+          <div class="scope-head">
+            <span class="scope-tag">Agentes de IA</span>
+            <span class="scope-total"><b>5</b> áreas</span>
+          </div>
+          <ul class="scope-rows">
+              <li><span class="area">Criterio común y marca B2B</span><span class="para">Que todo el equipo hable el mismo idioma de marca y use la IA con las mismas reglas</span></li>
+              <li><span class="area">Redes sociales</span><span class="para">Conceptualizar y planear el contenido de cada red sin perder el tecnicismo</span></li>
+              <li><span class="area">Email marketing</span><span class="para">Que los correos B2B se escriban con su propio criterio, distinto al de las redes</span></li>
+              <li><span class="area">Pauta y resultados</span><span class="para">Que la pauta tenga su propio agente y cada canal se evalúe con su criterio</span></li>
+              <li><span class="area">Estándar del equipo</span><span class="para">Que el equipo pueda operar, ajustar y replicar sus agentes sin depender de nadie</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="scope-out">
+        <p class="scope-card-label">Fuera de este alcance</p>
+        <ul>
+          <li>Detección y políticas de IA para toda la empresa: servicio aparte, que puede seguir una vez Mercadeo esté funcionando.</li>
+          <li>Publicar y enviar: los agentes preparan y proponen, el equipo aprueba y publica.</li>
+          <li>Las herramientas de otras áreas, como la gestión de clientes de ventas: no se tocan en este proyecto.</li>
+        </ul>
+      </div>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/NEGRO.png" alt="">
+        <span class="meta">Tracker GPS · CAI-159</span>
+      </div>
+    </section>
+
+    <!-- 3 · Ruta: qué pasa en cada fase -->
+    <section class="slide s-route">
+      <span class="counter">03 / 09</span>
+      <p class="eyebrow">03 · Ruta</p>
+      <h2>Del criterio común a cada canal.</h2>
+      <p class="sub">El calendario se acuerda en la reunión de arranque. La <strong>garantía y el seguimiento</strong> a 30, 60 y 90 días corren desde el cierre de cada área.</p>
+
+      <div class="route-grid n1" style="--cols:3; --rows:1; --rowh:214px">
+
+        <div class="rg-corner"></div>
+        <div class="rg-phase rg-ph-1">
+          <span class="rg-phase-top"><span class="rg-phase-tag">Base</span></span>
+          <span class="rg-phase-name">Criterio común y conocimiento</span>
+        </div>
+        <div class="rg-phase rg-ph-2 hi">
+          <span class="rg-phase-top"><span class="rg-phase-tag">Canales</span></span>
+          <span class="rg-phase-name">Redes, correo y pauta</span>
+        </div>
+        <div class="rg-phase rg-ph-3">
+          <span class="rg-phase-top"><span class="rg-phase-tag">Estándar</span></span>
+          <span class="rg-phase-name">Resultados y guía de operación</span>
+        </div>
+        <div class="rg-phase rg-fu">
+          <span class="rg-phase-top"><span class="rg-phase-tag">Garantía</span></span>
+          <span class="rg-phase-date">30, 60 y 90 días</span>
+          <span class="rg-phase-txt">Seguimiento desde el cierre de cada área</span>
+        </div>
+
+        <div class="rg-front acc-y">
+          <span class="rg-front-h">Mercadeo de Tracker GPS</span>
+          <span class="rg-front-row"><span class="rg-front-tool">Agentes</span></span>
+          <span class="rg-front-meta"></span>
+        </div>
+        <div class="rg-cell"><p>Voz de marca B2B, base de conocimiento y reglas de uso de la IA.</p></div>
+        <div class="rg-cell hi"><p>Un agente para redes, otro para email marketing y otro para pauta.</p></div>
+        <div class="rg-cell"><p>Lectura de resultados por canal y guía para operar y replicar.</p></div>
+
+        <div class="rg-follow" style="grid-column:5; grid-row:2 / span 1">
+          <ul>
+            <li><b>30 días</b><span>Uso real y ajustes</span></li>
+            <li><b>60 días</b><span>Ajustes con casos nuevos</span></li>
+            <li><b>90 días</b><span>Tablero del tiempo ganado, contra la línea base</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="route-miles" style="grid-template-columns:repeat(4,1fr)">
+        <div class="mile"><span class="mile-d"></span><b>Arranque</b><p>Reunión para conocer al equipo, acordar la herramienta común y medir el tiempo de hoy.</p></div>
+        <div class="mile"><span class="mile-d"></span><b>Criterio común</b><p>Voz de marca, base de conocimiento y reglas de uso listas.</p></div>
+        <div class="mile"><span class="mile-d"></span><b>Agentes por canal</b><p>Redes, email marketing y pauta con su agente en uso.</p></div>
+        <div class="mile"><span class="mile-d"></span><b>Cierre</b><p>Resultados por canal y guía de operación; empieza la garantía.</p></div>
+      </div>
+      <p class="route-next"><b>Siguiente etapa</b> Con Mercadeo funcionando, Detección para mapear las demás áreas de la empresa y Políticas para el uso seguro de la IA.</p>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/BLANCO.png" alt="">
+        <span class="meta">Tracker GPS · CAI-159</span>
+      </div>
+    </section>
+
+    <!-- 4 · Cómo trabajamos: pasos, por qué en ese orden, casos reales, práctica, datos y logística -->
+    <section class="slide s-method">
+      <span class="counter">04 / 09</span>
+      <p class="eyebrow">04 · Cómo trabajamos</p>
+      <h2>Así construimos con el equipo.</h2>
+      <p class="sub">Cada agente se construye con quien hace hoy ese trabajo, para que después lo dirija y lo ajuste.</p>
+
+      <ol class="mt-steps" style="--n:4">
+          <li><b>Construimos</b><span>Con cada persona, sobre contenido real de su canal.</span></li>
+          <li><b>Probamos</b><span>Con piezas, correos y anuncios reales, antes de usarlos solos.</span></li>
+          <li><b>Adoptamos</b><span>Cada persona trabaja con el agente de su canal a diario.</span></li>
+          <li><b>Medimos</b><span>El tiempo por pieza antes y después, y qué rinde en cada canal.</span></li>
+      </ol>
+      <div class="mt-strips">
+        <p class="mt-why"><b>Por qué en este orden</b> El criterio común y la base de conocimiento van primero, porque todos los agentes los usan. Después cada canal, y al final los resultados y la guía para que el equipo los sostenga.</p>
+        <p class="mt-who"><b>Quién construye</b> <strong>Intezia guía</strong> y construye con el equipo de Mercadeo, que aprende a ajustar los agentes y a crear otros.</p>
+      </div>
+
+      <div class="mt-info">
+        <div class="mt-card">
+          <p class="mt-card-label">Cómo funciona en la práctica</p>
+          <ul><li><b>Con el trabajo real de cada uno.</b> Cada agente parte de una tarea del día a día del canal, no de ejercicios de aula.</li><li><b>Un agente por canal.</b> Redes, correo y pauta no rinden igual: cada uno tiene su criterio, su tono y sus ejemplos.</li><li><b>La decisión sigue siendo de la persona.</b> El agente propone y redacta; la estrategia y la aprobación final son del equipo.</li></ul>
+        </div>
+        <div class="mt-card">
+          <p class="mt-card-label">Cómo cuidamos sus datos</p>
+          <p>Lo que se comparte con la IA se define en las reglas de uso, con la autorización de Tracker GPS.</p>
+        </div>
+      </div>
+
+      <div class="mt-logi">
+        <div class="mt-tile"><span>Modalidad</span><b>Según se acuerde en la reunión de arranque.</b></div>
+        <div class="mt-tile"><span>Participantes</span><b>El equipo de Mercadeo, según su rol: estrategia, contenidos, métricas y diseño.</b></div>
+        <div class="mt-tile"><span>Ritmo de trabajo</span><b>Según la disponibilidad de cada área, sin frenar su operación diaria.</b></div>
+        <div class="mt-tile"><span>Arranque</span><b>Las fechas se acuerdan en la reunión de arranque.</b></div>
+      </div>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/NEGRO.png" alt="">
+        <span class="meta">Tracker GPS · CAI-159</span>
+      </div>
+    </section>
+
+    <!-- 5 · Entregables: ¿con qué me quedo? (catálogo + piezas transversales) -->
+    <section class="slide s-deliv compact con-imp">
+      <span class="counter">05 / 09</span>
+      <p class="eyebrow">05 · Entregables</p>
+      <div class="deliv-head">
+        <h2>Lo que recibe Mercadeo.</h2>
+        <p class="deliv-sub"><span class="nw">Lo que se llevan</span> los equipos: criterio común y un agente por canal funcionando, más el seguimiento a 30, 60 y 90 días.</p>
+      </div>
+
+      <div class="deliv-impact grande">
+        <span class="di-label">Impacto</span>
+        <p>El contenido de redes, correo y pauta deja de pensarse y redactarse pieza por pieza: cada canal tiene su <strong>agente</strong>, el equipo comparte un <strong>criterio común</strong> y el tecnicismo B2B se <strong>conserva</strong> con un lenguaje claro.</p>
+      </div>
+
+      <div class="deliv-carriles" style="--ncols:4">
+        <span class="dc acc-y" style="grid-column: span 4">Agentes de IA</span>
+      </div>
+
+      <div class="deliv-cols" style="--ncols:4">
+
+        <div class="deliv-col acc-y">
+          <div class="da">
+            <p class="da-name">Criterio común y marca B2B</p>
+            <ul>
+              <li>Voz de marca B2B para redes</li>
+              <li>Base de conocimiento de Tracker GPS</li>
+              <li>Reglas de uso de la IA y los datos</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="deliv-col acc-y">
+          <div class="da">
+            <p class="da-name">Redes sociales</p>
+            <ul>
+              <li>Agente de contenido para redes</li>
+              <li>Grilla de contenido por red</li>
+              <li>Piezas técnicas en lenguaje de redes</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="deliv-col acc-y">
+          <div class="da">
+            <p class="da-name">Email marketing</p>
+            <ul>
+              <li>Agente de email marketing</li>
+              <li>Secuencias y boletines B2B</li>
+            </ul>
+          </div>
+          <div class="da">
+            <p class="da-name">Pauta y resultados</p>
+            <ul>
+              <li>Agente de textos y anuncios de pauta</li>
+              <li>Lectura de resultados por canal</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="deliv-col acc-y">
+          <div class="da">
+            <p class="da-name">Estándar del equipo</p>
+            <ul>
+              <li>Guía de operación de los agentes</li>
+              <li>Equipo listo para replicar los agentes</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="deliv-band">
+        <div class="db-card db-1">
+          <span class="db-label">Para todo el proyecto</span>
+        </div>
+        <div class="db-card db-2">
+          <span class="db-label">Valor inmediato</span>
+        </div>
+      </div>
+      <!-- Cajas multiline editables (vacías en HTML: el contenido vive dentro del AcroForm /V). -->
+      <div class="multi-box db-box db-box-1" data-field="Entregables"></div>
+      <div class="multi-box db-box db-box-2" data-field="Acreditacion"></div>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/BLANCO.png" alt="">
+        <span class="meta">Tracker GPS · CAI-159</span>
+      </div>
+    </section>
+
+    <!-- 6 · Retorno: ¿qué gano? (método de cálculo). Sin estudios ni citas externas. -->
+    <section class="slide s-roi">
+      <span class="counter">06 / 09</span>
+      <p class="eyebrow">06 · Retorno</p>
+      <h2>Retorno esperado: tiempo y consistencia.</h2>
+      <p class="sub">Se calcula con las tareas de cada canal, partiendo del tiempo que hoy toman.</p>
+
+      <div class="roi-body">
+        <div class="roi-panel">
+          <p class="roi-panel-title">Cómo se calcula, por canal y por tarea</p>
+          <ol class="roi-steps">
+            <li><b>Tareas de cada canal</b><span>Cuántas piezas, correos y anuncios se preparan y cuántas veces se repiten.</span></li>
+            <li><b>Tiempo actual por tarea</b><span>Se mide al arrancar, con quien hace el trabajo, y es la <strong>línea base</strong>.</span></li>
+            <li><b>Tiempo con el agente</b><span>Lo que toma la misma tarea con el agente en uso y la revisión de la persona.</span></li>
+            <li><b>Horas recuperadas</b><span>Número de tareas por la diferencia entre el tiempo actual y el tiempo con el agente.</span></li>
+            <li><b>Consistencia entre el equipo</b><span>Cuántas piezas salen con la voz de marca acordada, sin depender de quién las redacte.</span></li>
+          </ol>
+        </div>
+
+        <div class="roi-right">
+          <p class="roi-right-title">Calendario de garantía, desde el cierre de cada área</p>
+          <div class="roi-card">
+            <b>30 días</b>
+            <p>Los agentes de cada canal se usan a diario con contenido real.</p>
+          </div>
+          <div class="roi-card">
+            <b>60 días</b>
+            <p>Ajustes con casos nuevos y menos revisión pieza por pieza.</p>
+          </div>
+          <div class="roi-card">
+            <b>90 días</b>
+            <p>Tablero con el tiempo ganado por canal, contra la línea base.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="roi-dest-wrap">
+        <p class="roi-dest-title">Hacia dónde va el proyecto</p>
+        <div class="roi-dest">
+          <div class="rd-item"><b>Un agente por canal</b><p>Redes, correo y pauta trabajan con su <strong>propio criterio</strong>, sin depender de una sola persona.</p></div>
+          <div class="rd-item"><b>Un solo criterio</b><p>Todo el equipo escribe con la <strong>misma voz</strong> y las mismas reglas de uso.</p></div>
+          <div class="rd-item"><b>Capacidad de crecer</b><p>Lo construido puede llevarse a otros canales y, según su demanda, a otras áreas.</p></div>
+        </div>
+      </div>
+
+      <div class="roi-hook"><p>A los 90 días del cierre, Tracker GPS conocerá el tiempo que ganó en cada canal y qué otras áreas conviene sumar.</p></div>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/NEGRO.png" alt="">
+        <span class="meta">Tracker GPS · CAI-159</span>
+      </div>
+    </section>
+
+    <!-- 7 · Inversión (hoja de cotización estándar; antepenúltima slide) -->
+    <section class="slide s-price">
+      <span class="counter">07 / 09</span>
+      <h2 class="title">Inversión del proyecto.</h2>
+      <p class="price-intro">Propuesta Económica · Servicio de Habilidades</p>
+
+      <div class="block">
+        <span class="block-eyebrow">Duración</span>
+        <p class="block-value">Proyecto en cinco frentes de Mercadeo y tres fases, con el equipo, con seguimiento y garantía a 30, 60 y 90 días.</p>
+      </div>
+
+      <div class="block block-programa">
+        <span class="block-eyebrow">Programa</span>
+      </div>
+      <div class="multi-box programa-box" data-field="Programa"></div>
+
+      <div class="block block-cotizacion">
+        <span class="block-eyebrow">Cotización</span>
+      </div>
+
+      <span class="cot-label cot-label-base">Propuesta + Inversión</span>
+      <span class="cot-sign cot-sign-base">REF</span>
+      <div class="cot-frame base-frame"></div>
+
+      <span class="cot-label cot-label-discount">Descuento</span>
+      <span class="cot-sign-minus">&minus;REF</span>
+      <div class="cot-frame discount-frame"></div>
+      <span class="cot-urgent-note">Descuento válido por 15 días</span>
+
+      <span class="cot-label cot-label-total">TOTAL</span>
+      <span class="cot-sign cot-sign-total">REF</span>
+      <div class="cot-frame total-frame"></div>
+
+      <p class="cot-moneda">Pago en Divisas o Bolívares a Tasa BCV del Euro</p>
+      <p class="cot-validity">Cotización válida por 30 días.</p>
+      <div class="cot-terms-box">
+        <span class="cot-terms-label">Importante</span>
+        <p class="cot-terms-text">Este servicio se presta bajo nuestros <a href="https://drive.google.com/file/d/1PA-ZSt4KnyY5dpxXzgkIk6-yfGlV2eF8/view?usp=drive_link" target="_blank" rel="noopener">términos y condiciones</a>. Al avanzar con esta propuesta, ambas partes los aceptan.</p>
+      </div>
+
+      <div class="cot-garantia-badge">
+        <span class="cot-garantia-tag">Garantía 30-60-90</span>
+        <p class="cot-garantia-text">Estamos contigo hasta que la habilidad quede instalada.</p>
+      </div>
+
+      <div class="block block-notes-container">
+        <span class="block-eyebrow">Notas</span>
+      </div>
+      <div class="multi-box notas-box" data-field="Notas"></div>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/NEGRO.png" alt="">
+        <span class="meta">Tracker GPS · CAI-159</span>
+      </div>
+    </section>
+
+    <!-- 8 · Facilidad de pago: cuotas ligadas a hitos (penúltima slide). Montos vacíos y editables (AcroForm PagoCuota1..N). -->
+    <section class="slide s-pay">
+      <span class="counter">08 / 09</span>
+      <p class="eyebrow">08 · Pago</p>
+      <h2>Facilidad de pago: dos cuotas ligadas a hitos.</h2>
+      <p class="sub">Cada cuota se paga al cumplirse un hito del proyecto, y las dos suman el <strong>100%</strong> de la inversión.</p>
+
+      <div class="pay-line"></div>
+      <div class="pay-route">
+        <div class="pay-step acc-y first" style="left:56.00px; width:498.50px">
+          <span class="ps-d"></span>
+          <span class="ps-tag">Cuota 1</span>
+          <b class="ps-when" style="font-size:28px">Al aprobar</b>
+          <p class="ps-hito">Anticipo al aprobar la propuesta</p>
+          <span class="ps-pct">50%</span>
+          <span class="ps-lbl">Monto</span>
+        </div>
+        <div class="pay-step acc-o" style="left:568.50px; width:498.50px">
+          <span class="ps-d"></span>
+          <span class="ps-tag">Cuota 2</span>
+          <b class="ps-when" style="font-size:28px">Al cierre</b>
+          <p class="ps-hito">Saldo al cierre del proyecto</p>
+          <span class="ps-pct">50%</span>
+          <span class="ps-lbl">Monto</span>
+        </div>
+      </div>
+      <div class="pay-frame" style="left:72.00px; width:466.50px"></div>
+      <div class="pay-frame" style="left:584.50px; width:466.50px"></div>
+
+      <div class="pay-note">
+        <p class="pn-sub">Cada factura se emite en divisas o en bolívares (Bs) a la tasa BCV Euro, y se liquida a la tasa del día de pago.</p>
+      </div>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/BLANCO.png" alt="">
+        <span class="meta">Tracker GPS · CAI-159</span>
+      </div>
+    </section>
+
+    <!-- 9 · Próximos pasos: qué hacer y a quién escribir (última slide) -->
+    <section class="slide s-next">
+      <span class="counter">09 / 09</span>
+      <p class="eyebrow">09 · Próximos pasos</p>
+      <h2>Tres pasos para arrancar.</h2>
+      <p class="sub">Esto es lo que sigue cuando Tracker GPS confirme la propuesta.</p>
+
+      <div class="nx-steps">
+        <div class="nx-step acc-y">
+          <span class="nx-num">1</span>
+          <b>Revisar la propuesta</b>
+          <p>La revisamos con quien lidera Mercadeo y con quienes aprueban la inversión.</p>
+        </div>
+        <div class="nx-step acc-o">
+          <span class="nx-num">2</span>
+          <b>Accesos y participantes</b>
+          <p>Coordinamos quién participa de cada canal y qué herramienta de IA usará el equipo.</p>
+        </div>
+        <div class="nx-step acc-w">
+          <span class="nx-num">3</span>
+          <b>Reunión de arranque</b>
+          <p>Reunión de unos 30 minutos para conocer al equipo, alinear prioridades y medir la línea base.</p>
+        </div>
+      </div>
+
+      <div class="nx-contact">
+        <div class="nx-card nx-ase">
+          <span class="nx-label">¿Dudas? Escribe a tu asesora comercial</span>
+          <b class="nx-name">Verónica Rubio</b>
+          <span class="nx-role">Asesora comercial</span>
+          <p class="nx-line"><a href="mailto:vrubio01@intezia.com">vrubio01@intezia.com</a></p>
+          <p class="nx-line">+58 422 3355505</p>
+        </div>
+        <div class="nx-card nx-emp">
+          <span class="nx-label">Intezia</span>
+          <p class="nx-line">Intezia C.A J-505657950</p>
+          <p class="nx-line"><a href="mailto:servicio@intezia.com">servicio@intezia.com</a></p>
+        </div>
+      </div>
+
+      <div class="foot">
+        <img src="..\..\..\logos\educacion/BLANCO.png" alt="">
+        <span class="meta">Tracker GPS · CAI-159</span>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>

@@ -2,10 +2,10 @@
 
 > Generado por `scripts/indexar.py` el **2026-12-17**. No editar a mano: se regenera. Fuente fechada = los `meta.json` (§4.19).
 
-**349 propuestas** · 305 registradas · 44 pendientes de backfill · 29 dashboards
+**350 propuestas** · 306 registradas · 44 pendientes de backfill · 29 dashboards
 
-**Pipeline:** Aprobada: 4 · Borrador: 121 · En corrección: 3 · Enviada: 177  
-**División:** educacion: 304 · fundacion: 1
+**Pipeline:** Aprobada: 4 · Borrador: 122 · En corrección: 3 · Enviada: 177  
+**División:** educacion: 305 · fundacion: 1
 
 ## 🔧 En corrección (reenvío pendiente)
 
@@ -430,6 +430,7 @@
 | CU-000 | Empresa Demo C.A. | Capacitación In-Company · Servicio de Habilidades · 11 entregables en 6 módulos · 24 h de trabajo + seguimiento 30, 60 y 90 días | Borrador | — | educacion | ✓ |
 | CAP-077 | Zoom | Capacitación In-Company · 6 mód / 12h | Borrador | — | educacion | — |
 | CAP-074 | Equipos y Sistemas Hidrocaven | Capacitación In-Company · 5 mód / 15h | Borrador | — | educacion | — |
+| CAI-159 | Tracker GPS | Capacitación In-Company · Agentes de IA por canal para el departamento de Mercadeo, 60 h con el equipo en tres fases · formato compacto v3 | Borrador | — | educacion | ✓ |
 | CAI-158 | Hotel Villas Tucaní | Capacitación In-Company · Compras y finanzas del hotel con IA y Cerebro Digital de producto para e-commerce · formato compacto v3 | Borrador | — | educacion | ✓ |
 | CAI-157 | Zoom | Detección + Habilidades + Políticas · Proyecto integral por fases de la capa de agentes 2027 (atención, vigilancia, ventas y administración) · Detección, construcción por módulos A, B y C, piloto y despliegue, gobernanza, documentación y transferencia, seguimiento 30-60-90 · bonificaciones y calendario referencial · compacto v3 | Borrador | — | educacion | ✓ |
 | CAI-154 | G-MAX | Capacitación In-Company · Reconstrucción del inventario con IA: diagnóstico, inventario teórico, hoja de conteo y cierre, 28 h · formato compacto v3 | Borrador | — | educacion | ✓ |
