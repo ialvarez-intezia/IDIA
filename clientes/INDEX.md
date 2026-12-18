@@ -2,10 +2,10 @@
 
 > Generado por `scripts/indexar.py` el **2026-12-17**. No editar a mano: se regenera. Fuente fechada = los `meta.json` (§4.19).
 
-**350 propuestas** · 306 registradas · 44 pendientes de backfill · 29 dashboards
+**353 propuestas** · 309 registradas · 44 pendientes de backfill · 29 dashboards
 
-**Pipeline:** Aprobada: 4 · Borrador: 122 · En corrección: 3 · Enviada: 177  
-**División:** educacion: 305 · fundacion: 1
+**Pipeline:** Aprobada: 4 · Borrador: 125 · En corrección: 3 · Enviada: 177  
+**División:** educacion: 308 · fundacion: 1
 
 ## 🔧 En corrección (reenvío pendiente)
 
@@ -390,6 +390,7 @@
 | INN-005 | Equipos y Sistemas Hidrocaven | Consultoría de Innovación · 14 h con Claude: Proyectos de Claude, Artifacts, Dashboards y Claude Code · sin fases ni entregables a la vista · hoja de inversión sin facilidad de pago · formato compacto v3 | Borrador | — | educacion | ✓ |
 | INN-004 | Zoom | Plan de Innovación · Gems a Skills (2 h por área) en seis áreas ya trabajadas y Claude Fundamentals (de 8 a 10 h por área priorizada) · sin entregables ni hoja de cotización · formato compacto v3 | Borrador | — | educacion | ✓ |
 | INN-003 | Zoom | Plan de Innovación · Claude Fundamentals (de 8 a 10 h por área priorizada) y bootcamp de 2 h, hasta 25 personas, para migrar Gems a Skills · sin entregables ni hoja de cotización · formato compacto v3 | Borrador | — | educacion | ✓ |
+| DET-087 | Universidad Bicentenaria de Aragua | Detección · arranque, nivelación y 80 h de levantamiento en 6 áreas, sin reparto de horas por área · formato compacto v3 | Borrador | — | educacion | ✓ |
 | DET-086 | How2 | Detección · 8 áreas, 18 personas · 35 h internas (32 h de levantamiento, 2 h de nivelación y 1 h de arranque) · un solo proyecto · virtual · formato compacto de Detección v3 | Borrador | — | educacion | ✓ |
 | DET-085 | Fundición Pacífico | Detección · 1 área (Talento Humano) con nivelación de las 5 personas del equipo · 8 h (6 h de levantamiento y 2 h de nivelación) · un solo proyecto · modalidad por acordar · formato compacto de Detección v3 | Borrador | — | educacion | ✓ |
 | DET-075 | LS Group | Detección · 5 áreas de la casa matriz (Finanzas, Tecnología, Comunicaciones, Mercadeo y Legal) con nivelación de las 10 personas · 22 h (20 h de levantamiento y 2 h de nivelación) · un solo proyecto · virtual · calendario referencial · formato compacto de Detección v3 | Borrador | — | educacion | ✓ |
@@ -430,6 +431,7 @@
 | CU-000 | Empresa Demo C.A. | Capacitación In-Company · Servicio de Habilidades · 11 entregables en 6 módulos · 24 h de trabajo + seguimiento 30, 60 y 90 días | Borrador | — | educacion | ✓ |
 | CAP-077 | Zoom | Capacitación In-Company · 6 mód / 12h | Borrador | — | educacion | — |
 | CAP-074 | Equipos y Sistemas Hidrocaven | Capacitación In-Company · 5 mód / 15h | Borrador | — | educacion | — |
+| CAI-160 | Katy | Cerebro Digital · dos cerebros, el de Katy (12 h) y el de una persona de su equipo (6 h), 18 h · formato compacto v3 | Borrador | — | educacion | ✓ |
 | CAI-159 | Tracker GPS | Capacitación In-Company · Agentes de IA por canal para el departamento de Mercadeo, 60 h con el equipo en tres fases · formato compacto v3 | Borrador | — | educacion | ✓ |
 | CAI-158 | Hotel Villas Tucaní | Capacitación In-Company · Compras y finanzas del hotel con IA y Cerebro Digital de producto para e-commerce · formato compacto v3 | Borrador | — | educacion | ✓ |
 | CAI-157 | Zoom | Detección + Habilidades + Políticas · Proyecto integral por fases de la capa de agentes 2027 (atención, vigilancia, ventas y administración) · Detección, construcción por módulos A, B y C, piloto y despliegue, gobernanza, documentación y transferencia, seguimiento 30-60-90 · bonificaciones y calendario referencial · compacto v3 | Borrador | — | educacion | ✓ |
@@ -504,6 +506,7 @@
 | CAI-046 | All Clean | Capacitación In-Company · Servicio de Habilidades · 3 entregables en 3 bloques · 6 h de trabajo + seguimiento 30, 60 y 90 días | Borrador | — | educacion | ✓ |
 | CAI-045 | Simple TV | Capacitación In-Company · Servicio de Habilidades · Webinar de lanzamiento (2 h) + Habilidades con Copilot por grupos (levantamiento 12 h, tres grupos de TI de 12 h, dos grupos corporativos de 8 h) + entrenamiento de Claude para 10 directivos (3 h) · 69 h con el equipo · compacto v3. Segunda ola sin cotizar | Borrador | — | educacion | ✓ |
 | CAI-044 | Génica | Capacitación In-Company · Servicio de Habilidades · Etapa 1: nivelación y clasificación de 40 a 60 pioneros en 2 grupos (cada uno con 2 h de clasificación y 6 h de Fundamentos, 16 h) · Etapa 2 opcional: optimización de 10 casos de negocio (hasta 6 h c/u, 60 h) · 76 h · Microsoft 365 Copilot · compacto v3. Niveles 2 y 3 sin cotizar | Borrador | — | educacion | ✓ |
+| ALL-004 | Colegio Santa Clara | Detección · arranque, nivelación y 10 h de levantamiento en 2 áreas, sin reparto de horas por área · formato compacto v3 | Borrador | — | educacion | ✓ |
 | (sin código) | Gimnasio Balance | Capacitación In-Company · 8 h (Premium, Reels y Mercado) | Aprobada | — | educacion | ✓ |
 
 ## 🔗 Clientes con varias propuestas
