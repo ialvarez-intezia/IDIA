@@ -2,10 +2,10 @@
 
 > Generado por `scripts/indexar.py` el **2026-12-17**. No editar a mano: se regenera. Fuente fechada = los `meta.json` (§4.19).
 
-**348 propuestas** · 304 registradas · 44 pendientes de backfill · 29 dashboards
+**349 propuestas** · 305 registradas · 44 pendientes de backfill · 29 dashboards
 
-**Pipeline:** Aprobada: 4 · Borrador: 120 · En corrección: 3 · Enviada: 177  
-**División:** educacion: 303 · fundacion: 1
+**Pipeline:** Aprobada: 4 · Borrador: 121 · En corrección: 3 · Enviada: 177  
+**División:** educacion: 304 · fundacion: 1
 
 ## 🔧 En corrección (reenvío pendiente)
 
@@ -390,6 +390,7 @@
 | INN-005 | Equipos y Sistemas Hidrocaven | Consultoría de Innovación · 14 h con Claude: Proyectos de Claude, Artifacts, Dashboards y Claude Code · sin fases ni entregables a la vista · hoja de inversión sin facilidad de pago · formato compacto v3 | Borrador | — | educacion | ✓ |
 | INN-004 | Zoom | Plan de Innovación · Gems a Skills (2 h por área) en seis áreas ya trabajadas y Claude Fundamentals (de 8 a 10 h por área priorizada) · sin entregables ni hoja de cotización · formato compacto v3 | Borrador | — | educacion | ✓ |
 | INN-003 | Zoom | Plan de Innovación · Claude Fundamentals (de 8 a 10 h por área priorizada) y bootcamp de 2 h, hasta 25 personas, para migrar Gems a Skills · sin entregables ni hoja de cotización · formato compacto v3 | Borrador | — | educacion | ✓ |
+| DET-086 | How2 | Detección · 8 áreas, 18 personas · 35 h internas (32 h de levantamiento, 2 h de nivelación y 1 h de arranque) · un solo proyecto · virtual · formato compacto de Detección v3 | Borrador | — | educacion | ✓ |
 | DET-085 | Fundición Pacífico | Detección · 1 área (Talento Humano) con nivelación de las 5 personas del equipo · 8 h (6 h de levantamiento y 2 h de nivelación) · un solo proyecto · modalidad por acordar · formato compacto de Detección v3 | Borrador | — | educacion | ✓ |
 | DET-075 | LS Group | Detección · 5 áreas de la casa matriz (Finanzas, Tecnología, Comunicaciones, Mercadeo y Legal) con nivelación de las 10 personas · 22 h (20 h de levantamiento y 2 h de nivelación) · un solo proyecto · virtual · calendario referencial · formato compacto de Detección v3 | Borrador | — | educacion | ✓ |
 | DET-073 | Duncan | Detección y Habilidades · Detección de 8 h y Cerebro Digital de 12 h en dos etapas (estructura de costos de fabricación), 20 h · calendario referencial · formato compacto v3 | Borrador | — | educacion | ✓ |
