@@ -85,7 +85,7 @@ Para qué (lo que ve el cliente): Que el equipo pueda operar, ajustar y replicar
 
 - Pedido de Keiber (17/12/2026): propuesta de Habilidades CAI-159 para Tracker GPS, solo el departamento de Mercadeo, a partir de la ficha, la transcripción y el correo de Verónica. Asesora: Verónica Rubio.
 - La conferencia de la convención de ventas (21 y 22 de enero) es un servicio aparte que gestiona Jean con el cliente: no forma parte de esta propuesta (aclaración de Verónica). Tampoco se propone Detección ahora: la cliente aceptó empezar por Habilidades en Mercadeo.
-- Educación y sin alianza: supuestos míos. Impacto «operación»: supuesto mío, pendiente de Ivana. 60 h con el equipo (reparto mío): Criterio común 14, Redes 16, Email marketing 12, Pauta y resultados 12, Estándar del equipo 6. Fases: 14, 34 y 12 h. Sin horas visibles (sin_horas_trabajo).
+- Educación y sin alianza: supuestos míos. Impacto «operación»: supuesto mío, pendiente de Ivana. 60 h con el equipo (reparto mío): Criterio común 14, Redes 16, Email marketing 12, Pauta y resultados 12, Estándar del equipo 6. Fases: 14, 34 y 12 h. Las horas van solo en la hoja de inversión (60 h con el equipo), a pedido de Verónica (18/12/2026); el resto del deck sigue sin horas de trabajo.
 - El problema central es la generación de contenido por canal: la cliente quiere un agente por canal (redes, email, pauta) y un criterio común, hoy una persona usa ChatGPT y otra Gemini. De ahí las cinco áreas; no se agregaron frentes que no mencionó (Finanzas, cobranza y la migración a Odoo son de otras áreas y quedan fuera).
 - El entregable «Lectura de resultados por canal» (PA-2) recoge que la cliente no tiene los mismos resultados en correo, redes y pauta y que hay una persona de métricas; es mi interpretación, a confirmar con Ivana.
 - Herramienta de IA sin nombrar: la cliente prefiere Claude, la empresa paga solo Copilot y hay resistencia interna por las restricciones de acceso. El deck no afirma cambios de herramienta de la empresa; «acordar la herramienta común» queda como primer hito en el arranque, y las licencias van aparte.
@@ -135,5 +135,5 @@ Enfoque decidido con Ivana: **operacion**. El impacto es de tiempo, calidad, ser
 
 ## 10. Próximos pasos (slide 9)
 
-Asesora comercial que ve el cliente: Verónica Rubio, Asesora comercial · vrubio01@intezia.com · +58 422 3355505.
+Asesora comercial que ve el cliente: Verónica Rubio, Asesora comercial · verubio@intezia.com · +58 422 3355505.
 

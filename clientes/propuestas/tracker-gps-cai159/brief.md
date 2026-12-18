@@ -14,7 +14,7 @@
 <!--auto:inicio-->
 - **Alcance**: 12 entregables en 5 áreas · 60 h de trabajo · seguimiento a 30, 60 y 90 días
 - **Orden de las slides**: 1 Portada · 2 Alcance · 3 Ruta · 4 Cómo trabajamos · 5 Entregables · 6 Retorno · 7 Inversión · 8 Facilidad de pago · 9 Próximos pasos
-- **Asesora comercial que ve el cliente (última slide)**: Verónica Rubio, Asesora comercial · vrubio01@intezia.com · +58 422 3355505
+- **Asesora comercial que ve el cliente (última slide)**: Verónica Rubio, Asesora comercial · verubio@intezia.com · +58 422 3355505
 <!--auto:fin-->
 - **Estado**: `Borrador`
 - **Insumos (CLAUDE.md §4.23)**: Ficha de Levantamiento + transcripción de la reunión con el cliente (indicar la fecha de cada una y qué se tomó de cada una). Si se contradicen, manda la transcripción; el resumen o correo de la asesora no define la estructura de la propuesta.
