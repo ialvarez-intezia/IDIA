@@ -301,6 +301,7 @@ Opcionales, sin efecto si no se usan. Origen: propuestas de Detección y charlas
 - «Calendario de garantía y cálculo del retorno», no «metas».
 
 ### Próximos pasos
+- **Correo de la asesora Verónica Rubio: `verubio@intezia.com`** (confirmado por Keiber, 2026-12-17). No usar `vrubio01@`, que se arrastraba de propuestas anteriores copiadas; no copiar el correo de otra propuesta sin verificarlo.
 - Tres pasos de logística (fecha y zona horaria, accesos y agenda, reunión de arranque) y la **asesora comercial** a quien escribir. Sin acuerdos económicos (§4.15).
 
 ### Transversales a todo el deck
