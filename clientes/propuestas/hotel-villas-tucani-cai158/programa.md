@@ -83,7 +83,6 @@ Para qué (lo que ve el cliente): Evaluar cada producto con sus precios y su com
 - El correo de la asesora planteaba dos frentes y un Cerebro Digital para el e-commerce, pero dejaba el e-commerce a criterio del equipo. Se armó un solo proyecto con dos frentes (hotel y e-commerce). La ficha menciona Amazon y Walmart; en la reunión solo se habló de Amazon (Walmart y WAMP salen de la ficha).
 - Alcance elegido por el equipo de Intezia, no por el cliente: el cliente no pidió soluciones concretas. Los entregables y las horas son una propuesta inicial basada en la ficha; no hay un informe de Detección. Confirmar con Keiber.
 - Horas (internas, no van al cliente por §4.23 punto 4): 77 h. Hotel 37 h (compras 19 h: reglas 8, revisión de solicitudes 8, guía 3; finanzas 18 h: flujo de caja 8, reporte 5, compras frente a caja 5). E-commerce 40 h (búsqueda 16 h: criterios 6, Cerebro Digital 10; evaluación 24 h: evaluación 12, seguimiento 8, guía a los socios 4). Por fase: F1 22 h, F2 40 h, F3 15 h. Referencias: CAI-113 Cartonbar (69 h, plataforma de e-commerce) y CAI-147 Farmabien (46 h, piloto de compras).
-- `sin_horas_trabajo: true` por defecto (Ivana, 2026-10-27). En CAI-147 Keiber pidió las horas visibles; aquí no se pidió, así que quedan ocultas. Cambiarlo si Keiber las quiere visibles.
 - Sin facilidad de pago (regla permanente): se omite la lámina. Valor, descuento y total quedan vacíos para Ventas. Educación y sin alianza son supuestos: confirmar.
 - Impacto con enfoque «operacion» (compras ajustadas y tiempo de los socios; no toca a las personas), como supuesto del equipo de Intezia: confirmar con Ivana. Retorno en modo método: el cliente no entregó volúmenes, tiempos ni valores.
 - Nombres de personas del cliente no se exponen: se habla de roles (compras, administración, socios). Sí se nombran las herramientas del e-commerce (Keepa, SellerAmp y WAMP), que son del cliente y no se reemplazan (§4.11).
@@ -91,6 +90,8 @@ Para qué (lo que ve el cliente): Evaluar cada producto con sus precios y su com
 - El ejemplo del cliente (productos de limpieza para cuatro meses) no se cita en el deck: es contexto interno y toca a una persona del equipo.
 - Herramienta de IA: el cliente no tiene ninguna de pago (Omar usa ChatGPT de forma personal) y espera la recomendación. No se nombra ninguna en el deck; la define Keiber tras el arranque, y las licencias van aparte.
 - Hotel en Mérida y e-commerce remoto: la modalidad remota en vivo es un supuesto, la reunión no la definió. El arranque es después del 11-ene-2027 (Intezia retoma operaciones); la propuesta no lleva fechas.
+- Horas (Keiber, 17-dic-2026): visibles solo en la hoja de inversión, con `sin_horas_trabajo: true` para que no aparezcan en el resto del deck: 77 horas en la Duración y 37 h (hotel) y 40 h (e-commerce) en las dos partes. Ivana (2026-10-27) pide ocultarlas en las láminas; confirmar con ella que la hoja de cotización sí las lleva.
+- Valor por parte (Keiber, 17-dic-2026): la hoja de inversión lleva dos partes, Hotel y E-commerce, cada una con su caja de valor vacía para Ventas, para que cada negocio se apruebe por separado dentro de una sola propuesta.
 
 ## 6. Cómo trabajamos (slide 4)
 
