@@ -2,6 +2,9 @@
 
 > Changelog del sistema. Orden cronológico inverso. Cada entrada en 2–4 líneas.
 
+## 2026-12-17 — [propuesta] Valeria Lossio CAI-161 (Flavia Martínez), Cerebro Digital individual de 12 h, Habilidades compacto v3, Borrador
+`clientes/propuestas/valeria-lossio-cai161/`: creadora de contenido (Reels de Instagram y videos de YouTube) que llegó por su tío; Flavia pidió propuesta, horas totales y lo que se necesita de ella, sin Ficha ni transcripción. 12 h (supuesto mío, tope del Cerebro Digital estándar, por confirmar con Ivana): cerebro con levantamiento 3, guiones 2, calendario 2, edición de Reels 2, edición de YouTube 2, rutina propia 1. Educación y sin alianza (supuestos), sin pago, impacto `operacion`, contacto Flavia. El levantamiento va como primera parte del proyecto, no como reunión previa. Herramientas de edición: el deck no nombra ninguna ni promete edición completa; la propuesta interna (ffmpeg, subtítulos, HyperFrames y el editor que Valeria ya use) y la lista de insumos están en `brief.md`. Técnica: `portada.hechos[].num` ≤ 9 caracteres, y «sesiones» se bloquea también en «Levantamiento».
+
 **Formato**: `## YYYY-MM-DD — [tipo] título` + qué cambió + por qué.
 
 ## 2026-12-17 — [cliente:colegio-santa-clara] ALL-004 Colegio Santa Clara: Detección + Habilidades, 30 h
